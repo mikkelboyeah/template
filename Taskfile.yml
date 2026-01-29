@@ -1,0 +1,59 @@
+version: "3"
+
+vars:
+  default_symbols: "AAPL.US,TSLA.US,VTI.US,AMZN.US,BTC-USD,EUR-USD"
+
+tasks:
+  default:
+    desc: List available tasks
+    cmds:
+      - task --list
+
+  full-load:
+    desc: Run the full data pipeline (ingest + transform)
+    cmds:
+      - task: ingest
+      - task: transform
+
+  duckdb-ui:
+    desc: Launch the DuckDB UI
+    cmds:
+      - uv run market-insight-ui
+
+  bootstrap:
+    desc: Install Python deps and ensure the Task CLI is available.
+    cmds:
+      - uv sync
+      - uv tool install --force go-task-bin
+
+  ingest:
+    desc: Load daily EOD quotes from EODHD into DuckDB via dlt's REST API helper.
+    env:
+      EODHD_SYMBOLS: "{{.SYMBOLS | default .default_symbols}}"
+    cmds:
+      - uv run market-insight
+
+  transform:
+    desc: Build dbt models. Use '-- -s model_name' to pass arguments.
+    cmds:
+      - uv run dbt deps --project-dir transform --profiles-dir profiles
+      - uv run dbt build --project-dir transform --profiles-dir profiles {{.CLI_ARGS}}
+
+  evidence-sources:
+    desc: Refresh the Evidence data cache from DuckDB.
+    dir: reports
+    cmds:
+      - npm run sources
+
+  evidence-dev:
+    desc: Launch the Evidence momentum dashboard (runs until interrupted).
+    dir: reports
+    cmds:
+      - npm run sources
+      - npm run dev
+
+  evidence-build:
+    desc: Build the static Evidence dashboard.
+    dir: reports
+    cmds:
+      - npm run build

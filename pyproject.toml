@@ -1,0 +1,23 @@
+[project]
+name = "market-insight"
+version = "0.1.0"
+description = "Minimal dlt + dbt DuckDB stack for EODHD market data"
+readme = "README.md"
+authors = [
+    { name = "Johannes Alnes", email = "johalnes@me.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dbt-duckdb>=1.10.0",
+    "dlt[workspace]>=1.18.2",
+    "dlthub[duckdb]>=0.18.0",
+    "go-task-bin>=3.45.5",
+]
+
+[project.scripts]
+market-insight = "market_insight:main"
+market-insight-ui = "market_insight.ui:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"

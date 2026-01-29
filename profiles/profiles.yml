@@ -1,0 +1,8 @@
+market_insight:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/market_insight.duckdb
+      schema: analytics
+      threads: 1

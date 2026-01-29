@@ -1,0 +1,71 @@
+name: Evidence Weekly Publish
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: "30 22 * * 5" # Fridays 22:30 UTC (after US market close)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: evidence-weekly
+  cancel-in-progress: true
+
+env:
+  EODHD_API_TOKEN: ${{ secrets.EODHD_API_TOKEN || 'DEMO' }}
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Install Python deps
+        run: uv sync
+
+      - name: Ingest latest EOD data
+        run: uv run market-insight
+        env:
+          EODHD_API_TOKEN: ${{ env.EODHD_API_TOKEN }}
+
+      - name: Build dbt models
+        run: uv run dbt run --project-dir transform --profiles-dir profiles
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: reports/package-lock.json
+
+      - name: Install dashboard deps
+        run: npm ci
+        working-directory: reports
+
+      - name: build
+        env:
+          BASE_PATH: '/${{ github.event.repository.name }}'
+        working-directory: reports
+        run: |
+          npm run sources
+          npm run build
+          
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports/build
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          token: ${{ github.token }}

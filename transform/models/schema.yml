@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: daily_bars
+    description: End-of-day OHLCV data sourced from EODHD via dlt's REST API helper.
+    columns:
+      - name: symbol
+        tests: [not_null]
+      - name: trading_day
+        description: Trading day timestamp derived from the API payload.
+      - name: close_price
+        description: Official EOD close value.
+      - name: day_change_pct
+        description: Relative move between the open and close prices.
+  - name: momentum_strategy
+    description: Momentum-driven per-symbol signals with equal-weighted portfolio sizing.
+    columns:
+      - name: signal
+        description: BUY when momentum and trend filters pass, otherwise SELL.
+      - name: portfolio_weight
+        description: Equal allocation per BUY signal on a given trading day.
+  - name: momentum_portfolio
+    description: Daily portfolio returns and cumulative performance for the momentum strategy.
+    columns:
+      - name: portfolio_return
+        description: Next-day return realized by equally weighting BUY signals.
