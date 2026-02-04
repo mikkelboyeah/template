@@ -22,22 +22,34 @@ class Loan:
         
         max_periods = 100 * periods_per_year
         
+        prev_date = self.start_date
+        
         for i in range(1, max_periods + 1):
             pay_date = self.start_date + relativedelta(months=i*months_per_period)
             
+            # Calculate ACT/365 interest
+            days_in_period = (pay_date - prev_date).days
+            interest = balance * self.nominal_rate * (days_in_period / 365.0)
+
             if self.fixed_payment:
                 payment = self.fixed_payment
             else:
                 remaining_periods = (self.term_years * periods_per_year) - (i - 1)
                 if remaining_periods <= 0: remaining_periods = 1
+                # Recalculate PMT based on current balance? Or standard annuity?
+                # Standard annuity formula assumes equal periods. 
+                # For simplicity in 'variable days' model, we might still use the standard PMT formula for the 'payment' amount target
+                # taking the rate/periods_per_year as approximation.
                 payment = -npf.pmt(current_rate / periods_per_year, remaining_periods, balance)
 
-            interest = balance * (current_rate / periods_per_year)
-            amortization = payment - interest
-            
+            # Cap payment if loan is ending
             if balance + interest < payment:
                 payment = balance + interest
-                amortization = balance
+            
+            amortization = payment - interest
+            
+            # Prevent negative amortization if payment is too low (though shouldn't happen with standard PMT)
+            # if amortization < 0: amortization = 0 # Optional safety
             
             balance -= amortization
             schedule.append({
@@ -48,6 +60,8 @@ class Loan:
                 'Fee': self.fee_per_term,
                 'Remaining_Balance': balance
             })
+            
+            prev_date = pay_date
             
             if balance <= 0.01: break
                 
