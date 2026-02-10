@@ -7,6 +7,11 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 import dlt
+import requests
+import urllib3
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
 from dlt.sources.rest_api import rest_api_source, RESTAPIConfig
 
 DUCKDB_PATH = Path("data/market_insight.duckdb")
@@ -51,8 +56,12 @@ def _build_rest_config(symbols: Sequence[str], api_token: str) -> RESTAPIConfig:
             }
         )
 
+    # Create a session with SSL verification disabled
+    session = requests.Session()
+    session.verify = False
+
     return {
-        "client": {"base_url": BASE_URL, "paginator": "single_page"},
+        "client": {"base_url": BASE_URL, "paginator": "single_page", "session": session},
         "resource_defaults": {
             "table_name": TABLE_NAME,
             "primary_key": ["symbol", "date"],
