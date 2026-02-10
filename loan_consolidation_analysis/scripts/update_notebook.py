@@ -16,7 +16,7 @@ def update_notebook():
         "\n",
         "# Scenario A: Status Quo\n",
         "# Private Loan (Unchanged)\n",
-        "private_base = Loan(\"Private\", 5752781, 0.049, 25, sim_start, 12, 60, fixed_payment=31136)\n",
+        "private_base = Loan(\"Private\", 5752781, 0.049, 25, sim_start, 12, 60, fixed_payment=31136-60)\n",
         "\n",
         "# IN Loans (Updated Feb 2026)\n",
         "# IN1: 295,816 kr. Monthly Deductible: 620.83, Interest: 1284.90 -> Total: 1905.73\n",
