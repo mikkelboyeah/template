@@ -1,51 +1,67 @@
 # Loan Consolidation Analysis - Project Context
 
 ## 1. Project Overview
-**Goal**: Analyze three scenarios for consolidating two cooperative housing loans (IN1, IN2) into a private mortgage. The objective is to compare "Total Interest Cost" and "IRR" (Internal Rate of Return) to decide the best path.
+**Goal**: Analyze three scenarios for consolidating two cooperative housing loans (IN1, IN2) into a private mortgage. The objective is to evaluate liquidity (monthly cash flow) vs. wealth accumulation (total interest cost) and compare this against investing surplus cash.
 
-**Tech Stack**: Python, Pandas, Numpy Financial, Jupyter Notebook.
+**Tech Stack**: Python, Pandas, Numpy Financial, Jupyter Notebook, ipywidgets.
 **Location**: `loan_consolidation_analysis/` directory.
 
 ## 2. Key Files
-- `notebooks/loan_analysis.ipynb`: The main interactive tool. User runs this to see the results table and cash flow comparison.
-- `src/loan_utils.py`: Contains the `Loan` class. Implements payment schedule generation.
-- `scripts/run_analysis.py`: A script version of the notebook for headless verification.
-- `tests/test_loan_model.py`: Unit test verifying the model matches a known "2026 Payment Plan" provided by the user.
+-   `notebooks/loan_analysis.ipynb`: The main interactive tool. Generates payment schedules and comparison tables.
+-   `src/loan_utils.py`: Contains the `Loan` class. Implements payment schedule generation (ACT/365 day count).
+-   `scripts/update_notebook.py`: Script to safely update the notebook's JSON structure.
+-   `tests/test_loan_model.py`: **Critical verification**. Ensures the model correctly handles fees and matches the user's "Status Quo" total payment.
 
-## 3. Scenarios
-1.  **Status Quo**: IN1 + IN2 (Quarterly payments) + Private Loan (Monthly). Separate.
-2.  **Consolidate (Fixed Payment)**: Merge IN1+IN2 into Private Loan. Keep monthly payment fixed at current Private level (31,136 kr/mo). Extends term.
-3.  **Consolidate (Fixed Total)**: Merge all. Set monthly payment equal to the sum of all current payments (~33,790 kr/mo). Keeps cash flow neutral.
+## 3. Scenarios (Feb 2026 Update)
+1.  **Scenario A (Status Quo)**: 
+    -   Keep **Private Loan** (4.90%) and **IN Loans** (5.19%) separate. 
+    -   Total Monthly Payment: **~33,943 kr**.
+2.  **Scenario B (Consolidated - Liquidity)**: 
+    -   Merge IN1 + IN2 + **5000 kr fee** into Private Loan.
+    -   New Terms: **30 Years**, **4.84%** Nominal Rate (Toggleable).
+    -   Goal: Lower monthly payment (~32,740 kr).
+3.  **Scenario C (Consolidated - Wealth)**: 
+    -   Merge same as B.
+    -   **Fix Monthly Payment** to match Scenario A (33,943 kr).
+    -   Goal: Pay down debt faster by maintaining current cash flow.
 
-## 4. Important Logic Details
--   **Day Count Convention**: **ACT/365**. Interest is calculated based on the actual number of days in the month (28, 30, 31) divided by 365.
-    -   *Logic*: `interest = balance * rate * (pay_date - prev_date).days / 365.0`
--   **Fee Handling**: The input payment amount (e.g., 31,136 kr) **includes** the 60 kr term fee. The model requires the "pure loan payment" as input, so we subtract 60 kr before initializing the Loan object.
--   **Payment Dates**:
-    -   Private Loan: Monthly, end of month (e.g., Jan 31, Feb 28).
-    -   IN Loans: Quarterly.
--   **Start Date**: Analysis start date is **Jan 1, 2026**.
+## 4. Investment vs Repayment Module (Section 4)
+**Objective**: Determine the optimal use of *surplus* liquidity (either a lump sum or monthly savings).
 
-## 5. Recent Conversation Summary (Feb 2026)
--   **Validation Bug**: Initial model failed validation against the bank's plan (~450 kr discrepancy).
-    -   *Fix*: Switched from 30/360 to **ACT/365** day count.
-    -   *Fix*: Adjusted simulation start date to Jan 1st to ensure the Feb payment covers a full 31-day January period.
--   **Fee Bug**: Amortization was off by 60 kr.
-    -   *Fix*: Realized user input included fee. Updated code to subtract fee from `fixed_payment` parameter.
--   **Current Status**: Unit tests pass exactly against the 2026 payment plan. Notebook includes a "Cash Flow Comparison" table showing side-by-side flows for all scenarios.
+**Strategy A: ASK Fund Investment**:
+-   **Structure**: Aksjesparekonto (ASK).
+-   **Growth**: `Balance * (1 + Return - Fee)`.
+-   **Taxation**: 
+    -   **Shielding (Skjermingsfradrag)**: Risk-free rate (default 3.5%) applied to cost basis annually reduces taxable gain.
+    -   **Tax on Gains**: 37.84% (2024 Rule: 22% * 1.72 adjustment factor) applied to `Gain - Shielding`.
+    -   **Wealth Tax**: Ignored for this analysis (User decision).
+
+**Strategy B: Extra Loan Repayment**:
+-   **Structure**: Additional payments into the consolidated loan (Scenario C).
+-   **Return**: Guaranteed "risk-free" return equal to the loan's *effective* daily rate.
+-   **Taxation**: Interest payments are tax-deductible (22%).
+    -   **Net Return**: `Loan Rate * (1 - 0.22)`.
+-   **Wealth Effect**: Every 1 kr paid down increases Net Wealth by 1 kr.
+
+**Comparison Metrics**:
+-   **Net Wealth Trajectory** over 10-30 years.
+-   Interactive Dashboard (Widgets) allows toggling: Lump Sum, Monthly Surplus, Fund Return, Fees, Loan Rate.
+
+## 5. Important Logic Details
+-   **Fee Handling Rule**: The `Loan` class adds the `fee_per_term` to the calculated payment.
+    -   To target a specific *total* monthly outflow (e.g., 33,943 kr), we must initialize the loan with `fixed_payment = Target - Fee`.
+    -   *Regression Test*: `tests/test_loan_model.py` verifies this logic.
+-   **Day Count Convention**: **ACT/365**. Interest = `balance * rate * days / 365.0`.
+-   **Consolidation Fee**: 5000 kr is added to the principal balance for Scenarios B and C.
 
 ## 6. How to Run
--   **Run Tests**: `uv run pytest tests/test_loan_model.py`
--   **Run Script**: `uv run python loan_consolidation_analysis/scripts/run_analysis.py`
--   **Use Notebook**: Open `loan_consolidation_analysis/notebooks/loan_analysis.ipynb` in VS Code or Jupyter.
+-   **Run Tests**: `uv run python tests/test_loan_model.py` (Must execute from project root to find `src`).
+-   **Update Notebook**: `uv run python scripts/update_notebook.py`
+-   **Use Notebook**: Open `notebooks/loan_analysis.ipynb` and "Run All".
 
-## 7. Strategic Context & Rationale
--   **Scenario 3 (Wealth Optimization)**: This scenario relies on the "Snowball Effect". By consolidating debt to the lower-interest private loan (4.9%) but **maintaining the higher total regular payment** (matching Status Quo cash flow), the "saved" interest is automatically redirected to principal repayment. This typically results in the shortest loan duration and lowest total interest cost.
--   **Scenario 2 (Liquidity Optimization)**: By keeping the private loan payment fixed at its current level despite adding the IN loan principal, the loan term is extended significantly. This minimizes monthly obligations but maximizes total interest cost over time.
-
-## 8. Reference Parameters (Feb 2026)
-*Context from initial analysis phase:*
--   **IN Loans**: Rate 5.19% (adjusted from 5.44% in Oct 2025).
--   **Private Loan**: Rate 4.90% Nominal.
--   **IN1 Share**: ~252k kr (Term end 2047).
--   **IN2 Share**: ~143k kr (Term end 2043).
+## 7. Strategic Learnings & Challenges
+-   **Scenario C (Wealth Optimization)**: Validated that maintaining the higher payment of Scenario A on a lower-interest loan accelerates repayment significantly (approx. 2.5 years faster than 30y term).
+-   **Notebook Interactivity**:
+    -   **Duplicate Graphs Issue**: Using `ipywidgets` with `matplotlib` inside a Jupyter notebook can cause plot duplication if the output context isn't strictly managed.
+    -   **Solution Strategy**: Use `plt.ioff()`, explicit `widgets.Output` capture, and `display.clear_output(wait=True)` to control rendering cycles.
+-   **Formatting**: Large financial figures require explicit Y-axis formatting (e.g., `ticker.StrMethodFormatter('{x:,.0f}')`) to avoid scientific notation (1e6).
