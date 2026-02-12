@@ -12,6 +12,12 @@ dependencies = [
     "dlt[workspace]>=1.18.2",
     "dlthub[duckdb]>=0.18.0",
     "go-task-bin>=3.45.5",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "numpy-financial>=1.0.0",
+    "matplotlib>=3.7.0",
+    "jupyter>=1.0.0",
+    "pytest>=9.0.2",
 ]
 
 [project.scripts]
@@ -21,3 +27,4 @@ market-insight-ui = "market_insight.ui:main"
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
 build-backend = "uv_build"
+
