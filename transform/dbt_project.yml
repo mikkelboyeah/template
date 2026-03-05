@@ -6,9 +6,16 @@ config-version: 2
 model-paths: ["models"]
 analysis-paths: ["analyses"]
 macro-paths: ["macros"]
+seed-paths: ["seeds"]
 target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
 models:
   market_insight:
     +materialized: table
+
+seeds:
+  market_insight:
+    +delimiter: ","
+    +quote_columns: false
+
