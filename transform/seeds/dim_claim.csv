@@ -1,4 +1,4 @@
-claim_key,claim_number,loss_description,fault_indicator
+claim_id,claim_number,loss_description,fault_indicator
 1,CLM-CLYB4SWI,Water leak,Insured At Fault
 2,CLM-TQRNJOQ3,Theft,Insured At Fault
 3,CLM-5MOB1S8Y,Rear-end collision,Third Party At Fault

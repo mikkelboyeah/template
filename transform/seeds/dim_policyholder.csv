@@ -1,4 +1,4 @@
-policyholder_key,policyholder_natural_id,first_name,last_name,city,state,zip_code,customer_segment
+policyholder_id,policyholder_natural_id,first_name,last_name,city,state,zip_code,customer_segment
 9279,PH-XAJI0Y,Jane,Smith,Houston,NY,86890,Preferred
 6514,PH-6DPBHS,Jane,Miller,Philadelphia,TX,38628,Preferred
 2139,PH-AHXTHV,Jane,Davis,Philadelphia,TX,89330,Preferred

@@ -1,4 +1,4 @@
-covered_item_key,item_type,item_description,appraised_value_range
+covered_item_id,item_type,item_description,appraised_value_range
 36062,Vehicle,2018 Toyota Camry,20k-50k
 22676,Vehicle,2018 Toyota Camry,Over 50k
 47930,Property,Single Family Home,Under 200k

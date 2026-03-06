@@ -1,4 +1,4 @@
-claimant_key,claimant_natural_id,first_name,last_name,relationship_to_policyholder
+claimant_id,claimant_natural_id,first_name,last_name,relationship_to_policyholder
 9928,CLMT-RNBANX,Chris,Brown,Child
 6881,CLMT-AOEYGO,Chris,Rodriguez,Self
 2307,CLMT-7Z55HP,Pat,Brown,Third Party

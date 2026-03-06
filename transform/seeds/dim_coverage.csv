@@ -1,4 +1,4 @@
-coverage_key,coverage_code,line_of_business,coverage_type,deductible_amount,coverage_limit
+coverage_id,coverage_code,line_of_business,coverage_type,deductible_amount,coverage_limit
 18,CVG-ASZ5,Auto,Comprehensive,500,50000
 13,CVG-G46T,Auto,Collision,5000,50000
 8,CVG-ZMV6,Home,Water Damage,1000,100000

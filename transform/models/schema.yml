@@ -31,7 +31,7 @@ models:
   - name: stg_insurance__dim_date
     description: Staging for date dimension.
     columns:
-      - name: date_key
+      - name: date_id
         tests:
           - unique
           - not_null
@@ -39,7 +39,7 @@ models:
   - name: stg_insurance__dim_policyholder
     description: Staging for policyholder dimension.
     columns:
-      - name: policyholder_key
+      - name: policyholder_id
         tests:
           - unique
           - not_null
@@ -47,7 +47,7 @@ models:
   - name: stg_insurance__dim_coverage
     description: Staging for coverage dimension.
     columns:
-      - name: coverage_key
+      - name: coverage_id
         tests:
           - unique
           - not_null
@@ -55,7 +55,7 @@ models:
   - name: stg_insurance__dim_claimant
     description: Staging for claimant dimension.
     columns:
-      - name: claimant_key
+      - name: claimant_id
         tests:
           - unique
           - not_null
@@ -63,7 +63,7 @@ models:
   - name: stg_insurance__dim_claim_profile
     description: Staging for claim profile dimension.
     columns:
-      - name: claim_profile_key
+      - name: claim_profile_id
         tests:
           - unique
           - not_null
@@ -71,7 +71,7 @@ models:
   - name: stg_insurance__dim_employee
     description: Staging for employee dimension.
     columns:
-      - name: employee_key
+      - name: employee_id
         tests:
           - unique
           - not_null
@@ -79,7 +79,7 @@ models:
   - name: stg_insurance__dim_covered_item
     description: Staging for covered item dimension.
     columns:
-      - name: covered_item_key
+      - name: covered_item_id
         tests:
           - unique
           - not_null
@@ -87,7 +87,7 @@ models:
   - name: stg_insurance__dim_claim_status
     description: Staging for claim status dimension.
     columns:
-      - name: claim_status_key
+      - name: claim_status_id
         tests:
           - unique
           - not_null
@@ -95,7 +95,7 @@ models:
   - name: stg_insurance__dim_claim
     description: Staging for claim dimension.
     columns:
-      - name: claim_key
+      - name: claim_id
         tests:
           - unique
           - not_null
@@ -103,83 +103,83 @@ models:
   - name: stg_insurance__fact_claim_accumulating_snapshot
     description: Fact table for accumulating claims snapshots.
     columns:
-      - name: claim_open_date
+      - name: claim_open_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_loss_date
+              field: date_id
+      - name: claim_loss_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_estimate_date
+              field: date_id
+      - name: claim_estimate_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_1st_payment_date
+              field: date_id
+      - name: claim_1st_payment_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_most_recent_payment_date
+              field: date_id
+      - name: claim_most_recent_payment_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_subrogation_date
+              field: date_id
+      - name: claim_subrogation_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
-      - name: claim_close_date
+              field: date_id
+      - name: claim_close_date_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_date')
-              field: date_key
+              field: date_id
       - name: policyholder_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_policyholder')
-              field: policyholder_key
+              field: policyholder_id
       - name: claim_supervisor_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_employee')
-              field: employee_key
+              field: employee_id
       - name: agent_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_employee')
-              field: employee_key
+              field: employee_id
       - name: coverage_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_coverage')
-              field: coverage_key
+              field: coverage_id
       - name: covered_item_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_covered_item')
-              field: covered_item_key
+              field: covered_item_id
       - name: claimant_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_claimant')
-              field: claimant_key
+              field: claimant_id
       - name: claim_status_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_claim_status')
-              field: claim_status_key
+              field: claim_status_id
       - name: claim_profile_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_claim_profile')
-              field: claim_profile_key
+              field: claim_profile_id
       - name: claim_id
         tests:
           - relationships:
               to: ref('stg_insurance__dim_claim')
-              field: claim_key
+              field: claim_id

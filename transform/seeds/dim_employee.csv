@@ -1,4 +1,4 @@
-employee_key,employee_id,first_name,last_name,job_title,region
+employee_id,employee_natural_id,first_name,last_name,job_title,region
 10,EMP-MQBYY,Michael,Thomas,Claim Supervisor,South
 11,EMP-2VDZI,James,Thomas,Claim Supervisor,West
 12,EMP-J7Q7G,David,Anderson,Agent,East

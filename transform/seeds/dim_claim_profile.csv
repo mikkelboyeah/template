@@ -1,4 +1,4 @@
-claim_profile_key,catastrophe_indicator,police_report_filed,claim_report_method
+claim_profile_id,catastrophe_indicator,police_report_filed,claim_report_method
 4,No,Yes,Mobile App
 3,No,No,Web
 2,Yes,Yes,Phone
