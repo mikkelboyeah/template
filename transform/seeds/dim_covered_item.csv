@@ -1,0 +1,4866 @@
+covered_item_key,item_type,item_description,appraised_value_range
+36062,Vehicle,2018 Toyota Camry,20k-50k
+22676,Vehicle,2018 Toyota Camry,Over 50k
+47930,Property,Single Family Home,Under 200k
+80010,Vehicle,2015 Honda Accord,Over 50k
+18675,Vehicle,2015 Honda Accord,Over 50k
+62350,Property,Townhouse,200k-500k
+79352,Vehicle,2018 Toyota Camry,Under 20k
+75612,Vehicle,2018 Toyota Camry,Over 50k
+74042,Vehicle,2015 Honda Accord,20k-50k
+82063,Vehicle,2020 Ford F-150,Under 20k
+25860,Vehicle,2018 Toyota Camry,Over 50k
+46500,Property,Single Family Home,Under 200k
+71213,Vehicle,2018 Toyota Camry,Under 20k
+68082,Vehicle,2015 Honda Accord,Under 20k
+44760,Property,Townhouse,Over 500k
+86569,Vehicle,2020 Ford F-150,Under 20k
+91183,Vehicle,2018 Toyota Camry,Over 50k
+11220,Property,Single Family Home,Under 200k
+90173,Property,Condominium,Under 200k
+54942,Vehicle,2015 Honda Accord,20k-50k
+82309,Vehicle,2020 Ford F-150,Over 50k
+56898,Property,Condominium,Under 200k
+53540,Vehicle,2018 Toyota Camry,Under 20k
+96511,Property,Single Family Home,Under 200k
+15014,Vehicle,2018 Toyota Camry,Over 50k
+97900,Property,Condominium,200k-500k
+65108,Vehicle,2015 Honda Accord,Under 20k
+77000,Vehicle,2020 Ford F-150,Over 50k
+72277,Vehicle,2020 Ford F-150,Under 20k
+77889,Property,Condominium,Over 500k
+68446,Vehicle,2015 Honda Accord,Over 50k
+51904,Vehicle,2020 Ford F-150,20k-50k
+12560,Property,Townhouse,Under 200k
+67125,Vehicle,2015 Honda Accord,20k-50k
+27786,Property,Townhouse,Under 200k
+80702,Vehicle,2015 Honda Accord,Over 50k
+83920,Property,Townhouse,Under 200k
+61990,Vehicle,2018 Toyota Camry,Over 50k
+19038,Vehicle,2020 Ford F-150,20k-50k
+80539,Vehicle,2020 Ford F-150,20k-50k
+52600,Vehicle,2015 Honda Accord,20k-50k
+74038,Vehicle,2015 Honda Accord,20k-50k
+65771,Vehicle,2020 Ford F-150,Under 20k
+78765,Vehicle,2020 Ford F-150,20k-50k
+23446,Property,Single Family Home,200k-500k
+29887,Property,Condominium,Over 500k
+66207,Vehicle,2015 Honda Accord,Over 50k
+10350,Property,Condominium,Under 200k
+39466,Vehicle,2015 Honda Accord,Over 50k
+74722,Property,Single Family Home,Over 500k
+71669,Property,Townhouse,Under 200k
+96846,Vehicle,2018 Toyota Camry,Under 20k
+34586,Vehicle,2020 Ford F-150,Under 20k
+41365,Property,Single Family Home,Under 200k
+82255,Property,Townhouse,Over 500k
+86931,Property,Single Family Home,Under 200k
+15720,Property,Townhouse,200k-500k
+28894,Vehicle,2018 Toyota Camry,Over 50k
+80912,Vehicle,2018 Toyota Camry,Over 50k
+13794,Vehicle,2020 Ford F-150,Over 50k
+75230,Vehicle,2020 Ford F-150,20k-50k
+42780,Vehicle,2018 Toyota Camry,Over 50k
+89482,Vehicle,2020 Ford F-150,Under 20k
+50492,Vehicle,2015 Honda Accord,20k-50k
+48684,Vehicle,2020 Ford F-150,Under 20k
+26199,Vehicle,2020 Ford F-150,20k-50k
+93283,Property,Condominium,Over 500k
+64379,Vehicle,2018 Toyota Camry,Under 20k
+62184,Property,Townhouse,200k-500k
+82641,Vehicle,2018 Toyota Camry,Over 50k
+27275,Property,Condominium,Under 200k
+69245,Vehicle,2015 Honda Accord,20k-50k
+74260,Property,Townhouse,Under 200k
+95814,Property,Single Family Home,Over 500k
+18799,Vehicle,2018 Toyota Camry,Under 20k
+16743,Vehicle,2018 Toyota Camry,20k-50k
+83526,Property,Townhouse,Under 200k
+38197,Property,Townhouse,Over 500k
+68079,Vehicle,2020 Ford F-150,20k-50k
+38903,Property,Single Family Home,Under 200k
+79806,Property,Single Family Home,Under 200k
+63008,Property,Townhouse,Under 200k
+62487,Property,Single Family Home,200k-500k
+40968,Vehicle,2018 Toyota Camry,Under 20k
+52363,Property,Condominium,Over 500k
+20057,Property,Condominium,Under 200k
+75715,Property,Single Family Home,Under 200k
+60779,Property,Condominium,Under 200k
+96980,Property,Condominium,200k-500k
+22249,Vehicle,2015 Honda Accord,Under 20k
+79013,Vehicle,2018 Toyota Camry,20k-50k
+68222,Vehicle,2020 Ford F-150,20k-50k
+75916,Property,Townhouse,Under 200k
+31012,Property,Single Family Home,Under 200k
+60615,Property,Single Family Home,200k-500k
+20384,Vehicle,2020 Ford F-150,20k-50k
+69914,Property,Townhouse,Over 500k
+78614,Property,Condominium,Over 500k
+55193,Vehicle,2018 Toyota Camry,20k-50k
+18270,Vehicle,2018 Toyota Camry,20k-50k
+95948,Property,Townhouse,Under 200k
+65640,Property,Condominium,200k-500k
+68606,Vehicle,2015 Honda Accord,Under 20k
+98878,Property,Condominium,Under 200k
+85225,Property,Townhouse,Over 500k
+68493,Vehicle,2015 Honda Accord,20k-50k
+82089,Property,Townhouse,200k-500k
+13445,Property,Townhouse,Over 500k
+85353,Property,Condominium,200k-500k
+26274,Property,Townhouse,200k-500k
+90534,Vehicle,2020 Ford F-150,Over 50k
+44688,Property,Condominium,Under 200k
+17852,Vehicle,2015 Honda Accord,Over 50k
+77499,Vehicle,2018 Toyota Camry,Under 20k
+34881,Vehicle,2015 Honda Accord,20k-50k
+95755,Vehicle,2018 Toyota Camry,20k-50k
+19637,Property,Townhouse,Under 200k
+36090,Vehicle,2018 Toyota Camry,Over 50k
+61505,Property,Condominium,200k-500k
+88238,Vehicle,2020 Ford F-150,Under 20k
+85047,Vehicle,2015 Honda Accord,Over 50k
+83516,Property,Townhouse,Under 200k
+42311,Vehicle,2018 Toyota Camry,20k-50k
+98686,Vehicle,2015 Honda Accord,Over 50k
+45537,Property,Townhouse,Under 200k
+10679,Property,Townhouse,200k-500k
+32946,Property,Condominium,200k-500k
+78723,Property,Townhouse,Over 500k
+33002,Property,Condominium,Under 200k
+85088,Vehicle,2018 Toyota Camry,Under 20k
+38721,Property,Townhouse,Over 500k
+20730,Property,Single Family Home,200k-500k
+99167,Vehicle,2020 Ford F-150,20k-50k
+38560,Vehicle,2020 Ford F-150,Under 20k
+59479,Vehicle,2018 Toyota Camry,20k-50k
+49107,Property,Condominium,Over 500k
+12050,Property,Townhouse,Under 200k
+28367,Property,Single Family Home,Under 200k
+46064,Property,Single Family Home,Over 500k
+63511,Property,Single Family Home,Under 200k
+27575,Vehicle,2018 Toyota Camry,Under 20k
+98008,Vehicle,2018 Toyota Camry,20k-50k
+36805,Property,Single Family Home,Over 500k
+36624,Vehicle,2015 Honda Accord,20k-50k
+84683,Vehicle,2015 Honda Accord,Over 50k
+81058,Property,Townhouse,Over 500k
+90980,Property,Townhouse,200k-500k
+78732,Vehicle,2015 Honda Accord,Over 50k
+95686,Vehicle,2020 Ford F-150,20k-50k
+79226,Property,Townhouse,Over 500k
+28899,Property,Single Family Home,Over 500k
+17038,Property,Single Family Home,Under 200k
+82487,Property,Condominium,Under 200k
+51507,Property,Single Family Home,Over 500k
+22198,Vehicle,2020 Ford F-150,Under 20k
+45180,Vehicle,2018 Toyota Camry,Over 50k
+49932,Property,Townhouse,200k-500k
+62198,Vehicle,2015 Honda Accord,Over 50k
+99353,Property,Townhouse,Under 200k
+65460,Property,Townhouse,200k-500k
+24335,Vehicle,2018 Toyota Camry,Under 20k
+83137,Property,Condominium,Over 500k
+55656,Property,Single Family Home,200k-500k
+94930,Property,Single Family Home,200k-500k
+35863,Vehicle,2020 Ford F-150,Under 20k
+69972,Property,Townhouse,Under 200k
+90541,Property,Single Family Home,Under 200k
+94575,Property,Townhouse,Over 500k
+63626,Vehicle,2015 Honda Accord,Under 20k
+82053,Property,Single Family Home,Under 200k
+49021,Vehicle,2015 Honda Accord,Over 50k
+84720,Vehicle,2018 Toyota Camry,Under 20k
+17770,Vehicle,2015 Honda Accord,Over 50k
+93050,Property,Single Family Home,Over 500k
+18300,Vehicle,2020 Ford F-150,Under 20k
+12134,Vehicle,2015 Honda Accord,Under 20k
+42819,Vehicle,2020 Ford F-150,Over 50k
+11217,Property,Single Family Home,200k-500k
+94092,Property,Townhouse,Over 500k
+28351,Vehicle,2018 Toyota Camry,Over 50k
+36928,Vehicle,2018 Toyota Camry,20k-50k
+51480,Property,Single Family Home,Over 500k
+76402,Property,Single Family Home,Over 500k
+50654,Vehicle,2018 Toyota Camry,Under 20k
+11487,Property,Condominium,Under 200k
+45649,Vehicle,2018 Toyota Camry,Under 20k
+10336,Property,Condominium,200k-500k
+64559,Vehicle,2020 Ford F-150,Over 50k
+52899,Vehicle,2020 Ford F-150,20k-50k
+29735,Vehicle,2015 Honda Accord,Under 20k
+41217,Property,Single Family Home,200k-500k
+18163,Vehicle,2020 Ford F-150,Under 20k
+24283,Property,Condominium,Under 200k
+89076,Property,Single Family Home,200k-500k
+82869,Property,Condominium,200k-500k
+86326,Vehicle,2018 Toyota Camry,Over 50k
+75028,Property,Single Family Home,200k-500k
+72787,Property,Single Family Home,Under 200k
+73527,Vehicle,2020 Ford F-150,Under 20k
+23124,Property,Single Family Home,200k-500k
+51681,Property,Condominium,Under 200k
+38679,Property,Townhouse,200k-500k
+28566,Vehicle,2020 Ford F-150,20k-50k
+32833,Property,Single Family Home,Over 500k
+90134,Property,Single Family Home,200k-500k
+37483,Property,Condominium,200k-500k
+23294,Vehicle,2020 Ford F-150,Under 20k
+31090,Vehicle,2020 Ford F-150,Over 50k
+34901,Vehicle,2015 Honda Accord,20k-50k
+96772,Vehicle,2020 Ford F-150,Over 50k
+60793,Vehicle,2015 Honda Accord,20k-50k
+39820,Vehicle,2020 Ford F-150,Under 20k
+98805,Vehicle,2018 Toyota Camry,Under 20k
+18783,Property,Townhouse,Under 200k
+84264,Property,Condominium,Over 500k
+62818,Property,Single Family Home,Under 200k
+99764,Vehicle,2015 Honda Accord,Under 20k
+59009,Property,Condominium,200k-500k
+69827,Property,Townhouse,Over 500k
+55843,Property,Single Family Home,200k-500k
+45269,Property,Townhouse,Over 500k
+59345,Property,Condominium,Over 500k
+89829,Property,Townhouse,Under 200k
+41496,Vehicle,2020 Ford F-150,Under 20k
+34892,Vehicle,2018 Toyota Camry,Over 50k
+26769,Vehicle,2018 Toyota Camry,20k-50k
+70786,Vehicle,2018 Toyota Camry,Under 20k
+29762,Vehicle,2020 Ford F-150,Over 50k
+10617,Property,Condominium,Over 500k
+10611,Property,Townhouse,Under 200k
+75973,Property,Single Family Home,Under 200k
+34697,Vehicle,2020 Ford F-150,20k-50k
+80088,Property,Condominium,Under 200k
+49467,Property,Condominium,Under 200k
+89823,Vehicle,2018 Toyota Camry,Over 50k
+24474,Property,Townhouse,Over 500k
+15170,Vehicle,2020 Ford F-150,Over 50k
+58840,Vehicle,2015 Honda Accord,Over 50k
+30892,Vehicle,2020 Ford F-150,Under 20k
+63907,Property,Townhouse,Over 500k
+73167,Property,Townhouse,Over 500k
+52026,Property,Single Family Home,Under 200k
+25559,Vehicle,2020 Ford F-150,20k-50k
+54676,Property,Single Family Home,200k-500k
+93055,Vehicle,2018 Toyota Camry,20k-50k
+24125,Property,Townhouse,Over 500k
+86692,Property,Townhouse,Under 200k
+45860,Vehicle,2015 Honda Accord,Over 50k
+48086,Property,Single Family Home,200k-500k
+47477,Vehicle,2015 Honda Accord,Under 20k
+36738,Property,Condominium,Under 200k
+60014,Property,Condominium,200k-500k
+87120,Vehicle,2018 Toyota Camry,Under 20k
+44634,Vehicle,2015 Honda Accord,Over 50k
+82110,Property,Condominium,Under 200k
+53393,Property,Condominium,Under 200k
+59987,Property,Townhouse,Over 500k
+80513,Property,Townhouse,200k-500k
+99921,Vehicle,2015 Honda Accord,Under 20k
+61052,Property,Townhouse,200k-500k
+72126,Vehicle,2015 Honda Accord,Over 50k
+28530,Property,Townhouse,Over 500k
+38939,Vehicle,2018 Toyota Camry,Over 50k
+86099,Property,Condominium,200k-500k
+84128,Vehicle,2015 Honda Accord,Over 50k
+57020,Vehicle,2018 Toyota Camry,20k-50k
+92788,Vehicle,2015 Honda Accord,20k-50k
+48141,Vehicle,2018 Toyota Camry,20k-50k
+84162,Property,Townhouse,Over 500k
+16086,Vehicle,2020 Ford F-150,Under 20k
+39215,Property,Townhouse,Over 500k
+30625,Vehicle,2018 Toyota Camry,Under 20k
+26762,Property,Condominium,Under 200k
+21239,Vehicle,2020 Ford F-150,Over 50k
+69437,Property,Townhouse,Over 500k
+22214,Vehicle,2020 Ford F-150,20k-50k
+85513,Vehicle,2015 Honda Accord,Over 50k
+78126,Vehicle,2020 Ford F-150,Under 20k
+46118,Property,Single Family Home,Under 200k
+40116,Vehicle,2020 Ford F-150,Over 50k
+71822,Vehicle,2015 Honda Accord,20k-50k
+11403,Vehicle,2015 Honda Accord,Over 50k
+62354,Vehicle,2015 Honda Accord,Over 50k
+10609,Property,Single Family Home,200k-500k
+70142,Vehicle,2018 Toyota Camry,Over 50k
+62288,Vehicle,2020 Ford F-150,20k-50k
+44787,Vehicle,2015 Honda Accord,20k-50k
+58653,Property,Townhouse,Over 500k
+14268,Property,Single Family Home,Over 500k
+52655,Property,Townhouse,Over 500k
+46651,Vehicle,2015 Honda Accord,20k-50k
+71995,Property,Single Family Home,Over 500k
+17869,Vehicle,2020 Ford F-150,Under 20k
+99074,Property,Townhouse,Over 500k
+70784,Vehicle,2018 Toyota Camry,Over 50k
+45058,Vehicle,2020 Ford F-150,Under 20k
+23501,Vehicle,2018 Toyota Camry,Under 20k
+47247,Vehicle,2018 Toyota Camry,20k-50k
+69840,Vehicle,2018 Toyota Camry,Under 20k
+78592,Vehicle,2015 Honda Accord,20k-50k
+34716,Property,Single Family Home,Under 200k
+47313,Vehicle,2018 Toyota Camry,Over 50k
+34371,Property,Single Family Home,Under 200k
+53286,Property,Townhouse,200k-500k
+36106,Vehicle,2020 Ford F-150,20k-50k
+57241,Vehicle,2018 Toyota Camry,Over 50k
+88146,Vehicle,2020 Ford F-150,Under 20k
+67503,Vehicle,2015 Honda Accord,20k-50k
+71393,Property,Townhouse,Over 500k
+57720,Property,Townhouse,Under 200k
+22616,Vehicle,2018 Toyota Camry,20k-50k
+43546,Vehicle,2020 Ford F-150,Under 20k
+44840,Vehicle,2015 Honda Accord,20k-50k
+83193,Property,Single Family Home,Over 500k
+56179,Vehicle,2018 Toyota Camry,Over 50k
+62047,Vehicle,2020 Ford F-150,Under 20k
+84798,Vehicle,2018 Toyota Camry,Under 20k
+52558,Property,Single Family Home,200k-500k
+64594,Property,Single Family Home,200k-500k
+68407,Vehicle,2018 Toyota Camry,Over 50k
+27088,Property,Townhouse,Under 200k
+21743,Property,Condominium,Under 200k
+15882,Vehicle,2015 Honda Accord,Over 50k
+49992,Property,Single Family Home,200k-500k
+59362,Vehicle,2020 Ford F-150,Over 50k
+24141,Property,Townhouse,Under 200k
+83490,Vehicle,2020 Ford F-150,Over 50k
+92023,Property,Condominium,Under 200k
+30021,Property,Single Family Home,Over 500k
+96013,Property,Condominium,Over 500k
+93472,Property,Single Family Home,200k-500k
+71441,Vehicle,2020 Ford F-150,Under 20k
+67577,Vehicle,2020 Ford F-150,Under 20k
+78242,Property,Condominium,200k-500k
+62171,Vehicle,2020 Ford F-150,Over 50k
+81618,Vehicle,2015 Honda Accord,Over 50k
+68903,Vehicle,2015 Honda Accord,20k-50k
+31249,Vehicle,2018 Toyota Camry,20k-50k
+11600,Property,Condominium,200k-500k
+92396,Property,Single Family Home,Under 200k
+33363,Vehicle,2018 Toyota Camry,Over 50k
+18869,Vehicle,2015 Honda Accord,20k-50k
+21491,Vehicle,2020 Ford F-150,Over 50k
+89876,Property,Townhouse,200k-500k
+93558,Property,Condominium,Under 200k
+90739,Property,Condominium,200k-500k
+17342,Vehicle,2020 Ford F-150,Under 20k
+54453,Property,Condominium,200k-500k
+41148,Vehicle,2015 Honda Accord,20k-50k
+54579,Vehicle,2020 Ford F-150,20k-50k
+15771,Vehicle,2018 Toyota Camry,Under 20k
+46261,Property,Single Family Home,200k-500k
+85246,Vehicle,2018 Toyota Camry,Under 20k
+33459,Property,Single Family Home,200k-500k
+22748,Vehicle,2015 Honda Accord,20k-50k
+13966,Vehicle,2020 Ford F-150,Under 20k
+49599,Property,Condominium,Under 200k
+81372,Property,Single Family Home,200k-500k
+19123,Property,Townhouse,Under 200k
+79632,Vehicle,2015 Honda Accord,Under 20k
+90149,Vehicle,2018 Toyota Camry,Over 50k
+87353,Property,Single Family Home,Over 500k
+27600,Property,Townhouse,Under 200k
+76770,Property,Townhouse,200k-500k
+14963,Vehicle,2018 Toyota Camry,Under 20k
+99662,Vehicle,2015 Honda Accord,Over 50k
+47907,Property,Condominium,Over 500k
+73538,Vehicle,2020 Ford F-150,Over 50k
+96396,Vehicle,2020 Ford F-150,Over 50k
+60222,Vehicle,2015 Honda Accord,Under 20k
+40626,Vehicle,2015 Honda Accord,20k-50k
+66595,Vehicle,2015 Honda Accord,20k-50k
+51060,Property,Condominium,200k-500k
+25725,Vehicle,2015 Honda Accord,Under 20k
+65965,Vehicle,2015 Honda Accord,Over 50k
+33388,Vehicle,2015 Honda Accord,Over 50k
+29510,Vehicle,2015 Honda Accord,Under 20k
+80795,Property,Single Family Home,200k-500k
+20545,Vehicle,2015 Honda Accord,20k-50k
+13324,Vehicle,2018 Toyota Camry,Over 50k
+95701,Property,Townhouse,Over 500k
+11882,Vehicle,2018 Toyota Camry,Under 20k
+65864,Property,Townhouse,200k-500k
+82536,Vehicle,2015 Honda Accord,Under 20k
+21683,Vehicle,2015 Honda Accord,Under 20k
+92207,Vehicle,2015 Honda Accord,Under 20k
+24769,Property,Townhouse,200k-500k
+80432,Property,Townhouse,Under 200k
+64079,Property,Single Family Home,Under 200k
+45349,Property,Condominium,200k-500k
+21334,Vehicle,2018 Toyota Camry,20k-50k
+87564,Vehicle,2015 Honda Accord,Over 50k
+38574,Vehicle,2020 Ford F-150,Over 50k
+92157,Vehicle,2015 Honda Accord,Over 50k
+54000,Property,Condominium,200k-500k
+80730,Property,Townhouse,Over 500k
+75726,Property,Condominium,200k-500k
+20508,Vehicle,2015 Honda Accord,20k-50k
+72115,Vehicle,2020 Ford F-150,Over 50k
+73720,Property,Single Family Home,Under 200k
+69759,Property,Single Family Home,Over 500k
+67788,Vehicle,2015 Honda Accord,20k-50k
+10562,Vehicle,2020 Ford F-150,Over 50k
+72781,Property,Condominium,200k-500k
+80570,Property,Condominium,200k-500k
+11597,Property,Condominium,Under 200k
+88372,Property,Townhouse,200k-500k
+70570,Vehicle,2015 Honda Accord,Under 20k
+30188,Vehicle,2018 Toyota Camry,Under 20k
+74625,Property,Townhouse,Over 500k
+17669,Property,Condominium,200k-500k
+77353,Vehicle,2018 Toyota Camry,20k-50k
+56088,Vehicle,2015 Honda Accord,Under 20k
+24937,Property,Townhouse,200k-500k
+13769,Vehicle,2015 Honda Accord,Over 50k
+66524,Vehicle,2020 Ford F-150,20k-50k
+87018,Vehicle,2018 Toyota Camry,Under 20k
+22989,Vehicle,2018 Toyota Camry,20k-50k
+34264,Property,Condominium,Over 500k
+57349,Vehicle,2015 Honda Accord,20k-50k
+34744,Property,Condominium,Over 500k
+23332,Property,Condominium,Under 200k
+72367,Property,Single Family Home,Under 200k
+33474,Vehicle,2015 Honda Accord,Over 50k
+76164,Property,Condominium,Under 200k
+14306,Property,Condominium,200k-500k
+85000,Vehicle,2020 Ford F-150,Over 50k
+13525,Vehicle,2015 Honda Accord,Over 50k
+32253,Property,Condominium,200k-500k
+52260,Vehicle,2018 Toyota Camry,20k-50k
+80232,Vehicle,2015 Honda Accord,Over 50k
+79607,Property,Condominium,Over 500k
+69405,Vehicle,2020 Ford F-150,20k-50k
+78454,Vehicle,2015 Honda Accord,Over 50k
+94678,Property,Condominium,200k-500k
+30887,Property,Townhouse,Over 500k
+18333,Vehicle,2015 Honda Accord,Under 20k
+41205,Property,Townhouse,200k-500k
+87264,Property,Single Family Home,Under 200k
+50392,Property,Condominium,Over 500k
+40983,Vehicle,2020 Ford F-150,Under 20k
+94466,Property,Townhouse,200k-500k
+76366,Vehicle,2018 Toyota Camry,20k-50k
+92352,Property,Townhouse,Under 200k
+44167,Vehicle,2020 Ford F-150,20k-50k
+44312,Property,Townhouse,200k-500k
+39423,Vehicle,2018 Toyota Camry,Over 50k
+13771,Vehicle,2020 Ford F-150,20k-50k
+65481,Property,Townhouse,200k-500k
+91219,Property,Condominium,Under 200k
+79523,Property,Single Family Home,Over 500k
+77760,Vehicle,2015 Honda Accord,20k-50k
+14700,Property,Single Family Home,Under 200k
+26207,Property,Townhouse,200k-500k
+33667,Property,Townhouse,Under 200k
+69513,Property,Condominium,Under 200k
+22130,Vehicle,2020 Ford F-150,Under 20k
+50645,Property,Single Family Home,200k-500k
+22182,Property,Single Family Home,200k-500k
+49373,Property,Condominium,Over 500k
+70903,Property,Condominium,Under 200k
+51149,Vehicle,2020 Ford F-150,Over 50k
+10766,Property,Townhouse,Over 500k
+49669,Property,Condominium,Over 500k
+35023,Property,Single Family Home,Under 200k
+23456,Property,Townhouse,Over 500k
+79246,Vehicle,2020 Ford F-150,Under 20k
+35192,Property,Condominium,200k-500k
+71908,Property,Condominium,Under 200k
+57026,Property,Townhouse,Under 200k
+56562,Vehicle,2018 Toyota Camry,Over 50k
+89908,Property,Condominium,Under 200k
+53857,Vehicle,2020 Ford F-150,20k-50k
+29871,Vehicle,2020 Ford F-150,20k-50k
+54342,Property,Townhouse,Over 500k
+99243,Vehicle,2020 Ford F-150,20k-50k
+35859,Property,Single Family Home,Over 500k
+13069,Property,Single Family Home,200k-500k
+68816,Property,Townhouse,Under 200k
+98137,Vehicle,2015 Honda Accord,Over 50k
+65690,Vehicle,2018 Toyota Camry,20k-50k
+64646,Vehicle,2020 Ford F-150,Under 20k
+25566,Property,Single Family Home,Over 500k
+33996,Property,Townhouse,200k-500k
+76160,Vehicle,2015 Honda Accord,20k-50k
+46356,Property,Townhouse,Under 200k
+84743,Vehicle,2020 Ford F-150,Under 20k
+89541,Property,Condominium,Over 500k
+32040,Vehicle,2018 Toyota Camry,20k-50k
+51948,Property,Condominium,200k-500k
+17947,Vehicle,2020 Ford F-150,Over 50k
+36667,Vehicle,2015 Honda Accord,Under 20k
+17887,Vehicle,2018 Toyota Camry,Over 50k
+26118,Property,Condominium,Under 200k
+54778,Vehicle,2015 Honda Accord,Over 50k
+61483,Property,Single Family Home,200k-500k
+35295,Vehicle,2015 Honda Accord,Under 20k
+14822,Vehicle,2020 Ford F-150,Under 20k
+98103,Vehicle,2018 Toyota Camry,20k-50k
+90538,Vehicle,2020 Ford F-150,Over 50k
+71156,Vehicle,2015 Honda Accord,Under 20k
+39573,Property,Townhouse,200k-500k
+72072,Property,Townhouse,200k-500k
+59465,Property,Condominium,200k-500k
+40554,Vehicle,2018 Toyota Camry,Under 20k
+88010,Vehicle,2015 Honda Accord,Under 20k
+86614,Vehicle,2018 Toyota Camry,Over 50k
+17512,Property,Condominium,Under 200k
+88612,Property,Condominium,200k-500k
+91778,Property,Single Family Home,200k-500k
+82704,Property,Condominium,Over 500k
+42239,Vehicle,2020 Ford F-150,Under 20k
+79065,Vehicle,2018 Toyota Camry,20k-50k
+80184,Property,Townhouse,Under 200k
+31945,Vehicle,2018 Toyota Camry,20k-50k
+62552,Property,Condominium,Under 200k
+21013,Vehicle,2015 Honda Accord,20k-50k
+94587,Vehicle,2015 Honda Accord,20k-50k
+35774,Vehicle,2018 Toyota Camry,20k-50k
+46942,Property,Condominium,Under 200k
+86939,Property,Townhouse,Over 500k
+50051,Property,Townhouse,Under 200k
+84473,Property,Townhouse,Over 500k
+14202,Vehicle,2020 Ford F-150,Over 50k
+63852,Property,Single Family Home,200k-500k
+50673,Property,Condominium,Under 200k
+55453,Property,Condominium,200k-500k
+30700,Property,Single Family Home,Over 500k
+31605,Vehicle,2020 Ford F-150,Over 50k
+80078,Vehicle,2015 Honda Accord,20k-50k
+93203,Property,Condominium,Under 200k
+99123,Property,Single Family Home,Under 200k
+40462,Vehicle,2018 Toyota Camry,20k-50k
+63883,Vehicle,2015 Honda Accord,Under 20k
+53522,Property,Condominium,Under 200k
+41922,Vehicle,2020 Ford F-150,Under 20k
+51620,Vehicle,2015 Honda Accord,Under 20k
+89700,Vehicle,2020 Ford F-150,Under 20k
+65868,Property,Single Family Home,Over 500k
+59508,Vehicle,2018 Toyota Camry,Under 20k
+30027,Vehicle,2018 Toyota Camry,20k-50k
+59054,Property,Condominium,200k-500k
+43457,Vehicle,2020 Ford F-150,20k-50k
+97251,Property,Townhouse,Under 200k
+20531,Property,Condominium,200k-500k
+55140,Property,Condominium,Over 500k
+66485,Property,Single Family Home,Under 200k
+67767,Property,Townhouse,Under 200k
+97205,Vehicle,2015 Honda Accord,Over 50k
+51317,Vehicle,2020 Ford F-150,Under 20k
+46630,Property,Townhouse,Over 500k
+52667,Property,Townhouse,Under 200k
+28764,Vehicle,2015 Honda Accord,20k-50k
+41897,Vehicle,2020 Ford F-150,Over 50k
+80063,Property,Townhouse,200k-500k
+67273,Vehicle,2018 Toyota Camry,20k-50k
+50737,Property,Single Family Home,Under 200k
+51409,Property,Townhouse,Over 500k
+72689,Property,Single Family Home,Under 200k
+33464,Vehicle,2018 Toyota Camry,Under 20k
+47098,Vehicle,2015 Honda Accord,Under 20k
+73234,Property,Condominium,200k-500k
+17383,Property,Condominium,Under 200k
+88139,Vehicle,2020 Ford F-150,Over 50k
+94070,Property,Condominium,200k-500k
+23033,Vehicle,2018 Toyota Camry,20k-50k
+96321,Property,Townhouse,200k-500k
+76341,Vehicle,2020 Ford F-150,20k-50k
+51017,Property,Townhouse,Under 200k
+38316,Property,Single Family Home,Over 500k
+92984,Vehicle,2015 Honda Accord,20k-50k
+79660,Property,Townhouse,Under 200k
+50180,Property,Townhouse,Under 200k
+82308,Property,Condominium,200k-500k
+64820,Vehicle,2015 Honda Accord,20k-50k
+21814,Property,Condominium,Under 200k
+11821,Vehicle,2015 Honda Accord,Under 20k
+39500,Vehicle,2018 Toyota Camry,Over 50k
+48019,Vehicle,2020 Ford F-150,20k-50k
+17536,Property,Condominium,Under 200k
+30147,Vehicle,2020 Ford F-150,20k-50k
+31211,Property,Townhouse,Over 500k
+72822,Vehicle,2018 Toyota Camry,20k-50k
+12772,Vehicle,2018 Toyota Camry,Under 20k
+66223,Property,Condominium,Over 500k
+90098,Property,Single Family Home,Over 500k
+59853,Vehicle,2015 Honda Accord,Over 50k
+64797,Property,Condominium,Over 500k
+99517,Vehicle,2015 Honda Accord,20k-50k
+25775,Property,Condominium,Over 500k
+15742,Property,Single Family Home,Under 200k
+64919,Vehicle,2015 Honda Accord,Under 20k
+77303,Vehicle,2015 Honda Accord,Under 20k
+78822,Property,Townhouse,Over 500k
+94202,Property,Condominium,Under 200k
+17505,Property,Single Family Home,Under 200k
+92081,Vehicle,2015 Honda Accord,20k-50k
+75006,Vehicle,2015 Honda Accord,Under 20k
+65888,Vehicle,2020 Ford F-150,20k-50k
+42550,Vehicle,2015 Honda Accord,Under 20k
+83774,Vehicle,2018 Toyota Camry,Under 20k
+64432,Property,Condominium,200k-500k
+39428,Property,Townhouse,200k-500k
+29689,Property,Single Family Home,Over 500k
+51976,Property,Townhouse,Under 200k
+56217,Vehicle,2015 Honda Accord,Under 20k
+79792,Vehicle,2020 Ford F-150,Over 50k
+72118,Vehicle,2020 Ford F-150,Over 50k
+17322,Vehicle,2020 Ford F-150,Under 20k
+28517,Vehicle,2020 Ford F-150,Over 50k
+68192,Property,Single Family Home,Over 500k
+84981,Property,Condominium,Over 500k
+89309,Vehicle,2018 Toyota Camry,20k-50k
+53970,Vehicle,2018 Toyota Camry,Over 50k
+15987,Vehicle,2015 Honda Accord,20k-50k
+53426,Vehicle,2015 Honda Accord,20k-50k
+31108,Vehicle,2015 Honda Accord,20k-50k
+37370,Vehicle,2018 Toyota Camry,20k-50k
+33486,Property,Condominium,Under 200k
+67780,Property,Townhouse,Under 200k
+11041,Vehicle,2020 Ford F-150,20k-50k
+33628,Property,Condominium,200k-500k
+84475,Vehicle,2018 Toyota Camry,Under 20k
+45901,Property,Single Family Home,Under 200k
+31565,Vehicle,2015 Honda Accord,Under 20k
+36025,Vehicle,2018 Toyota Camry,20k-50k
+24890,Property,Townhouse,Over 500k
+31771,Vehicle,2015 Honda Accord,Under 20k
+95054,Vehicle,2020 Ford F-150,Under 20k
+47359,Property,Single Family Home,200k-500k
+97518,Vehicle,2015 Honda Accord,Over 50k
+10996,Property,Condominium,Under 200k
+30103,Property,Townhouse,200k-500k
+32769,Property,Single Family Home,Under 200k
+13360,Vehicle,2018 Toyota Camry,Under 20k
+42145,Vehicle,2020 Ford F-150,Under 20k
+33675,Property,Townhouse,Under 200k
+59185,Property,Condominium,Under 200k
+10657,Vehicle,2020 Ford F-150,Under 20k
+38804,Property,Condominium,Under 200k
+32670,Property,Condominium,Under 200k
+89599,Property,Condominium,200k-500k
+25027,Vehicle,2018 Toyota Camry,Under 20k
+84379,Property,Single Family Home,Under 200k
+99408,Vehicle,2018 Toyota Camry,Under 20k
+47360,Property,Condominium,200k-500k
+64405,Property,Condominium,Under 200k
+13838,Vehicle,2020 Ford F-150,Under 20k
+44037,Vehicle,2018 Toyota Camry,Over 50k
+29398,Property,Condominium,200k-500k
+56269,Vehicle,2018 Toyota Camry,20k-50k
+77361,Vehicle,2018 Toyota Camry,Under 20k
+34635,Vehicle,2015 Honda Accord,20k-50k
+13746,Vehicle,2018 Toyota Camry,Over 50k
+22820,Vehicle,2018 Toyota Camry,Over 50k
+16964,Property,Townhouse,Over 500k
+36683,Vehicle,2015 Honda Accord,Under 20k
+28590,Vehicle,2015 Honda Accord,20k-50k
+71940,Vehicle,2018 Toyota Camry,Under 20k
+81527,Property,Condominium,Under 200k
+93859,Property,Single Family Home,Under 200k
+93720,Property,Townhouse,200k-500k
+50543,Property,Townhouse,Over 500k
+71121,Vehicle,2018 Toyota Camry,Under 20k
+10667,Property,Townhouse,Under 200k
+66629,Property,Condominium,Under 200k
+32715,Property,Condominium,Under 200k
+67264,Property,Single Family Home,Over 500k
+65170,Property,Single Family Home,200k-500k
+70661,Vehicle,2018 Toyota Camry,Under 20k
+98396,Vehicle,2015 Honda Accord,Under 20k
+91744,Property,Condominium,Over 500k
+63026,Vehicle,2020 Ford F-150,Under 20k
+36260,Property,Condominium,Under 200k
+47148,Vehicle,2015 Honda Accord,20k-50k
+46294,Property,Condominium,Over 500k
+46482,Property,Townhouse,200k-500k
+86116,Vehicle,2020 Ford F-150,Under 20k
+65057,Vehicle,2018 Toyota Camry,Under 20k
+59496,Vehicle,2020 Ford F-150,20k-50k
+92459,Vehicle,2020 Ford F-150,Under 20k
+75647,Vehicle,2015 Honda Accord,20k-50k
+75367,Vehicle,2020 Ford F-150,Under 20k
+85413,Vehicle,2018 Toyota Camry,Over 50k
+44194,Vehicle,2015 Honda Accord,Under 20k
+88400,Vehicle,2020 Ford F-150,Over 50k
+80016,Property,Condominium,Over 500k
+67216,Vehicle,2015 Honda Accord,Under 20k
+26608,Vehicle,2020 Ford F-150,Under 20k
+36982,Property,Single Family Home,Over 500k
+55434,Property,Condominium,Under 200k
+95184,Vehicle,2015 Honda Accord,20k-50k
+60418,Vehicle,2018 Toyota Camry,Over 50k
+38382,Property,Condominium,200k-500k
+85052,Vehicle,2015 Honda Accord,Over 50k
+61721,Property,Single Family Home,Under 200k
+12263,Vehicle,2018 Toyota Camry,20k-50k
+46194,Property,Condominium,Over 500k
+20151,Property,Townhouse,Under 200k
+71693,Property,Single Family Home,Under 200k
+38163,Property,Single Family Home,Over 500k
+79174,Property,Condominium,Over 500k
+25127,Vehicle,2020 Ford F-150,Under 20k
+80466,Property,Single Family Home,Over 500k
+33581,Property,Condominium,Over 500k
+27351,Property,Single Family Home,Under 200k
+87798,Property,Single Family Home,200k-500k
+65927,Property,Townhouse,200k-500k
+31704,Vehicle,2018 Toyota Camry,Over 50k
+32131,Property,Condominium,Under 200k
+69486,Property,Condominium,200k-500k
+52875,Property,Single Family Home,Over 500k
+83160,Property,Townhouse,Under 200k
+93200,Property,Townhouse,200k-500k
+79528,Property,Single Family Home,Under 200k
+52650,Property,Condominium,200k-500k
+13796,Vehicle,2015 Honda Accord,Under 20k
+38697,Property,Single Family Home,Over 500k
+12610,Vehicle,2020 Ford F-150,20k-50k
+61842,Property,Single Family Home,200k-500k
+15542,Property,Condominium,Under 200k
+20030,Property,Condominium,Over 500k
+13071,Property,Single Family Home,Over 500k
+76400,Property,Single Family Home,Over 500k
+83813,Vehicle,2015 Honda Accord,Over 50k
+78603,Vehicle,2018 Toyota Camry,Over 50k
+74058,Vehicle,2020 Ford F-150,Under 20k
+31245,Vehicle,2020 Ford F-150,Under 20k
+48895,Property,Condominium,Over 500k
+71880,Property,Condominium,Under 200k
+34598,Property,Condominium,200k-500k
+58139,Property,Single Family Home,200k-500k
+53274,Vehicle,2020 Ford F-150,20k-50k
+27953,Vehicle,2020 Ford F-150,20k-50k
+51546,Property,Condominium,Under 200k
+67070,Property,Townhouse,Under 200k
+11398,Vehicle,2020 Ford F-150,20k-50k
+62205,Property,Condominium,Over 500k
+13779,Vehicle,2015 Honda Accord,Under 20k
+53603,Property,Condominium,Over 500k
+21005,Property,Single Family Home,Under 200k
+84211,Property,Single Family Home,200k-500k
+50341,Vehicle,2018 Toyota Camry,Over 50k
+67619,Vehicle,2018 Toyota Camry,Under 20k
+37611,Vehicle,2015 Honda Accord,Over 50k
+25112,Property,Single Family Home,Over 500k
+53871,Vehicle,2020 Ford F-150,Over 50k
+43105,Property,Townhouse,Under 200k
+77135,Vehicle,2015 Honda Accord,Over 50k
+31671,Property,Townhouse,200k-500k
+55182,Vehicle,2015 Honda Accord,Over 50k
+62413,Vehicle,2015 Honda Accord,Under 20k
+14564,Vehicle,2015 Honda Accord,20k-50k
+26874,Property,Single Family Home,Over 500k
+75806,Vehicle,2018 Toyota Camry,Under 20k
+77488,Vehicle,2018 Toyota Camry,Under 20k
+33426,Property,Condominium,Over 500k
+28958,Property,Townhouse,Under 200k
+58863,Vehicle,2018 Toyota Camry,20k-50k
+95576,Property,Single Family Home,Under 200k
+46016,Property,Townhouse,200k-500k
+88522,Property,Single Family Home,200k-500k
+83093,Property,Single Family Home,200k-500k
+20303,Vehicle,2020 Ford F-150,Under 20k
+66561,Property,Condominium,200k-500k
+84808,Property,Condominium,Under 200k
+75838,Vehicle,2020 Ford F-150,Over 50k
+60246,Property,Townhouse,Under 200k
+31818,Vehicle,2015 Honda Accord,Under 20k
+52300,Property,Townhouse,200k-500k
+53418,Property,Single Family Home,Over 500k
+25857,Property,Townhouse,Over 500k
+66175,Vehicle,2015 Honda Accord,Under 20k
+22730,Vehicle,2018 Toyota Camry,Under 20k
+14685,Vehicle,2018 Toyota Camry,Under 20k
+30242,Property,Single Family Home,Under 200k
+32335,Property,Condominium,200k-500k
+54874,Vehicle,2020 Ford F-150,Over 50k
+57652,Vehicle,2015 Honda Accord,20k-50k
+42502,Property,Single Family Home,200k-500k
+17977,Property,Condominium,Under 200k
+35873,Vehicle,2015 Honda Accord,Under 20k
+69802,Property,Condominium,200k-500k
+75937,Property,Condominium,200k-500k
+33941,Vehicle,2015 Honda Accord,Over 50k
+61935,Property,Condominium,200k-500k
+58600,Property,Townhouse,Over 500k
+94645,Property,Condominium,200k-500k
+36142,Property,Condominium,Over 500k
+42747,Property,Townhouse,Under 200k
+87307,Property,Condominium,Over 500k
+51151,Property,Townhouse,Over 500k
+66011,Vehicle,2020 Ford F-150,Over 50k
+85342,Property,Townhouse,200k-500k
+19579,Property,Condominium,200k-500k
+48510,Vehicle,2015 Honda Accord,Over 50k
+30002,Vehicle,2020 Ford F-150,Under 20k
+65611,Vehicle,2015 Honda Accord,Over 50k
+67481,Property,Single Family Home,Over 500k
+56974,Property,Townhouse,Under 200k
+18559,Property,Single Family Home,200k-500k
+11215,Property,Townhouse,Under 200k
+77973,Vehicle,2020 Ford F-150,20k-50k
+14485,Vehicle,2018 Toyota Camry,Over 50k
+64404,Property,Single Family Home,Under 200k
+35727,Vehicle,2015 Honda Accord,Under 20k
+96424,Vehicle,2018 Toyota Camry,Over 50k
+35938,Property,Single Family Home,Under 200k
+91436,Vehicle,2020 Ford F-150,Over 50k
+97557,Vehicle,2015 Honda Accord,20k-50k
+26554,Property,Townhouse,Under 200k
+12191,Property,Single Family Home,Over 500k
+23125,Property,Single Family Home,Over 500k
+65215,Vehicle,2020 Ford F-150,Over 50k
+28389,Property,Condominium,Under 200k
+26183,Property,Townhouse,200k-500k
+49167,Vehicle,2018 Toyota Camry,20k-50k
+86674,Vehicle,2015 Honda Accord,Over 50k
+42986,Property,Single Family Home,Over 500k
+73945,Property,Condominium,Under 200k
+98160,Vehicle,2020 Ford F-150,20k-50k
+84308,Property,Condominium,200k-500k
+52534,Vehicle,2020 Ford F-150,Over 50k
+80547,Vehicle,2018 Toyota Camry,20k-50k
+24611,Vehicle,2018 Toyota Camry,Over 50k
+96925,Property,Condominium,Over 500k
+42231,Vehicle,2015 Honda Accord,20k-50k
+90244,Property,Single Family Home,200k-500k
+44544,Vehicle,2018 Toyota Camry,Over 50k
+23737,Vehicle,2020 Ford F-150,Over 50k
+83268,Property,Single Family Home,Under 200k
+50609,Vehicle,2020 Ford F-150,Under 20k
+19307,Vehicle,2015 Honda Accord,20k-50k
+62894,Property,Single Family Home,200k-500k
+36293,Property,Townhouse,Under 200k
+22709,Property,Condominium,Under 200k
+50850,Vehicle,2020 Ford F-150,20k-50k
+68711,Vehicle,2015 Honda Accord,Over 50k
+22947,Property,Single Family Home,Over 500k
+48398,Property,Townhouse,200k-500k
+34651,Vehicle,2020 Ford F-150,20k-50k
+76633,Vehicle,2015 Honda Accord,Under 20k
+25247,Property,Townhouse,Over 500k
+92076,Property,Condominium,Over 500k
+26893,Vehicle,2018 Toyota Camry,Over 50k
+47316,Property,Condominium,200k-500k
+34179,Vehicle,2020 Ford F-150,Under 20k
+15735,Vehicle,2015 Honda Accord,20k-50k
+54025,Property,Condominium,200k-500k
+52160,Property,Single Family Home,200k-500k
+12594,Property,Condominium,200k-500k
+80314,Property,Condominium,Over 500k
+63788,Vehicle,2018 Toyota Camry,Over 50k
+79459,Property,Condominium,Under 200k
+37985,Property,Townhouse,Under 200k
+66594,Property,Single Family Home,200k-500k
+71417,Vehicle,2018 Toyota Camry,Under 20k
+53451,Property,Townhouse,200k-500k
+47976,Vehicle,2018 Toyota Camry,Over 50k
+24858,Property,Condominium,Under 200k
+68632,Vehicle,2020 Ford F-150,Under 20k
+93128,Property,Townhouse,Under 200k
+51755,Vehicle,2018 Toyota Camry,20k-50k
+11399,Property,Single Family Home,Under 200k
+27346,Property,Condominium,200k-500k
+24031,Property,Single Family Home,Over 500k
+86382,Vehicle,2020 Ford F-150,Under 20k
+35249,Property,Condominium,Under 200k
+81040,Property,Townhouse,200k-500k
+55188,Property,Townhouse,200k-500k
+11572,Property,Single Family Home,Under 200k
+51087,Vehicle,2015 Honda Accord,Over 50k
+64997,Property,Condominium,Over 500k
+61287,Vehicle,2015 Honda Accord,Under 20k
+73876,Property,Condominium,Over 500k
+92635,Property,Single Family Home,Over 500k
+58497,Vehicle,2015 Honda Accord,Under 20k
+52183,Property,Condominium,200k-500k
+44866,Property,Condominium,Over 500k
+73249,Property,Condominium,200k-500k
+47022,Vehicle,2020 Ford F-150,Under 20k
+68214,Vehicle,2015 Honda Accord,Under 20k
+28579,Vehicle,2020 Ford F-150,Under 20k
+75100,Property,Townhouse,Under 200k
+18146,Vehicle,2018 Toyota Camry,20k-50k
+94509,Vehicle,2018 Toyota Camry,Over 50k
+12523,Vehicle,2018 Toyota Camry,Over 50k
+86229,Vehicle,2015 Honda Accord,Under 20k
+43590,Vehicle,2020 Ford F-150,Over 50k
+60784,Vehicle,2020 Ford F-150,Under 20k
+38417,Property,Single Family Home,200k-500k
+88215,Vehicle,2015 Honda Accord,Over 50k
+65465,Property,Single Family Home,200k-500k
+72456,Property,Condominium,Over 500k
+18540,Vehicle,2015 Honda Accord,Over 50k
+36568,Vehicle,2018 Toyota Camry,20k-50k
+40345,Property,Townhouse,Under 200k
+63346,Property,Townhouse,Under 200k
+28040,Property,Single Family Home,200k-500k
+85195,Vehicle,2015 Honda Accord,20k-50k
+74117,Vehicle,2018 Toyota Camry,Over 50k
+10078,Vehicle,2018 Toyota Camry,Over 50k
+25869,Vehicle,2018 Toyota Camry,Over 50k
+66167,Vehicle,2018 Toyota Camry,Over 50k
+91295,Property,Single Family Home,Over 500k
+41637,Property,Townhouse,Over 500k
+75807,Property,Condominium,200k-500k
+15218,Property,Townhouse,Under 200k
+33943,Vehicle,2020 Ford F-150,Under 20k
+66357,Property,Single Family Home,Under 200k
+41880,Vehicle,2018 Toyota Camry,20k-50k
+83356,Property,Townhouse,Over 500k
+49759,Property,Townhouse,200k-500k
+76829,Property,Townhouse,Under 200k
+98035,Property,Single Family Home,Over 500k
+47699,Property,Townhouse,Under 200k
+89337,Vehicle,2018 Toyota Camry,20k-50k
+74182,Vehicle,2020 Ford F-150,Under 20k
+55680,Property,Single Family Home,Over 500k
+81142,Property,Townhouse,Over 500k
+59151,Vehicle,2015 Honda Accord,Over 50k
+43398,Vehicle,2018 Toyota Camry,Under 20k
+51044,Vehicle,2018 Toyota Camry,20k-50k
+15234,Property,Single Family Home,Under 200k
+86561,Property,Condominium,200k-500k
+38963,Property,Condominium,200k-500k
+63547,Vehicle,2020 Ford F-150,Under 20k
+12715,Vehicle,2018 Toyota Camry,20k-50k
+45932,Property,Single Family Home,Over 500k
+57123,Property,Townhouse,200k-500k
+86741,Vehicle,2020 Ford F-150,20k-50k
+29533,Property,Townhouse,200k-500k
+65478,Property,Condominium,Under 200k
+34485,Property,Condominium,Under 200k
+58128,Vehicle,2020 Ford F-150,Over 50k
+98804,Property,Condominium,Under 200k
+75949,Vehicle,2020 Ford F-150,20k-50k
+38255,Vehicle,2018 Toyota Camry,20k-50k
+71125,Property,Single Family Home,200k-500k
+20239,Vehicle,2020 Ford F-150,Over 50k
+83608,Vehicle,2018 Toyota Camry,Over 50k
+86758,Property,Townhouse,200k-500k
+28639,Vehicle,2020 Ford F-150,20k-50k
+43442,Vehicle,2018 Toyota Camry,Under 20k
+71463,Vehicle,2020 Ford F-150,Under 20k
+39648,Vehicle,2015 Honda Accord,Under 20k
+42602,Property,Condominium,200k-500k
+17458,Property,Condominium,Over 500k
+66374,Vehicle,2018 Toyota Camry,Over 50k
+74572,Vehicle,2018 Toyota Camry,Over 50k
+20793,Property,Single Family Home,200k-500k
+89451,Vehicle,2018 Toyota Camry,Under 20k
+64784,Property,Condominium,Under 200k
+47024,Property,Single Family Home,Over 500k
+57737,Property,Condominium,200k-500k
+65358,Property,Single Family Home,Over 500k
+74927,Vehicle,2020 Ford F-150,20k-50k
+45841,Property,Townhouse,Under 200k
+15834,Vehicle,2015 Honda Accord,20k-50k
+19975,Property,Single Family Home,200k-500k
+47690,Property,Townhouse,Over 500k
+43841,Vehicle,2015 Honda Accord,Over 50k
+19991,Vehicle,2018 Toyota Camry,Under 20k
+73077,Property,Condominium,200k-500k
+54839,Vehicle,2020 Ford F-150,Under 20k
+34922,Vehicle,2018 Toyota Camry,Under 20k
+10487,Property,Single Family Home,Under 200k
+87710,Property,Single Family Home,200k-500k
+17197,Property,Condominium,Over 500k
+47375,Vehicle,2015 Honda Accord,Over 50k
+37827,Property,Townhouse,Under 200k
+23164,Vehicle,2015 Honda Accord,20k-50k
+83556,Vehicle,2015 Honda Accord,20k-50k
+63465,Vehicle,2015 Honda Accord,Over 50k
+27853,Vehicle,2020 Ford F-150,Under 20k
+43152,Vehicle,2020 Ford F-150,20k-50k
+38591,Vehicle,2015 Honda Accord,20k-50k
+59640,Vehicle,2020 Ford F-150,20k-50k
+43044,Property,Condominium,Under 200k
+65856,Property,Single Family Home,Under 200k
+38909,Property,Single Family Home,200k-500k
+45626,Property,Condominium,200k-500k
+79248,Property,Single Family Home,Under 200k
+86833,Property,Townhouse,Under 200k
+39829,Vehicle,2015 Honda Accord,20k-50k
+67839,Property,Townhouse,Over 500k
+42809,Vehicle,2018 Toyota Camry,Under 20k
+21627,Vehicle,2018 Toyota Camry,Over 50k
+40699,Property,Townhouse,Under 200k
+66599,Vehicle,2015 Honda Accord,Under 20k
+66966,Property,Single Family Home,Over 500k
+68859,Property,Condominium,200k-500k
+25118,Vehicle,2018 Toyota Camry,Over 50k
+40382,Property,Condominium,200k-500k
+74291,Property,Single Family Home,Over 500k
+54260,Vehicle,2015 Honda Accord,20k-50k
+73016,Vehicle,2018 Toyota Camry,20k-50k
+44184,Vehicle,2020 Ford F-150,Over 50k
+51171,Vehicle,2015 Honda Accord,Over 50k
+91922,Vehicle,2015 Honda Accord,Over 50k
+17957,Vehicle,2015 Honda Accord,Over 50k
+72081,Property,Townhouse,200k-500k
+32396,Property,Single Family Home,200k-500k
+50577,Property,Townhouse,Under 200k
+98572,Vehicle,2020 Ford F-150,Over 50k
+79514,Vehicle,2015 Honda Accord,20k-50k
+14920,Vehicle,2015 Honda Accord,20k-50k
+28535,Vehicle,2018 Toyota Camry,Under 20k
+74563,Vehicle,2018 Toyota Camry,Under 20k
+61031,Property,Condominium,200k-500k
+64397,Vehicle,2018 Toyota Camry,Under 20k
+10402,Property,Single Family Home,Over 500k
+39601,Vehicle,2015 Honda Accord,20k-50k
+64823,Property,Townhouse,200k-500k
+41149,Property,Condominium,Over 500k
+78191,Vehicle,2020 Ford F-150,Over 50k
+76725,Vehicle,2020 Ford F-150,Under 20k
+25181,Property,Condominium,Under 200k
+37782,Vehicle,2020 Ford F-150,Under 20k
+33826,Property,Condominium,Over 500k
+94115,Property,Townhouse,200k-500k
+91105,Vehicle,2018 Toyota Camry,20k-50k
+83126,Property,Townhouse,Over 500k
+52700,Property,Single Family Home,Over 500k
+89954,Vehicle,2020 Ford F-150,20k-50k
+63336,Property,Condominium,Under 200k
+45002,Vehicle,2018 Toyota Camry,20k-50k
+59177,Property,Single Family Home,200k-500k
+68106,Property,Condominium,Over 500k
+63955,Property,Condominium,Over 500k
+18754,Property,Condominium,Over 500k
+36557,Vehicle,2020 Ford F-150,Over 50k
+97770,Property,Single Family Home,Over 500k
+32111,Property,Townhouse,Under 200k
+62213,Vehicle,2015 Honda Accord,Under 20k
+87200,Vehicle,2015 Honda Accord,Under 20k
+40360,Vehicle,2018 Toyota Camry,Over 50k
+81381,Vehicle,2020 Ford F-150,Under 20k
+59298,Vehicle,2015 Honda Accord,20k-50k
+44722,Property,Single Family Home,Under 200k
+99373,Property,Single Family Home,200k-500k
+96810,Vehicle,2020 Ford F-150,Over 50k
+13436,Property,Single Family Home,200k-500k
+76296,Property,Townhouse,200k-500k
+58323,Vehicle,2015 Honda Accord,20k-50k
+59090,Vehicle,2015 Honda Accord,Over 50k
+45291,Property,Condominium,Under 200k
+60997,Vehicle,2015 Honda Accord,20k-50k
+58395,Property,Single Family Home,Under 200k
+35448,Vehicle,2018 Toyota Camry,Under 20k
+45275,Property,Townhouse,200k-500k
+22763,Property,Condominium,200k-500k
+90703,Property,Townhouse,Over 500k
+53370,Property,Condominium,Under 200k
+80955,Property,Single Family Home,200k-500k
+53554,Property,Townhouse,Over 500k
+52726,Property,Townhouse,200k-500k
+78785,Vehicle,2015 Honda Accord,Over 50k
+29622,Vehicle,2018 Toyota Camry,Over 50k
+27527,Vehicle,2015 Honda Accord,Over 50k
+44392,Property,Townhouse,Over 500k
+70851,Property,Townhouse,200k-500k
+41600,Property,Townhouse,200k-500k
+34398,Vehicle,2018 Toyota Camry,Under 20k
+19877,Property,Townhouse,200k-500k
+44967,Property,Single Family Home,Over 500k
+85708,Property,Townhouse,Over 500k
+79074,Property,Condominium,200k-500k
+62052,Property,Single Family Home,200k-500k
+97470,Property,Townhouse,Over 500k
+85060,Vehicle,2015 Honda Accord,Under 20k
+86923,Vehicle,2015 Honda Accord,Over 50k
+87789,Property,Single Family Home,Under 200k
+98268,Property,Condominium,200k-500k
+91654,Property,Condominium,200k-500k
+46968,Vehicle,2015 Honda Accord,Under 20k
+59227,Property,Townhouse,Over 500k
+55251,Vehicle,2020 Ford F-150,Under 20k
+43994,Property,Single Family Home,200k-500k
+66521,Property,Townhouse,200k-500k
+39076,Property,Condominium,200k-500k
+58613,Property,Townhouse,200k-500k
+17785,Vehicle,2015 Honda Accord,20k-50k
+77669,Property,Townhouse,Over 500k
+35622,Vehicle,2018 Toyota Camry,Over 50k
+13249,Property,Condominium,Over 500k
+53746,Vehicle,2020 Ford F-150,Under 20k
+78762,Vehicle,2020 Ford F-150,Over 50k
+87137,Vehicle,2020 Ford F-150,Over 50k
+42675,Vehicle,2018 Toyota Camry,Over 50k
+93739,Property,Single Family Home,200k-500k
+73564,Vehicle,2020 Ford F-150,20k-50k
+47893,Property,Single Family Home,Over 500k
+77576,Property,Condominium,200k-500k
+84915,Vehicle,2018 Toyota Camry,Under 20k
+47980,Vehicle,2020 Ford F-150,20k-50k
+84853,Property,Single Family Home,Over 500k
+21157,Property,Townhouse,Over 500k
+83359,Property,Condominium,Under 200k
+43901,Property,Condominium,Under 200k
+86157,Vehicle,2018 Toyota Camry,20k-50k
+44818,Vehicle,2018 Toyota Camry,Under 20k
+85218,Vehicle,2020 Ford F-150,Over 50k
+18932,Property,Townhouse,Over 500k
+24150,Vehicle,2020 Ford F-150,20k-50k
+74958,Property,Condominium,200k-500k
+18563,Property,Townhouse,Under 200k
+68045,Vehicle,2015 Honda Accord,Over 50k
+90924,Property,Condominium,200k-500k
+96495,Vehicle,2018 Toyota Camry,Over 50k
+72191,Vehicle,2020 Ford F-150,Over 50k
+44066,Vehicle,2020 Ford F-150,20k-50k
+82974,Property,Townhouse,Over 500k
+84869,Vehicle,2020 Ford F-150,Under 20k
+93038,Vehicle,2015 Honda Accord,Over 50k
+25520,Property,Condominium,Over 500k
+33183,Property,Single Family Home,Over 500k
+72204,Property,Townhouse,Over 500k
+63549,Vehicle,2018 Toyota Camry,Over 50k
+55314,Property,Townhouse,Under 200k
+57451,Vehicle,2018 Toyota Camry,Over 50k
+47416,Vehicle,2018 Toyota Camry,20k-50k
+74131,Vehicle,2018 Toyota Camry,20k-50k
+89526,Property,Condominium,Under 200k
+53387,Property,Single Family Home,Under 200k
+46549,Property,Townhouse,Over 500k
+24044,Vehicle,2018 Toyota Camry,Over 50k
+30316,Property,Townhouse,Over 500k
+80837,Vehicle,2015 Honda Accord,Under 20k
+75531,Property,Townhouse,200k-500k
+11953,Vehicle,2018 Toyota Camry,Under 20k
+81793,Vehicle,2020 Ford F-150,20k-50k
+82133,Property,Single Family Home,Over 500k
+33904,Property,Single Family Home,200k-500k
+19676,Vehicle,2020 Ford F-150,20k-50k
+78523,Property,Single Family Home,Over 500k
+70176,Property,Condominium,200k-500k
+14015,Vehicle,2018 Toyota Camry,20k-50k
+69579,Property,Townhouse,Under 200k
+51203,Property,Townhouse,200k-500k
+87623,Property,Single Family Home,200k-500k
+23793,Property,Condominium,200k-500k
+38777,Property,Single Family Home,Under 200k
+21660,Property,Single Family Home,Over 500k
+18639,Property,Single Family Home,200k-500k
+34370,Vehicle,2015 Honda Accord,Over 50k
+99192,Property,Single Family Home,Over 500k
+84381,Property,Townhouse,Under 200k
+91842,Property,Townhouse,Under 200k
+97030,Property,Townhouse,Over 500k
+65138,Property,Single Family Home,200k-500k
+35589,Vehicle,2015 Honda Accord,Over 50k
+61573,Property,Single Family Home,Under 200k
+24043,Property,Condominium,200k-500k
+68351,Property,Condominium,Under 200k
+33886,Vehicle,2018 Toyota Camry,Under 20k
+55485,Vehicle,2015 Honda Accord,Under 20k
+94399,Vehicle,2018 Toyota Camry,Over 50k
+76385,Property,Townhouse,Under 200k
+58994,Property,Townhouse,Over 500k
+60706,Property,Single Family Home,200k-500k
+50207,Vehicle,2015 Honda Accord,20k-50k
+37854,Property,Single Family Home,200k-500k
+50332,Property,Condominium,Over 500k
+11827,Vehicle,2020 Ford F-150,20k-50k
+82939,Vehicle,2018 Toyota Camry,Over 50k
+11110,Vehicle,2020 Ford F-150,Under 20k
+34778,Property,Condominium,200k-500k
+84126,Vehicle,2018 Toyota Camry,Under 20k
+22346,Vehicle,2018 Toyota Camry,Over 50k
+89777,Property,Condominium,Under 200k
+33282,Property,Single Family Home,Under 200k
+78799,Vehicle,2020 Ford F-150,Under 20k
+38707,Property,Condominium,Over 500k
+22576,Property,Townhouse,200k-500k
+38595,Property,Townhouse,Under 200k
+75678,Vehicle,2020 Ford F-150,Over 50k
+21024,Vehicle,2018 Toyota Camry,20k-50k
+89253,Vehicle,2018 Toyota Camry,20k-50k
+29248,Vehicle,2020 Ford F-150,20k-50k
+79966,Property,Condominium,200k-500k
+83361,Property,Townhouse,Under 200k
+20164,Vehicle,2015 Honda Accord,Under 20k
+93326,Property,Single Family Home,Under 200k
+26577,Vehicle,2018 Toyota Camry,20k-50k
+88111,Property,Townhouse,Under 200k
+25553,Property,Single Family Home,Under 200k
+50494,Vehicle,2018 Toyota Camry,20k-50k
+31890,Property,Single Family Home,200k-500k
+70378,Property,Single Family Home,Over 500k
+54752,Property,Single Family Home,Over 500k
+92483,Vehicle,2018 Toyota Camry,Under 20k
+51915,Vehicle,2020 Ford F-150,Under 20k
+74798,Vehicle,2015 Honda Accord,Under 20k
+42260,Property,Condominium,Under 200k
+34917,Property,Condominium,200k-500k
+55876,Vehicle,2015 Honda Accord,Over 50k
+22932,Property,Townhouse,Over 500k
+97322,Vehicle,2020 Ford F-150,20k-50k
+31153,Vehicle,2020 Ford F-150,Under 20k
+63087,Property,Condominium,Over 500k
+79674,Property,Single Family Home,Under 200k
+52461,Property,Condominium,Under 200k
+18291,Vehicle,2018 Toyota Camry,Under 20k
+98241,Vehicle,2020 Ford F-150,20k-50k
+17890,Vehicle,2018 Toyota Camry,Over 50k
+36448,Vehicle,2020 Ford F-150,Under 20k
+88897,Property,Single Family Home,200k-500k
+93545,Vehicle,2015 Honda Accord,Under 20k
+25866,Property,Single Family Home,200k-500k
+83565,Property,Townhouse,200k-500k
+60548,Vehicle,2015 Honda Accord,Under 20k
+93229,Property,Single Family Home,Over 500k
+70643,Vehicle,2020 Ford F-150,20k-50k
+42507,Vehicle,2020 Ford F-150,Under 20k
+46148,Property,Single Family Home,200k-500k
+89356,Property,Townhouse,Under 200k
+18022,Property,Single Family Home,Over 500k
+27289,Property,Single Family Home,Under 200k
+23977,Vehicle,2020 Ford F-150,20k-50k
+10303,Property,Condominium,Over 500k
+36830,Property,Condominium,Under 200k
+12453,Property,Single Family Home,Under 200k
+28463,Property,Condominium,200k-500k
+51751,Vehicle,2020 Ford F-150,20k-50k
+30903,Vehicle,2015 Honda Accord,Over 50k
+35856,Property,Townhouse,Under 200k
+89910,Vehicle,2020 Ford F-150,20k-50k
+13806,Vehicle,2020 Ford F-150,Under 20k
+48361,Property,Townhouse,200k-500k
+52089,Property,Townhouse,Over 500k
+92434,Property,Townhouse,Under 200k
+76470,Property,Single Family Home,Under 200k
+77307,Vehicle,2018 Toyota Camry,Over 50k
+92480,Vehicle,2015 Honda Accord,20k-50k
+33003,Property,Townhouse,Under 200k
+99797,Vehicle,2020 Ford F-150,20k-50k
+75417,Vehicle,2015 Honda Accord,Over 50k
+34833,Vehicle,2018 Toyota Camry,Under 20k
+75274,Vehicle,2018 Toyota Camry,Over 50k
+29779,Property,Townhouse,200k-500k
+97605,Property,Single Family Home,Over 500k
+54517,Property,Condominium,Under 200k
+33170,Property,Condominium,Over 500k
+49053,Property,Single Family Home,200k-500k
+33286,Vehicle,2020 Ford F-150,Over 50k
+88091,Vehicle,2018 Toyota Camry,Over 50k
+47266,Vehicle,2018 Toyota Camry,20k-50k
+68525,Vehicle,2018 Toyota Camry,Over 50k
+65344,Property,Single Family Home,200k-500k
+45409,Vehicle,2018 Toyota Camry,Under 20k
+79990,Property,Single Family Home,200k-500k
+38113,Vehicle,2015 Honda Accord,20k-50k
+10107,Vehicle,2018 Toyota Camry,Over 50k
+88654,Vehicle,2020 Ford F-150,Over 50k
+86284,Property,Single Family Home,200k-500k
+24505,Vehicle,2018 Toyota Camry,20k-50k
+58318,Property,Condominium,Under 200k
+88950,Property,Single Family Home,Under 200k
+87367,Vehicle,2015 Honda Accord,Over 50k
+84839,Property,Single Family Home,Under 200k
+80311,Property,Single Family Home,Over 500k
+25501,Vehicle,2015 Honda Accord,20k-50k
+56998,Property,Single Family Home,Under 200k
+87988,Property,Condominium,Under 200k
+98974,Property,Townhouse,Under 200k
+80957,Vehicle,2015 Honda Accord,20k-50k
+66063,Property,Townhouse,Under 200k
+59050,Vehicle,2018 Toyota Camry,Under 20k
+26368,Property,Condominium,Over 500k
+88745,Vehicle,2018 Toyota Camry,Under 20k
+17386,Property,Townhouse,200k-500k
+45481,Property,Townhouse,Under 200k
+23291,Vehicle,2015 Honda Accord,Over 50k
+68751,Vehicle,2018 Toyota Camry,Over 50k
+25608,Property,Townhouse,200k-500k
+39130,Vehicle,2020 Ford F-150,Over 50k
+76326,Property,Condominium,Under 200k
+68349,Vehicle,2020 Ford F-150,20k-50k
+34640,Property,Townhouse,Under 200k
+27898,Vehicle,2015 Honda Accord,Under 20k
+82627,Property,Condominium,Over 500k
+47681,Vehicle,2018 Toyota Camry,Under 20k
+74261,Vehicle,2018 Toyota Camry,20k-50k
+28043,Vehicle,2018 Toyota Camry,Under 20k
+44848,Property,Single Family Home,Over 500k
+85775,Property,Townhouse,Over 500k
+85640,Vehicle,2015 Honda Accord,Under 20k
+70906,Property,Single Family Home,Over 500k
+55817,Property,Townhouse,200k-500k
+49234,Property,Single Family Home,200k-500k
+76801,Property,Single Family Home,200k-500k
+69029,Vehicle,2015 Honda Accord,20k-50k
+15582,Property,Condominium,Over 500k
+78319,Vehicle,2018 Toyota Camry,Under 20k
+80177,Vehicle,2018 Toyota Camry,Over 50k
+27605,Property,Condominium,Over 500k
+15885,Property,Townhouse,200k-500k
+90434,Vehicle,2015 Honda Accord,Over 50k
+35761,Property,Single Family Home,Over 500k
+87417,Property,Townhouse,200k-500k
+42908,Vehicle,2015 Honda Accord,Under 20k
+61891,Property,Condominium,200k-500k
+46634,Vehicle,2020 Ford F-150,20k-50k
+17798,Property,Townhouse,200k-500k
+43522,Property,Condominium,200k-500k
+24140,Vehicle,2018 Toyota Camry,Over 50k
+17351,Property,Condominium,200k-500k
+54428,Property,Condominium,Over 500k
+31003,Property,Single Family Home,Under 200k
+63413,Property,Single Family Home,Under 200k
+49522,Vehicle,2015 Honda Accord,Under 20k
+86459,Property,Single Family Home,200k-500k
+95399,Property,Single Family Home,200k-500k
+23933,Vehicle,2018 Toyota Camry,Under 20k
+38035,Property,Condominium,200k-500k
+14263,Vehicle,2020 Ford F-150,Over 50k
+40207,Vehicle,2015 Honda Accord,Over 50k
+29403,Property,Townhouse,200k-500k
+12702,Vehicle,2018 Toyota Camry,20k-50k
+21794,Vehicle,2018 Toyota Camry,Under 20k
+85650,Vehicle,2020 Ford F-150,20k-50k
+15325,Property,Condominium,Over 500k
+22119,Vehicle,2020 Ford F-150,Over 50k
+52459,Vehicle,2015 Honda Accord,Under 20k
+17034,Vehicle,2020 Ford F-150,Under 20k
+68554,Property,Single Family Home,200k-500k
+39133,Vehicle,2020 Ford F-150,Over 50k
+92778,Property,Single Family Home,Over 500k
+21174,Vehicle,2015 Honda Accord,Under 20k
+79776,Vehicle,2018 Toyota Camry,20k-50k
+67646,Property,Single Family Home,200k-500k
+44009,Property,Townhouse,Under 200k
+76766,Vehicle,2015 Honda Accord,Under 20k
+67933,Property,Townhouse,Under 200k
+84137,Property,Condominium,200k-500k
+29767,Property,Single Family Home,Under 200k
+26216,Property,Single Family Home,Under 200k
+47683,Vehicle,2015 Honda Accord,20k-50k
+23206,Vehicle,2020 Ford F-150,20k-50k
+65559,Vehicle,2015 Honda Accord,Over 50k
+82189,Vehicle,2015 Honda Accord,Under 20k
+95489,Vehicle,2018 Toyota Camry,20k-50k
+86262,Vehicle,2018 Toyota Camry,Under 20k
+31819,Property,Single Family Home,Over 500k
+24557,Property,Townhouse,Over 500k
+15284,Vehicle,2020 Ford F-150,Under 20k
+14125,Vehicle,2020 Ford F-150,Over 50k
+88966,Property,Townhouse,Under 200k
+28617,Vehicle,2020 Ford F-150,Under 20k
+43820,Vehicle,2020 Ford F-150,20k-50k
+49508,Vehicle,2020 Ford F-150,Over 50k
+42121,Vehicle,2015 Honda Accord,Under 20k
+26027,Property,Single Family Home,Over 500k
+27561,Vehicle,2018 Toyota Camry,Over 50k
+12472,Vehicle,2020 Ford F-150,20k-50k
+36682,Property,Condominium,Over 500k
+51687,Vehicle,2015 Honda Accord,Over 50k
+83744,Property,Single Family Home,Under 200k
+27839,Property,Single Family Home,Under 200k
+28135,Property,Single Family Home,Over 500k
+33116,Vehicle,2015 Honda Accord,20k-50k
+66238,Property,Condominium,200k-500k
+67191,Property,Condominium,Over 500k
+32995,Vehicle,2020 Ford F-150,Under 20k
+48604,Property,Single Family Home,Over 500k
+86613,Property,Condominium,Over 500k
+74940,Property,Townhouse,Under 200k
+48168,Property,Single Family Home,Over 500k
+10698,Vehicle,2015 Honda Accord,20k-50k
+38702,Property,Single Family Home,Under 200k
+49120,Property,Single Family Home,Under 200k
+74127,Property,Townhouse,Over 500k
+12844,Property,Townhouse,200k-500k
+41220,Property,Single Family Home,Over 500k
+55095,Property,Townhouse,Under 200k
+47334,Vehicle,2018 Toyota Camry,20k-50k
+83967,Vehicle,2015 Honda Accord,20k-50k
+88793,Vehicle,2018 Toyota Camry,Under 20k
+45153,Vehicle,2020 Ford F-150,20k-50k
+62531,Property,Townhouse,Over 500k
+68794,Vehicle,2020 Ford F-150,20k-50k
+53498,Property,Townhouse,200k-500k
+70423,Vehicle,2015 Honda Accord,Under 20k
+87424,Vehicle,2020 Ford F-150,20k-50k
+66360,Vehicle,2018 Toyota Camry,20k-50k
+80973,Vehicle,2015 Honda Accord,Under 20k
+93577,Property,Single Family Home,Over 500k
+32020,Property,Single Family Home,Under 200k
+47679,Vehicle,2015 Honda Accord,Under 20k
+16896,Property,Townhouse,Over 500k
+58593,Property,Condominium,200k-500k
+70477,Vehicle,2015 Honda Accord,20k-50k
+56397,Vehicle,2015 Honda Accord,Under 20k
+63787,Vehicle,2020 Ford F-150,20k-50k
+70262,Vehicle,2020 Ford F-150,Over 50k
+33600,Vehicle,2018 Toyota Camry,20k-50k
+53940,Property,Single Family Home,Under 200k
+84425,Property,Townhouse,Under 200k
+45116,Property,Single Family Home,Over 500k
+16541,Property,Condominium,Under 200k
+64478,Vehicle,2018 Toyota Camry,Over 50k
+89813,Vehicle,2018 Toyota Camry,Under 20k
+57623,Property,Condominium,200k-500k
+63025,Property,Condominium,Over 500k
+94809,Vehicle,2020 Ford F-150,Over 50k
+77506,Property,Townhouse,Under 200k
+44388,Property,Townhouse,Under 200k
+72202,Vehicle,2015 Honda Accord,Over 50k
+36748,Property,Single Family Home,Over 500k
+87510,Property,Condominium,Under 200k
+88487,Vehicle,2015 Honda Accord,Under 20k
+17117,Property,Single Family Home,Over 500k
+94567,Property,Condominium,Under 200k
+68820,Vehicle,2018 Toyota Camry,Over 50k
+69540,Property,Townhouse,200k-500k
+69984,Vehicle,2020 Ford F-150,20k-50k
+99839,Vehicle,2015 Honda Accord,Under 20k
+17447,Property,Single Family Home,200k-500k
+10769,Vehicle,2015 Honda Accord,Over 50k
+39206,Property,Townhouse,Under 200k
+41756,Vehicle,2015 Honda Accord,Under 20k
+58131,Vehicle,2020 Ford F-150,20k-50k
+58423,Property,Condominium,200k-500k
+58867,Vehicle,2015 Honda Accord,20k-50k
+91249,Vehicle,2015 Honda Accord,20k-50k
+81848,Vehicle,2020 Ford F-150,Over 50k
+25914,Property,Townhouse,200k-500k
+26522,Property,Condominium,Over 500k
+14424,Property,Townhouse,200k-500k
+48944,Property,Condominium,Over 500k
+66112,Property,Single Family Home,Under 200k
+62730,Property,Single Family Home,Over 500k
+30045,Vehicle,2018 Toyota Camry,20k-50k
+63045,Vehicle,2015 Honda Accord,20k-50k
+91528,Property,Single Family Home,Over 500k
+89814,Property,Single Family Home,Over 500k
+64203,Vehicle,2015 Honda Accord,Under 20k
+20283,Property,Townhouse,Under 200k
+61432,Vehicle,2015 Honda Accord,20k-50k
+25365,Property,Condominium,Under 200k
+15230,Property,Townhouse,Over 500k
+61346,Vehicle,2020 Ford F-150,20k-50k
+17273,Vehicle,2020 Ford F-150,20k-50k
+99063,Property,Condominium,Under 200k
+22615,Vehicle,2018 Toyota Camry,Under 20k
+39607,Vehicle,2020 Ford F-150,Under 20k
+68168,Vehicle,2020 Ford F-150,20k-50k
+33567,Vehicle,2018 Toyota Camry,Under 20k
+77755,Vehicle,2015 Honda Accord,Under 20k
+44862,Vehicle,2018 Toyota Camry,20k-50k
+13054,Vehicle,2018 Toyota Camry,Over 50k
+91694,Property,Condominium,200k-500k
+82985,Vehicle,2015 Honda Accord,20k-50k
+53276,Property,Townhouse,Over 500k
+23441,Vehicle,2018 Toyota Camry,20k-50k
+18242,Vehicle,2020 Ford F-150,Under 20k
+51423,Property,Condominium,200k-500k
+38022,Property,Townhouse,200k-500k
+63033,Property,Single Family Home,Under 200k
+16445,Vehicle,2015 Honda Accord,20k-50k
+66686,Vehicle,2018 Toyota Camry,Over 50k
+83488,Property,Condominium,200k-500k
+91520,Property,Single Family Home,200k-500k
+34759,Property,Townhouse,Under 200k
+52084,Property,Townhouse,200k-500k
+13860,Property,Condominium,200k-500k
+64285,Vehicle,2015 Honda Accord,Over 50k
+91776,Property,Townhouse,Over 500k
+72028,Property,Townhouse,200k-500k
+96816,Property,Condominium,Over 500k
+99049,Property,Townhouse,Under 200k
+88278,Property,Condominium,Over 500k
+86771,Vehicle,2018 Toyota Camry,20k-50k
+79606,Property,Townhouse,200k-500k
+36873,Vehicle,2020 Ford F-150,20k-50k
+62535,Property,Townhouse,Under 200k
+35270,Vehicle,2018 Toyota Camry,Under 20k
+62530,Vehicle,2020 Ford F-150,20k-50k
+56985,Property,Condominium,200k-500k
+48164,Property,Condominium,Over 500k
+48811,Vehicle,2018 Toyota Camry,Over 50k
+42132,Property,Single Family Home,200k-500k
+80080,Vehicle,2018 Toyota Camry,Under 20k
+27685,Property,Townhouse,Under 200k
+74506,Property,Single Family Home,200k-500k
+10142,Property,Townhouse,Under 200k
+90022,Property,Single Family Home,200k-500k
+42072,Vehicle,2018 Toyota Camry,Under 20k
+68124,Vehicle,2020 Ford F-150,Over 50k
+75621,Vehicle,2018 Toyota Camry,Over 50k
+70315,Vehicle,2020 Ford F-150,Over 50k
+51465,Property,Townhouse,Over 500k
+51140,Vehicle,2020 Ford F-150,Over 50k
+17612,Property,Condominium,Under 200k
+30388,Vehicle,2018 Toyota Camry,Under 20k
+23076,Vehicle,2018 Toyota Camry,Over 50k
+10923,Vehicle,2020 Ford F-150,20k-50k
+96868,Property,Condominium,Over 500k
+68470,Property,Townhouse,200k-500k
+67668,Vehicle,2018 Toyota Camry,20k-50k
+80437,Property,Condominium,Under 200k
+80222,Vehicle,2015 Honda Accord,20k-50k
+17004,Property,Single Family Home,Under 200k
+49080,Vehicle,2018 Toyota Camry,Under 20k
+88829,Property,Townhouse,Under 200k
+39723,Property,Single Family Home,Over 500k
+37171,Property,Condominium,Over 500k
+89922,Vehicle,2018 Toyota Camry,Over 50k
+45842,Property,Condominium,Under 200k
+97089,Vehicle,2018 Toyota Camry,Over 50k
+64475,Vehicle,2015 Honda Accord,Over 50k
+27619,Property,Townhouse,Over 500k
+73992,Property,Single Family Home,Under 200k
+37694,Property,Single Family Home,200k-500k
+59756,Property,Single Family Home,200k-500k
+99824,Property,Townhouse,200k-500k
+45531,Property,Condominium,200k-500k
+46174,Property,Single Family Home,Over 500k
+51525,Property,Townhouse,Under 200k
+59017,Vehicle,2015 Honda Accord,Over 50k
+73095,Vehicle,2015 Honda Accord,Under 20k
+65475,Property,Condominium,Over 500k
+35713,Property,Condominium,Under 200k
+22561,Vehicle,2018 Toyota Camry,Under 20k
+27784,Vehicle,2018 Toyota Camry,Over 50k
+43557,Vehicle,2020 Ford F-150,Under 20k
+43313,Property,Townhouse,Under 200k
+66367,Vehicle,2020 Ford F-150,Over 50k
+82108,Vehicle,2020 Ford F-150,20k-50k
+30670,Vehicle,2020 Ford F-150,Under 20k
+30873,Property,Townhouse,Over 500k
+82278,Property,Condominium,200k-500k
+35757,Vehicle,2020 Ford F-150,Over 50k
+29282,Vehicle,2015 Honda Accord,Under 20k
+23304,Property,Condominium,200k-500k
+90418,Vehicle,2015 Honda Accord,Under 20k
+87614,Vehicle,2020 Ford F-150,Under 20k
+88361,Property,Single Family Home,Under 200k
+60235,Property,Single Family Home,Under 200k
+24081,Property,Townhouse,Under 200k
+38238,Property,Single Family Home,Over 500k
+74700,Vehicle,2018 Toyota Camry,20k-50k
+83639,Property,Single Family Home,200k-500k
+49631,Vehicle,2020 Ford F-150,20k-50k
+72986,Property,Townhouse,Over 500k
+31177,Property,Condominium,Over 500k
+72447,Vehicle,2018 Toyota Camry,Over 50k
+85706,Property,Single Family Home,200k-500k
+96755,Vehicle,2015 Honda Accord,Over 50k
+47092,Property,Single Family Home,Over 500k
+23889,Property,Single Family Home,Under 200k
+62980,Property,Condominium,Over 500k
+17732,Vehicle,2020 Ford F-150,Under 20k
+30319,Property,Single Family Home,Over 500k
+45124,Property,Single Family Home,Over 500k
+29086,Property,Single Family Home,Over 500k
+19540,Property,Condominium,Under 200k
+47737,Property,Condominium,Over 500k
+55135,Vehicle,2018 Toyota Camry,Under 20k
+88153,Vehicle,2020 Ford F-150,Over 50k
+64932,Vehicle,2018 Toyota Camry,20k-50k
+70253,Vehicle,2015 Honda Accord,20k-50k
+49169,Property,Single Family Home,Under 200k
+70271,Property,Townhouse,Over 500k
+13774,Vehicle,2020 Ford F-150,20k-50k
+28258,Vehicle,2020 Ford F-150,Over 50k
+73618,Vehicle,2018 Toyota Camry,Over 50k
+60128,Property,Single Family Home,Over 500k
+10994,Vehicle,2015 Honda Accord,Over 50k
+10270,Property,Condominium,Under 200k
+56386,Property,Condominium,Under 200k
+20858,Property,Single Family Home,Over 500k
+56234,Vehicle,2020 Ford F-150,20k-50k
+18768,Property,Townhouse,Under 200k
+19076,Vehicle,2015 Honda Accord,Under 20k
+26135,Property,Condominium,200k-500k
+29952,Vehicle,2018 Toyota Camry,Over 50k
+37155,Property,Townhouse,Over 500k
+96390,Property,Single Family Home,200k-500k
+60834,Vehicle,2020 Ford F-150,Over 50k
+42624,Vehicle,2018 Toyota Camry,Under 20k
+47745,Property,Condominium,Over 500k
+65273,Property,Condominium,Under 200k
+28151,Vehicle,2020 Ford F-150,Over 50k
+47601,Vehicle,2020 Ford F-150,Over 50k
+69347,Vehicle,2015 Honda Accord,Under 20k
+11540,Vehicle,2020 Ford F-150,Under 20k
+98590,Vehicle,2018 Toyota Camry,Under 20k
+13006,Vehicle,2015 Honda Accord,Over 50k
+88563,Property,Single Family Home,Over 500k
+16542,Vehicle,2020 Ford F-150,20k-50k
+38408,Vehicle,2015 Honda Accord,20k-50k
+54555,Property,Townhouse,Over 500k
+93776,Property,Condominium,Under 200k
+63057,Vehicle,2020 Ford F-150,20k-50k
+84547,Property,Townhouse,Over 500k
+37181,Property,Single Family Home,Under 200k
+60842,Property,Single Family Home,Over 500k
+10563,Property,Single Family Home,Over 500k
+93620,Vehicle,2018 Toyota Camry,Under 20k
+71853,Vehicle,2015 Honda Accord,Under 20k
+48337,Vehicle,2020 Ford F-150,Under 20k
+46524,Vehicle,2015 Honda Accord,Under 20k
+65993,Vehicle,2015 Honda Accord,Over 50k
+78683,Property,Condominium,Over 500k
+21566,Property,Single Family Home,Under 200k
+24980,Property,Single Family Home,200k-500k
+54074,Vehicle,2020 Ford F-150,20k-50k
+43049,Vehicle,2020 Ford F-150,Over 50k
+96166,Vehicle,2018 Toyota Camry,Over 50k
+14506,Property,Single Family Home,Under 200k
+62513,Property,Single Family Home,Under 200k
+17453,Property,Single Family Home,Under 200k
+54030,Property,Condominium,200k-500k
+41777,Vehicle,2015 Honda Accord,Over 50k
+49727,Property,Townhouse,200k-500k
+11096,Property,Townhouse,200k-500k
+94887,Vehicle,2020 Ford F-150,20k-50k
+63630,Vehicle,2020 Ford F-150,20k-50k
+67013,Property,Single Family Home,Under 200k
+48198,Vehicle,2018 Toyota Camry,20k-50k
+81964,Property,Condominium,Under 200k
+86377,Vehicle,2018 Toyota Camry,20k-50k
+78889,Vehicle,2018 Toyota Camry,20k-50k
+55820,Vehicle,2020 Ford F-150,20k-50k
+61304,Vehicle,2020 Ford F-150,Over 50k
+25606,Property,Townhouse,Over 500k
+28204,Property,Townhouse,200k-500k
+49986,Vehicle,2018 Toyota Camry,Under 20k
+58847,Property,Townhouse,Over 500k
+76411,Property,Single Family Home,Under 200k
+49284,Property,Condominium,Over 500k
+89964,Vehicle,2015 Honda Accord,Under 20k
+88103,Vehicle,2020 Ford F-150,20k-50k
+68567,Vehicle,2018 Toyota Camry,Over 50k
+56027,Property,Townhouse,Over 500k
+28254,Property,Single Family Home,Under 200k
+24637,Vehicle,2018 Toyota Camry,Under 20k
+97534,Property,Townhouse,Under 200k
+15371,Vehicle,2018 Toyota Camry,Over 50k
+27788,Property,Single Family Home,Under 200k
+31860,Property,Single Family Home,Under 200k
+41522,Property,Townhouse,Over 500k
+67765,Vehicle,2020 Ford F-150,Under 20k
+95224,Property,Condominium,Over 500k
+27368,Vehicle,2015 Honda Accord,Under 20k
+36623,Vehicle,2018 Toyota Camry,20k-50k
+52033,Property,Condominium,Under 200k
+76746,Property,Townhouse,Over 500k
+52239,Vehicle,2018 Toyota Camry,Under 20k
+87969,Vehicle,2018 Toyota Camry,20k-50k
+82738,Property,Townhouse,Under 200k
+99052,Property,Single Family Home,Over 500k
+16352,Property,Single Family Home,Over 500k
+99802,Vehicle,2020 Ford F-150,20k-50k
+42182,Vehicle,2020 Ford F-150,Over 50k
+16600,Vehicle,2015 Honda Accord,Over 50k
+10841,Vehicle,2018 Toyota Camry,Under 20k
+90849,Vehicle,2020 Ford F-150,Over 50k
+65791,Vehicle,2020 Ford F-150,Over 50k
+22903,Property,Single Family Home,Over 500k
+49574,Property,Condominium,200k-500k
+92078,Vehicle,2020 Ford F-150,Over 50k
+59428,Property,Townhouse,Over 500k
+99510,Property,Single Family Home,200k-500k
+35241,Vehicle,2015 Honda Accord,Under 20k
+72529,Vehicle,2020 Ford F-150,Under 20k
+82468,Vehicle,2018 Toyota Camry,Under 20k
+32041,Property,Townhouse,200k-500k
+78885,Vehicle,2018 Toyota Camry,Over 50k
+25062,Vehicle,2015 Honda Accord,Under 20k
+17377,Property,Townhouse,200k-500k
+34150,Property,Condominium,Over 500k
+63191,Property,Single Family Home,Over 500k
+38524,Vehicle,2015 Honda Accord,20k-50k
+57495,Vehicle,2018 Toyota Camry,Under 20k
+64858,Vehicle,2015 Honda Accord,20k-50k
+50059,Vehicle,2015 Honda Accord,20k-50k
+66869,Vehicle,2015 Honda Accord,Over 50k
+50324,Vehicle,2015 Honda Accord,20k-50k
+91270,Vehicle,2018 Toyota Camry,Under 20k
+97477,Property,Townhouse,Over 500k
+66725,Vehicle,2015 Honda Accord,Under 20k
+91410,Property,Townhouse,Under 200k
+98414,Vehicle,2018 Toyota Camry,Over 50k
+33033,Vehicle,2020 Ford F-150,20k-50k
+31376,Vehicle,2015 Honda Accord,Under 20k
+52299,Property,Condominium,Over 500k
+76670,Vehicle,2018 Toyota Camry,20k-50k
+23958,Vehicle,2020 Ford F-150,Over 50k
+72971,Vehicle,2020 Ford F-150,20k-50k
+36792,Property,Condominium,Over 500k
+63546,Property,Townhouse,Over 500k
+68419,Vehicle,2015 Honda Accord,Under 20k
+92468,Vehicle,2018 Toyota Camry,Under 20k
+12848,Vehicle,2018 Toyota Camry,20k-50k
+70249,Vehicle,2015 Honda Accord,20k-50k
+92426,Vehicle,2018 Toyota Camry,Under 20k
+21636,Property,Condominium,Under 200k
+61434,Vehicle,2018 Toyota Camry,20k-50k
+95205,Property,Single Family Home,Over 500k
+71044,Vehicle,2015 Honda Accord,20k-50k
+21569,Property,Condominium,200k-500k
+58837,Property,Condominium,Over 500k
+63951,Vehicle,2018 Toyota Camry,Over 50k
+65235,Property,Single Family Home,Over 500k
+46265,Property,Condominium,Under 200k
+86487,Vehicle,2018 Toyota Camry,Over 50k
+18886,Property,Single Family Home,Under 200k
+91676,Vehicle,2020 Ford F-150,20k-50k
+37946,Property,Condominium,Under 200k
+98106,Vehicle,2015 Honda Accord,Under 20k
+36710,Vehicle,2018 Toyota Camry,Under 20k
+55778,Vehicle,2018 Toyota Camry,Over 50k
+98790,Vehicle,2020 Ford F-150,Over 50k
+87017,Vehicle,2018 Toyota Camry,Under 20k
+34782,Property,Condominium,Under 200k
+32726,Vehicle,2018 Toyota Camry,20k-50k
+18227,Property,Single Family Home,200k-500k
+49725,Property,Townhouse,Over 500k
+28528,Vehicle,2018 Toyota Camry,Over 50k
+92944,Vehicle,2015 Honda Accord,Under 20k
+10508,Vehicle,2018 Toyota Camry,20k-50k
+30696,Property,Condominium,Over 500k
+55829,Vehicle,2020 Ford F-150,Under 20k
+12088,Vehicle,2018 Toyota Camry,20k-50k
+89559,Vehicle,2018 Toyota Camry,Over 50k
+66546,Vehicle,2018 Toyota Camry,20k-50k
+96376,Property,Single Family Home,200k-500k
+46319,Property,Townhouse,Under 200k
+84650,Vehicle,2015 Honda Accord,20k-50k
+63587,Property,Condominium,200k-500k
+64246,Property,Single Family Home,Over 500k
+79067,Vehicle,2020 Ford F-150,20k-50k
+75848,Property,Townhouse,200k-500k
+93385,Property,Condominium,Under 200k
+93376,Vehicle,2020 Ford F-150,Under 20k
+90363,Vehicle,2015 Honda Accord,20k-50k
+56001,Vehicle,2015 Honda Accord,Under 20k
+78724,Vehicle,2015 Honda Accord,20k-50k
+20854,Vehicle,2015 Honda Accord,20k-50k
+73697,Vehicle,2020 Ford F-150,Under 20k
+74981,Property,Condominium,200k-500k
+63578,Vehicle,2018 Toyota Camry,20k-50k
+54588,Vehicle,2015 Honda Accord,Under 20k
+12932,Vehicle,2018 Toyota Camry,20k-50k
+49182,Property,Townhouse,Over 500k
+96895,Property,Townhouse,Under 200k
+93708,Property,Townhouse,Under 200k
+73815,Property,Single Family Home,200k-500k
+69618,Property,Condominium,Over 500k
+54906,Vehicle,2020 Ford F-150,Over 50k
+55812,Property,Townhouse,Over 500k
+35351,Property,Single Family Home,Over 500k
+43355,Vehicle,2015 Honda Accord,Under 20k
+62746,Property,Townhouse,Under 200k
+60229,Property,Townhouse,200k-500k
+85799,Property,Condominium,Over 500k
+15960,Property,Single Family Home,Over 500k
+45665,Vehicle,2018 Toyota Camry,Under 20k
+45131,Vehicle,2020 Ford F-150,20k-50k
+61096,Vehicle,2015 Honda Accord,Under 20k
+61162,Vehicle,2020 Ford F-150,Under 20k
+74124,Property,Single Family Home,200k-500k
+33706,Vehicle,2015 Honda Accord,Over 50k
+28924,Property,Single Family Home,Under 200k
+60069,Property,Townhouse,Under 200k
+11496,Property,Condominium,Under 200k
+41095,Property,Single Family Home,Under 200k
+16465,Vehicle,2018 Toyota Camry,Under 20k
+87178,Vehicle,2020 Ford F-150,20k-50k
+94564,Property,Townhouse,200k-500k
+34619,Property,Condominium,200k-500k
+32527,Vehicle,2015 Honda Accord,Under 20k
+40396,Property,Townhouse,Under 200k
+72916,Property,Single Family Home,Over 500k
+34824,Property,Condominium,Over 500k
+20675,Property,Condominium,Under 200k
+61401,Vehicle,2020 Ford F-150,Over 50k
+97455,Property,Single Family Home,200k-500k
+40976,Vehicle,2020 Ford F-150,Over 50k
+49609,Vehicle,2020 Ford F-150,Under 20k
+47946,Vehicle,2015 Honda Accord,Under 20k
+16714,Vehicle,2015 Honda Accord,20k-50k
+99538,Property,Single Family Home,Over 500k
+64638,Property,Single Family Home,Under 200k
+91893,Vehicle,2018 Toyota Camry,20k-50k
+34082,Property,Condominium,Under 200k
+47672,Property,Townhouse,Under 200k
+13608,Property,Townhouse,200k-500k
+88484,Property,Townhouse,200k-500k
+54648,Vehicle,2018 Toyota Camry,Over 50k
+52465,Vehicle,2020 Ford F-150,Under 20k
+15510,Property,Townhouse,Over 500k
+85587,Property,Single Family Home,Under 200k
+63568,Property,Single Family Home,200k-500k
+20299,Property,Single Family Home,200k-500k
+57297,Property,Single Family Home,Over 500k
+51882,Property,Condominium,Under 200k
+48319,Property,Condominium,Under 200k
+44028,Vehicle,2015 Honda Accord,20k-50k
+15804,Property,Single Family Home,200k-500k
+30281,Property,Townhouse,Under 200k
+31171,Vehicle,2018 Toyota Camry,Under 20k
+12542,Property,Single Family Home,200k-500k
+60525,Property,Condominium,Over 500k
+70435,Vehicle,2020 Ford F-150,Over 50k
+57435,Vehicle,2018 Toyota Camry,20k-50k
+94839,Vehicle,2020 Ford F-150,Over 50k
+39891,Property,Condominium,Over 500k
+88044,Property,Condominium,Over 500k
+43898,Vehicle,2015 Honda Accord,Over 50k
+80609,Vehicle,2015 Honda Accord,Under 20k
+49478,Vehicle,2015 Honda Accord,Under 20k
+63291,Property,Condominium,200k-500k
+26376,Property,Single Family Home,200k-500k
+40303,Vehicle,2015 Honda Accord,Under 20k
+53827,Property,Single Family Home,Under 200k
+65456,Property,Townhouse,Over 500k
+55461,Property,Condominium,Over 500k
+17096,Property,Townhouse,Under 200k
+21482,Vehicle,2018 Toyota Camry,20k-50k
+24427,Vehicle,2015 Honda Accord,Under 20k
+12287,Property,Condominium,Under 200k
+17174,Vehicle,2018 Toyota Camry,Under 20k
+76215,Property,Single Family Home,200k-500k
+78740,Vehicle,2020 Ford F-150,Over 50k
+99791,Vehicle,2020 Ford F-150,20k-50k
+78682,Property,Single Family Home,Under 200k
+70044,Vehicle,2018 Toyota Camry,Over 50k
+86544,Property,Single Family Home,200k-500k
+77515,Vehicle,2018 Toyota Camry,20k-50k
+42629,Property,Condominium,200k-500k
+41486,Property,Condominium,200k-500k
+81762,Vehicle,2020 Ford F-150,Over 50k
+76490,Property,Single Family Home,Over 500k
+38122,Vehicle,2018 Toyota Camry,Over 50k
+74450,Property,Townhouse,200k-500k
+89381,Property,Condominium,Over 500k
+71354,Vehicle,2018 Toyota Camry,Over 50k
+19102,Property,Single Family Home,Under 200k
+14409,Property,Single Family Home,200k-500k
+29552,Vehicle,2015 Honda Accord,20k-50k
+29988,Vehicle,2020 Ford F-150,Under 20k
+84430,Vehicle,2015 Honda Accord,20k-50k
+97697,Property,Single Family Home,Over 500k
+30522,Vehicle,2015 Honda Accord,Over 50k
+96583,Property,Condominium,Over 500k
+88596,Property,Single Family Home,Under 200k
+40103,Property,Condominium,200k-500k
+65918,Vehicle,2020 Ford F-150,Under 20k
+48708,Vehicle,2020 Ford F-150,20k-50k
+78003,Vehicle,2020 Ford F-150,20k-50k
+95700,Property,Townhouse,Under 200k
+16825,Property,Condominium,200k-500k
+63366,Vehicle,2020 Ford F-150,20k-50k
+86764,Vehicle,2020 Ford F-150,20k-50k
+66042,Vehicle,2018 Toyota Camry,Over 50k
+30110,Vehicle,2015 Honda Accord,Under 20k
+14374,Property,Condominium,200k-500k
+13210,Vehicle,2018 Toyota Camry,Under 20k
+96851,Vehicle,2020 Ford F-150,20k-50k
+29780,Vehicle,2015 Honda Accord,20k-50k
+20900,Property,Single Family Home,200k-500k
+10158,Vehicle,2015 Honda Accord,Under 20k
+98323,Vehicle,2018 Toyota Camry,20k-50k
+19202,Property,Single Family Home,Over 500k
+93633,Vehicle,2018 Toyota Camry,20k-50k
+66956,Property,Single Family Home,Over 500k
+69534,Property,Single Family Home,Over 500k
+64325,Vehicle,2015 Honda Accord,Over 50k
+19749,Property,Condominium,200k-500k
+73108,Vehicle,2020 Ford F-150,Under 20k
+61808,Vehicle,2020 Ford F-150,Over 50k
+69686,Vehicle,2015 Honda Accord,Over 50k
+98527,Property,Single Family Home,Under 200k
+31019,Vehicle,2018 Toyota Camry,Over 50k
+32450,Vehicle,2015 Honda Accord,Under 20k
+34103,Property,Single Family Home,Under 200k
+74232,Vehicle,2020 Ford F-150,Over 50k
+25050,Vehicle,2018 Toyota Camry,Over 50k
+15018,Vehicle,2015 Honda Accord,20k-50k
+85120,Property,Condominium,Over 500k
+11212,Vehicle,2018 Toyota Camry,20k-50k
+47669,Vehicle,2018 Toyota Camry,Over 50k
+26986,Property,Condominium,Over 500k
+53439,Property,Townhouse,Over 500k
+55854,Property,Townhouse,Under 200k
+51856,Property,Townhouse,Over 500k
+57021,Property,Townhouse,200k-500k
+48668,Property,Condominium,Over 500k
+68879,Property,Townhouse,Over 500k
+84709,Property,Single Family Home,Over 500k
+88002,Vehicle,2018 Toyota Camry,20k-50k
+10921,Vehicle,2018 Toyota Camry,Under 20k
+61635,Vehicle,2020 Ford F-150,20k-50k
+81578,Property,Single Family Home,200k-500k
+95652,Vehicle,2015 Honda Accord,Over 50k
+65842,Property,Condominium,Over 500k
+42700,Property,Townhouse,Under 200k
+69040,Vehicle,2018 Toyota Camry,Under 20k
+37592,Vehicle,2015 Honda Accord,Over 50k
+74478,Vehicle,2018 Toyota Camry,Under 20k
+54573,Property,Single Family Home,200k-500k
+25581,Vehicle,2018 Toyota Camry,20k-50k
+56784,Property,Townhouse,200k-500k
+83872,Property,Condominium,200k-500k
+67357,Property,Single Family Home,Over 500k
+42549,Vehicle,2018 Toyota Camry,Over 50k
+89392,Property,Townhouse,Over 500k
+62469,Property,Condominium,200k-500k
+19684,Vehicle,2018 Toyota Camry,20k-50k
+39403,Vehicle,2020 Ford F-150,Over 50k
+51360,Property,Single Family Home,Under 200k
+13380,Vehicle,2020 Ford F-150,Under 20k
+84431,Vehicle,2020 Ford F-150,Over 50k
+74856,Vehicle,2018 Toyota Camry,Under 20k
+90585,Property,Townhouse,200k-500k
+94397,Vehicle,2018 Toyota Camry,Over 50k
+36380,Vehicle,2015 Honda Accord,20k-50k
+99746,Vehicle,2018 Toyota Camry,Under 20k
+71771,Property,Condominium,Under 200k
+39633,Vehicle,2018 Toyota Camry,Over 50k
+14585,Property,Townhouse,Over 500k
+99925,Property,Townhouse,200k-500k
+93886,Property,Townhouse,Under 200k
+17360,Vehicle,2020 Ford F-150,20k-50k
+75064,Property,Townhouse,Over 500k
+54224,Vehicle,2020 Ford F-150,20k-50k
+41914,Property,Condominium,200k-500k
+97596,Vehicle,2018 Toyota Camry,20k-50k
+79713,Property,Townhouse,Under 200k
+85293,Vehicle,2020 Ford F-150,Under 20k
+60671,Vehicle,2015 Honda Accord,Over 50k
+20292,Vehicle,2015 Honda Accord,Under 20k
+95072,Vehicle,2020 Ford F-150,20k-50k
+25144,Property,Single Family Home,Under 200k
+77624,Property,Condominium,Under 200k
+57204,Property,Townhouse,Over 500k
+40417,Property,Townhouse,Over 500k
+18835,Property,Townhouse,200k-500k
+81251,Property,Single Family Home,200k-500k
+53427,Property,Townhouse,Over 500k
+19964,Vehicle,2015 Honda Accord,Over 50k
+47559,Property,Single Family Home,Under 200k
+12198,Property,Townhouse,200k-500k
+34399,Vehicle,2018 Toyota Camry,Over 50k
+63306,Property,Townhouse,Under 200k
+69364,Vehicle,2018 Toyota Camry,Under 20k
+32310,Property,Townhouse,Over 500k
+85870,Property,Townhouse,Under 200k
+40519,Vehicle,2015 Honda Accord,20k-50k
+91736,Property,Single Family Home,Over 500k
+44310,Property,Townhouse,Over 500k
+85487,Property,Single Family Home,Over 500k
+15005,Vehicle,2015 Honda Accord,Over 50k
+19290,Property,Single Family Home,200k-500k
+58214,Property,Single Family Home,200k-500k
+39393,Vehicle,2015 Honda Accord,Over 50k
+61689,Vehicle,2015 Honda Accord,Over 50k
+72073,Vehicle,2020 Ford F-150,Under 20k
+32089,Vehicle,2020 Ford F-150,Under 20k
+30167,Vehicle,2020 Ford F-150,Under 20k
+58088,Property,Single Family Home,Over 500k
+25201,Vehicle,2015 Honda Accord,Under 20k
+81438,Vehicle,2020 Ford F-150,20k-50k
+97910,Vehicle,2015 Honda Accord,Under 20k
+19070,Property,Condominium,Over 500k
+24681,Property,Single Family Home,Over 500k
+61228,Vehicle,2020 Ford F-150,Over 50k
+35669,Vehicle,2015 Honda Accord,Under 20k
+90222,Vehicle,2018 Toyota Camry,Under 20k
+42186,Vehicle,2020 Ford F-150,20k-50k
+42721,Vehicle,2018 Toyota Camry,Under 20k
+41903,Vehicle,2015 Honda Accord,20k-50k
+56670,Property,Single Family Home,Under 200k
+83504,Vehicle,2018 Toyota Camry,20k-50k
+78010,Property,Condominium,Under 200k
+23847,Vehicle,2018 Toyota Camry,Over 50k
+58479,Property,Townhouse,Under 200k
+59158,Vehicle,2015 Honda Accord,Over 50k
+75637,Vehicle,2018 Toyota Camry,Under 20k
+92822,Property,Condominium,Under 200k
+75082,Vehicle,2015 Honda Accord,Over 50k
+40376,Property,Condominium,Over 500k
+14344,Vehicle,2020 Ford F-150,Over 50k
+72109,Property,Townhouse,200k-500k
+43434,Property,Single Family Home,Under 200k
+54930,Property,Single Family Home,Over 500k
+51802,Property,Single Family Home,Under 200k
+16949,Property,Single Family Home,Under 200k
+84223,Property,Condominium,200k-500k
+36475,Vehicle,2020 Ford F-150,Over 50k
+52691,Property,Condominium,Under 200k
+46384,Property,Single Family Home,Under 200k
+41603,Property,Townhouse,200k-500k
+97700,Vehicle,2015 Honda Accord,Over 50k
+14036,Vehicle,2015 Honda Accord,20k-50k
+84854,Vehicle,2020 Ford F-150,Over 50k
+12775,Vehicle,2020 Ford F-150,Under 20k
+84794,Property,Single Family Home,Under 200k
+17768,Property,Condominium,Under 200k
+68556,Property,Townhouse,Over 500k
+90144,Property,Condominium,Over 500k
+15140,Vehicle,2015 Honda Accord,Under 20k
+92952,Vehicle,2018 Toyota Camry,Over 50k
+56524,Property,Townhouse,Under 200k
+40071,Vehicle,2020 Ford F-150,20k-50k
+99495,Property,Single Family Home,200k-500k
+67657,Vehicle,2020 Ford F-150,Over 50k
+48770,Property,Single Family Home,Under 200k
+93317,Property,Single Family Home,Under 200k
+22399,Vehicle,2015 Honda Accord,Over 50k
+95111,Vehicle,2018 Toyota Camry,Under 20k
+83336,Vehicle,2020 Ford F-150,Over 50k
+41721,Vehicle,2020 Ford F-150,Over 50k
+64363,Property,Townhouse,Over 500k
+39025,Property,Condominium,200k-500k
+97494,Vehicle,2015 Honda Accord,20k-50k
+64178,Property,Single Family Home,200k-500k
+17638,Vehicle,2020 Ford F-150,Over 50k
+74335,Vehicle,2015 Honda Accord,20k-50k
+13931,Vehicle,2015 Honda Accord,Over 50k
+68334,Property,Condominium,Under 200k
+77043,Property,Townhouse,200k-500k
+23385,Vehicle,2018 Toyota Camry,Under 20k
+49276,Property,Townhouse,Under 200k
+15803,Property,Single Family Home,200k-500k
+26072,Vehicle,2015 Honda Accord,20k-50k
+13396,Vehicle,2020 Ford F-150,Over 50k
+22142,Property,Townhouse,Over 500k
+14742,Vehicle,2020 Ford F-150,Over 50k
+73311,Vehicle,2020 Ford F-150,Under 20k
+88664,Property,Condominium,Under 200k
+37944,Vehicle,2020 Ford F-150,20k-50k
+27210,Vehicle,2015 Honda Accord,Over 50k
+81046,Vehicle,2018 Toyota Camry,Under 20k
+56815,Vehicle,2018 Toyota Camry,Under 20k
+89338,Property,Townhouse,Over 500k
+38462,Vehicle,2015 Honda Accord,20k-50k
+19879,Property,Single Family Home,200k-500k
+75732,Property,Condominium,Under 200k
+89742,Vehicle,2015 Honda Accord,Under 20k
+47703,Property,Single Family Home,Under 200k
+71526,Property,Condominium,Over 500k
+34856,Vehicle,2015 Honda Accord,Under 20k
+59607,Vehicle,2015 Honda Accord,20k-50k
+61154,Property,Condominium,Under 200k
+11081,Property,Condominium,200k-500k
+41745,Property,Condominium,Under 200k
+46836,Vehicle,2020 Ford F-150,Over 50k
+15915,Vehicle,2018 Toyota Camry,20k-50k
+95608,Vehicle,2020 Ford F-150,20k-50k
+76051,Property,Condominium,Over 500k
+92112,Vehicle,2015 Honda Accord,20k-50k
+16037,Vehicle,2018 Toyota Camry,Over 50k
+79766,Vehicle,2015 Honda Accord,Over 50k
+61121,Vehicle,2020 Ford F-150,Over 50k
+38818,Property,Single Family Home,200k-500k
+37988,Vehicle,2020 Ford F-150,Over 50k
+90643,Property,Single Family Home,200k-500k
+64179,Property,Single Family Home,Under 200k
+69813,Property,Townhouse,200k-500k
+67536,Vehicle,2020 Ford F-150,20k-50k
+43533,Property,Townhouse,Over 500k
+30270,Vehicle,2015 Honda Accord,Under 20k
+67719,Property,Townhouse,Over 500k
+62729,Property,Condominium,Under 200k
+85796,Vehicle,2018 Toyota Camry,Under 20k
+72107,Property,Condominium,Under 200k
+91975,Property,Condominium,Over 500k
+33234,Property,Townhouse,Over 500k
+88068,Property,Condominium,200k-500k
+89666,Vehicle,2018 Toyota Camry,Over 50k
+91064,Property,Single Family Home,Over 500k
+84801,Property,Condominium,Under 200k
+25488,Property,Condominium,200k-500k
+71469,Vehicle,2018 Toyota Camry,Under 20k
+36948,Vehicle,2020 Ford F-150,Over 50k
+72165,Property,Condominium,200k-500k
+16692,Property,Single Family Home,Over 500k
+95959,Vehicle,2018 Toyota Camry,20k-50k
+93692,Property,Condominium,Over 500k
+39752,Vehicle,2020 Ford F-150,Over 50k
+58742,Vehicle,2018 Toyota Camry,20k-50k
+37398,Vehicle,2018 Toyota Camry,Under 20k
+40206,Property,Condominium,Over 500k
+42458,Property,Condominium,Under 200k
+12771,Property,Townhouse,200k-500k
+36500,Property,Single Family Home,200k-500k
+97645,Property,Townhouse,Over 500k
+41346,Property,Townhouse,Over 500k
+42566,Property,Condominium,Under 200k
+13927,Property,Single Family Home,Over 500k
+39884,Property,Townhouse,200k-500k
+17570,Vehicle,2015 Honda Accord,20k-50k
+52679,Property,Single Family Home,200k-500k
+10665,Vehicle,2018 Toyota Camry,20k-50k
+42228,Vehicle,2015 Honda Accord,Over 50k
+31410,Vehicle,2018 Toyota Camry,20k-50k
+60398,Vehicle,2020 Ford F-150,Under 20k
+57043,Property,Condominium,Over 500k
+80226,Property,Single Family Home,Over 500k
+57858,Property,Condominium,200k-500k
+44314,Vehicle,2018 Toyota Camry,Over 50k
+27855,Vehicle,2015 Honda Accord,Under 20k
+58269,Vehicle,2018 Toyota Camry,Over 50k
+85290,Property,Townhouse,Under 200k
+15051,Vehicle,2020 Ford F-150,Over 50k
+27376,Vehicle,2015 Honda Accord,20k-50k
+44538,Property,Townhouse,200k-500k
+46215,Vehicle,2020 Ford F-150,20k-50k
+26125,Vehicle,2015 Honda Accord,20k-50k
+22013,Property,Townhouse,Over 500k
+69872,Vehicle,2018 Toyota Camry,Over 50k
+21533,Property,Single Family Home,Over 500k
+99911,Property,Condominium,Under 200k
+83347,Property,Townhouse,Over 500k
+81260,Vehicle,2015 Honda Accord,Under 20k
+43771,Property,Condominium,Under 200k
+72176,Property,Townhouse,Over 500k
+42679,Property,Condominium,Under 200k
+45162,Vehicle,2015 Honda Accord,20k-50k
+44903,Property,Condominium,Under 200k
+52831,Vehicle,2015 Honda Accord,20k-50k
+70342,Property,Single Family Home,Under 200k
+88860,Property,Single Family Home,200k-500k
+48251,Vehicle,2020 Ford F-150,Over 50k
+97906,Vehicle,2020 Ford F-150,20k-50k
+83748,Property,Single Family Home,Over 500k
+10204,Property,Townhouse,200k-500k
+57428,Vehicle,2018 Toyota Camry,Under 20k
+10817,Vehicle,2015 Honda Accord,Under 20k
+70280,Vehicle,2020 Ford F-150,Under 20k
+33007,Vehicle,2018 Toyota Camry,Under 20k
+28198,Property,Single Family Home,Under 200k
+65871,Vehicle,2015 Honda Accord,20k-50k
+85281,Property,Condominium,Under 200k
+34686,Vehicle,2020 Ford F-150,Over 50k
+28701,Property,Condominium,200k-500k
+57844,Property,Single Family Home,Under 200k
+40577,Vehicle,2015 Honda Accord,20k-50k
+37809,Property,Condominium,200k-500k
+41323,Vehicle,2015 Honda Accord,20k-50k
+59255,Property,Condominium,Over 500k
+84833,Property,Condominium,Over 500k
+65755,Vehicle,2018 Toyota Camry,Over 50k
+77178,Vehicle,2020 Ford F-150,Over 50k
+16421,Vehicle,2020 Ford F-150,Under 20k
+21092,Property,Single Family Home,200k-500k
+74337,Property,Condominium,Over 500k
+41478,Property,Townhouse,Under 200k
+34790,Vehicle,2020 Ford F-150,Over 50k
+95800,Vehicle,2015 Honda Accord,Under 20k
+59802,Property,Single Family Home,Over 500k
+37903,Property,Single Family Home,Over 500k
+98543,Vehicle,2020 Ford F-150,20k-50k
+84787,Vehicle,2018 Toyota Camry,Over 50k
+51453,Property,Condominium,Over 500k
+37052,Property,Single Family Home,Over 500k
+69075,Vehicle,2015 Honda Accord,Under 20k
+87726,Property,Condominium,Under 200k
+38066,Property,Townhouse,Over 500k
+49264,Property,Condominium,200k-500k
+31321,Property,Townhouse,Over 500k
+68303,Property,Single Family Home,200k-500k
+16648,Vehicle,2018 Toyota Camry,Under 20k
+73911,Vehicle,2015 Honda Accord,Over 50k
+98357,Property,Townhouse,Under 200k
+81932,Vehicle,2020 Ford F-150,Over 50k
+84767,Vehicle,2015 Honda Accord,Under 20k
+10749,Vehicle,2015 Honda Accord,Under 20k
+62854,Vehicle,2015 Honda Accord,Under 20k
+50916,Vehicle,2020 Ford F-150,20k-50k
+62775,Property,Single Family Home,Under 200k
+72470,Property,Condominium,Under 200k
+50755,Property,Townhouse,200k-500k
+75432,Vehicle,2020 Ford F-150,Over 50k
+12447,Vehicle,2015 Honda Accord,20k-50k
+87794,Property,Single Family Home,Over 500k
+85570,Property,Single Family Home,Over 500k
+56174,Vehicle,2015 Honda Accord,Over 50k
+42695,Vehicle,2020 Ford F-150,Over 50k
+89878,Vehicle,2015 Honda Accord,20k-50k
+90070,Property,Condominium,Under 200k
+90259,Property,Condominium,Over 500k
+24058,Property,Townhouse,Under 200k
+27604,Property,Single Family Home,Over 500k
+20509,Vehicle,2020 Ford F-150,Over 50k
+19254,Property,Condominium,Under 200k
+80128,Property,Single Family Home,200k-500k
+41910,Vehicle,2020 Ford F-150,Under 20k
+15969,Property,Townhouse,200k-500k
+12700,Property,Single Family Home,200k-500k
+10254,Property,Condominium,Over 500k
+98999,Vehicle,2015 Honda Accord,Under 20k
+86291,Property,Condominium,Under 200k
+63724,Vehicle,2015 Honda Accord,20k-50k
+50064,Vehicle,2020 Ford F-150,Over 50k
+71375,Property,Condominium,200k-500k
+47016,Vehicle,2020 Ford F-150,Under 20k
+23874,Vehicle,2020 Ford F-150,Under 20k
+48318,Property,Townhouse,Over 500k
+52768,Property,Condominium,200k-500k
+96149,Property,Condominium,Over 500k
+44225,Property,Townhouse,Over 500k
+20975,Property,Townhouse,Over 500k
+70331,Property,Single Family Home,Under 200k
+95118,Vehicle,2020 Ford F-150,Under 20k
+23429,Property,Single Family Home,200k-500k
+57911,Property,Single Family Home,Under 200k
+64144,Vehicle,2018 Toyota Camry,Over 50k
+45351,Vehicle,2020 Ford F-150,Over 50k
+77878,Vehicle,2020 Ford F-150,Under 20k
+27237,Property,Single Family Home,200k-500k
+47003,Vehicle,2020 Ford F-150,Over 50k
+37248,Property,Single Family Home,Over 500k
+71437,Property,Single Family Home,Over 500k
+58723,Property,Condominium,200k-500k
+30354,Property,Townhouse,Over 500k
+99492,Property,Single Family Home,Under 200k
+15299,Property,Townhouse,Over 500k
+72498,Vehicle,2020 Ford F-150,Over 50k
+44733,Property,Condominium,Under 200k
+25688,Vehicle,2018 Toyota Camry,Under 20k
+97357,Vehicle,2018 Toyota Camry,Over 50k
+39095,Vehicle,2018 Toyota Camry,Under 20k
+77789,Vehicle,2020 Ford F-150,Over 50k
+71875,Property,Townhouse,Over 500k
+94302,Property,Single Family Home,Under 200k
+57287,Vehicle,2015 Honda Accord,Under 20k
+25959,Vehicle,2020 Ford F-150,Under 20k
+54404,Vehicle,2020 Ford F-150,20k-50k
+54448,Vehicle,2018 Toyota Camry,20k-50k
+62607,Property,Single Family Home,Over 500k
+14392,Property,Townhouse,200k-500k
+38393,Vehicle,2018 Toyota Camry,20k-50k
+81641,Vehicle,2018 Toyota Camry,20k-50k
+87265,Vehicle,2018 Toyota Camry,20k-50k
+42658,Vehicle,2018 Toyota Camry,20k-50k
+59893,Vehicle,2020 Ford F-150,Over 50k
+75317,Vehicle,2018 Toyota Camry,20k-50k
+20399,Property,Townhouse,200k-500k
+56895,Property,Single Family Home,200k-500k
+45920,Property,Condominium,Under 200k
+27872,Vehicle,2018 Toyota Camry,Over 50k
+37737,Vehicle,2020 Ford F-150,Under 20k
+74428,Property,Single Family Home,Over 500k
+93985,Property,Townhouse,Over 500k
+83179,Vehicle,2015 Honda Accord,Under 20k
+87976,Property,Townhouse,Over 500k
+42211,Vehicle,2020 Ford F-150,Over 50k
+56352,Property,Single Family Home,200k-500k
+89772,Vehicle,2020 Ford F-150,Under 20k
+55756,Property,Condominium,Under 200k
+18951,Vehicle,2018 Toyota Camry,20k-50k
+89004,Property,Townhouse,Over 500k
+84001,Vehicle,2020 Ford F-150,Over 50k
+11183,Vehicle,2015 Honda Accord,Over 50k
+32481,Vehicle,2020 Ford F-150,20k-50k
+60234,Property,Single Family Home,Under 200k
+30922,Vehicle,2018 Toyota Camry,20k-50k
+17092,Property,Townhouse,Under 200k
+41657,Property,Townhouse,200k-500k
+50630,Property,Condominium,Over 500k
+90351,Vehicle,2018 Toyota Camry,Under 20k
+88710,Vehicle,2018 Toyota Camry,Under 20k
+65236,Vehicle,2015 Honda Accord,Under 20k
+61419,Property,Townhouse,200k-500k
+92477,Property,Condominium,Under 200k
+23949,Vehicle,2018 Toyota Camry,20k-50k
+94592,Property,Townhouse,Under 200k
+93587,Property,Condominium,200k-500k
+36305,Vehicle,2018 Toyota Camry,Under 20k
+57051,Vehicle,2015 Honda Accord,Under 20k
+21570,Property,Single Family Home,Over 500k
+64160,Vehicle,2018 Toyota Camry,Over 50k
+83343,Property,Single Family Home,Under 200k
+84418,Vehicle,2015 Honda Accord,20k-50k
+75382,Property,Condominium,Over 500k
+66548,Vehicle,2018 Toyota Camry,Over 50k
+92996,Property,Condominium,Under 200k
+92838,Property,Single Family Home,Over 500k
+66416,Vehicle,2020 Ford F-150,Under 20k
+81945,Vehicle,2015 Honda Accord,20k-50k
+57215,Property,Single Family Home,200k-500k
+23303,Vehicle,2020 Ford F-150,20k-50k
+42466,Vehicle,2018 Toyota Camry,Under 20k
+86013,Vehicle,2018 Toyota Camry,Over 50k
+20426,Property,Single Family Home,Over 500k
+73695,Vehicle,2020 Ford F-150,20k-50k
+79415,Property,Townhouse,Under 200k
+82410,Vehicle,2015 Honda Accord,Over 50k
+36490,Property,Townhouse,Under 200k
+81615,Property,Condominium,Over 500k
+67232,Property,Single Family Home,Under 200k
+24524,Property,Condominium,Under 200k
+12063,Property,Condominium,Over 500k
+17949,Vehicle,2020 Ford F-150,Under 20k
+74505,Property,Townhouse,200k-500k
+11019,Property,Condominium,200k-500k
+57317,Property,Townhouse,200k-500k
+62589,Vehicle,2015 Honda Accord,Under 20k
+67662,Property,Townhouse,Over 500k
+42303,Vehicle,2020 Ford F-150,Under 20k
+19335,Vehicle,2015 Honda Accord,Over 50k
+97225,Property,Condominium,Over 500k
+56309,Property,Single Family Home,Under 200k
+71944,Property,Single Family Home,Over 500k
+98778,Vehicle,2020 Ford F-150,20k-50k
+31760,Property,Townhouse,Over 500k
+35484,Vehicle,2015 Honda Accord,20k-50k
+32456,Vehicle,2020 Ford F-150,Under 20k
+29306,Property,Single Family Home,Over 500k
+49227,Vehicle,2018 Toyota Camry,Over 50k
+47784,Vehicle,2015 Honda Accord,Over 50k
+25499,Property,Condominium,Under 200k
+54512,Property,Single Family Home,Over 500k
+32018,Property,Condominium,Over 500k
+92136,Property,Single Family Home,Under 200k
+65671,Property,Townhouse,Under 200k
+91393,Vehicle,2018 Toyota Camry,Over 50k
+70567,Vehicle,2015 Honda Accord,Over 50k
+11814,Vehicle,2018 Toyota Camry,Over 50k
+45816,Vehicle,2015 Honda Accord,20k-50k
+85337,Property,Condominium,Over 500k
+51478,Vehicle,2015 Honda Accord,Over 50k
+65775,Property,Townhouse,Over 500k
+48137,Property,Townhouse,Under 200k
+75760,Property,Townhouse,Under 200k
+64703,Vehicle,2018 Toyota Camry,Over 50k
+82195,Property,Townhouse,Over 500k
+91417,Vehicle,2018 Toyota Camry,Over 50k
+97133,Property,Condominium,Under 200k
+54657,Vehicle,2020 Ford F-150,20k-50k
+56421,Vehicle,2020 Ford F-150,20k-50k
+55787,Property,Single Family Home,Under 200k
+48256,Vehicle,2020 Ford F-150,20k-50k
+82525,Vehicle,2018 Toyota Camry,Over 50k
+64530,Property,Townhouse,Over 500k
+56953,Property,Condominium,Under 200k
+95563,Property,Single Family Home,Under 200k
+46889,Vehicle,2020 Ford F-150,20k-50k
+43420,Vehicle,2015 Honda Accord,20k-50k
+40001,Property,Townhouse,Under 200k
+49342,Vehicle,2020 Ford F-150,Over 50k
+52130,Vehicle,2020 Ford F-150,Under 20k
+71594,Vehicle,2018 Toyota Camry,Over 50k
+26800,Vehicle,2018 Toyota Camry,20k-50k
+23873,Property,Condominium,Under 200k
+73936,Vehicle,2020 Ford F-150,20k-50k
+99136,Property,Single Family Home,Under 200k
+65125,Property,Single Family Home,200k-500k
+64437,Property,Townhouse,Over 500k
+83143,Vehicle,2018 Toyota Camry,Under 20k
+31238,Property,Condominium,Under 200k
+25794,Vehicle,2018 Toyota Camry,20k-50k
+99413,Vehicle,2018 Toyota Camry,Over 50k
+74268,Property,Single Family Home,Over 500k
+71443,Vehicle,2020 Ford F-150,Under 20k
+54766,Property,Townhouse,200k-500k
+28184,Vehicle,2018 Toyota Camry,20k-50k
+65561,Vehicle,2015 Honda Accord,Under 20k
+54077,Property,Single Family Home,Over 500k
+42890,Vehicle,2018 Toyota Camry,Under 20k
+75709,Property,Condominium,Under 200k
+56601,Property,Townhouse,Under 200k
+21698,Property,Single Family Home,Under 200k
+95919,Property,Condominium,Over 500k
+63645,Property,Condominium,Over 500k
+68143,Property,Condominium,Over 500k
+21398,Property,Single Family Home,200k-500k
+13809,Property,Condominium,Under 200k
+75966,Vehicle,2018 Toyota Camry,Over 50k
+87195,Property,Townhouse,200k-500k
+95695,Vehicle,2020 Ford F-150,Under 20k
+33081,Vehicle,2018 Toyota Camry,20k-50k
+60607,Vehicle,2015 Honda Accord,Over 50k
+76383,Vehicle,2020 Ford F-150,20k-50k
+23714,Property,Townhouse,200k-500k
+51092,Vehicle,2020 Ford F-150,Under 20k
+85659,Vehicle,2018 Toyota Camry,Under 20k
+12798,Vehicle,2015 Honda Accord,20k-50k
+41766,Vehicle,2020 Ford F-150,Under 20k
+17402,Property,Condominium,200k-500k
+17743,Property,Condominium,Under 200k
+67397,Vehicle,2020 Ford F-150,Over 50k
+46936,Property,Condominium,200k-500k
+79709,Vehicle,2018 Toyota Camry,Under 20k
+72432,Vehicle,2020 Ford F-150,20k-50k
+41594,Property,Condominium,200k-500k
+93619,Property,Condominium,Under 200k
+98043,Vehicle,2015 Honda Accord,Under 20k
+37409,Vehicle,2015 Honda Accord,Under 20k
+84961,Property,Townhouse,Under 200k
+42860,Property,Single Family Home,Over 500k
+16706,Vehicle,2018 Toyota Camry,20k-50k
+81652,Vehicle,2020 Ford F-150,20k-50k
+32625,Vehicle,2020 Ford F-150,Over 50k
+85578,Property,Condominium,Over 500k
+41992,Property,Townhouse,200k-500k
+59197,Property,Condominium,Over 500k
+56136,Vehicle,2020 Ford F-150,20k-50k
+10803,Vehicle,2018 Toyota Camry,20k-50k
+19514,Property,Single Family Home,200k-500k
+37716,Property,Townhouse,200k-500k
+13142,Property,Townhouse,200k-500k
+25998,Vehicle,2020 Ford F-150,Over 50k
+33301,Vehicle,2015 Honda Accord,Over 50k
+81767,Vehicle,2015 Honda Accord,Over 50k
+18304,Vehicle,2020 Ford F-150,20k-50k
+83551,Property,Townhouse,Over 500k
+56709,Property,Single Family Home,200k-500k
+53607,Vehicle,2020 Ford F-150,Under 20k
+73347,Property,Townhouse,Under 200k
+56733,Property,Single Family Home,Over 500k
+63065,Vehicle,2020 Ford F-150,Under 20k
+67194,Property,Townhouse,200k-500k
+25331,Vehicle,2020 Ford F-150,20k-50k
+66014,Vehicle,2015 Honda Accord,20k-50k
+40151,Property,Condominium,Over 500k
+90734,Property,Single Family Home,Under 200k
+96943,Vehicle,2020 Ford F-150,Over 50k
+98398,Property,Single Family Home,200k-500k
+18959,Property,Single Family Home,Over 500k
+64995,Property,Condominium,Over 500k
+83690,Vehicle,2015 Honda Accord,20k-50k
+98786,Property,Single Family Home,Under 200k
+43482,Vehicle,2018 Toyota Camry,Over 50k
+50940,Vehicle,2018 Toyota Camry,Under 20k
+45045,Property,Condominium,Over 500k
+46157,Vehicle,2015 Honda Accord,Over 50k
+56478,Property,Townhouse,200k-500k
+55900,Property,Single Family Home,200k-500k
+68704,Property,Townhouse,200k-500k
+77072,Vehicle,2018 Toyota Camry,20k-50k
+85307,Vehicle,2020 Ford F-150,Under 20k
+67126,Vehicle,2018 Toyota Camry,20k-50k
+30280,Vehicle,2015 Honda Accord,Under 20k
+84081,Property,Single Family Home,200k-500k
+53637,Vehicle,2020 Ford F-150,20k-50k
+51327,Property,Townhouse,Under 200k
+74580,Property,Townhouse,Over 500k
+29722,Vehicle,2018 Toyota Camry,Under 20k
+86681,Vehicle,2018 Toyota Camry,Over 50k
+97692,Vehicle,2018 Toyota Camry,Over 50k
+53959,Property,Condominium,Under 200k
+31996,Property,Single Family Home,Over 500k
+24413,Property,Single Family Home,Under 200k
+45097,Property,Condominium,Over 500k
+87371,Property,Condominium,Under 200k
+43853,Property,Condominium,Over 500k
+44532,Vehicle,2015 Honda Accord,20k-50k
+74352,Vehicle,2020 Ford F-150,20k-50k
+62158,Property,Townhouse,Under 200k
+29365,Property,Townhouse,Over 500k
+81314,Vehicle,2015 Honda Accord,20k-50k
+28449,Vehicle,2020 Ford F-150,Over 50k
+64366,Vehicle,2015 Honda Accord,Under 20k
+89604,Vehicle,2015 Honda Accord,20k-50k
+69552,Vehicle,2020 Ford F-150,Over 50k
+97417,Vehicle,2020 Ford F-150,Under 20k
+71428,Property,Townhouse,200k-500k
+48702,Vehicle,2015 Honda Accord,Under 20k
+55323,Property,Condominium,Over 500k
+69767,Vehicle,2015 Honda Accord,20k-50k
+34851,Property,Townhouse,200k-500k
+83458,Vehicle,2015 Honda Accord,Over 50k
+78973,Vehicle,2015 Honda Accord,Under 20k
+68340,Vehicle,2020 Ford F-150,20k-50k
+73886,Vehicle,2018 Toyota Camry,Over 50k
+21258,Vehicle,2015 Honda Accord,20k-50k
+97530,Property,Condominium,Under 200k
+97005,Vehicle,2018 Toyota Camry,Under 20k
+65514,Vehicle,2015 Honda Accord,Under 20k
+52932,Property,Condominium,200k-500k
+37107,Property,Single Family Home,200k-500k
+21185,Vehicle,2020 Ford F-150,20k-50k
+47988,Property,Townhouse,Under 200k
+79732,Property,Condominium,Under 200k
+98923,Property,Townhouse,Over 500k
+53744,Property,Condominium,Under 200k
+95451,Vehicle,2020 Ford F-150,Under 20k
+24168,Property,Condominium,200k-500k
+30983,Property,Condominium,200k-500k
+87046,Vehicle,2018 Toyota Camry,Under 20k
+37806,Property,Single Family Home,200k-500k
+73180,Vehicle,2020 Ford F-150,Under 20k
+54039,Vehicle,2020 Ford F-150,Over 50k
+29377,Vehicle,2020 Ford F-150,Under 20k
+95055,Vehicle,2015 Honda Accord,Over 50k
+42163,Vehicle,2018 Toyota Camry,20k-50k
+98820,Vehicle,2018 Toyota Camry,Over 50k
+43244,Property,Townhouse,Under 200k
+41750,Vehicle,2020 Ford F-150,Over 50k
+90757,Vehicle,2020 Ford F-150,Over 50k
+11136,Property,Single Family Home,Over 500k
+69099,Vehicle,2015 Honda Accord,Under 20k
+57820,Property,Condominium,Over 500k
+24841,Vehicle,2015 Honda Accord,Over 50k
+67486,Vehicle,2015 Honda Accord,20k-50k
+71482,Vehicle,2020 Ford F-150,20k-50k
+47572,Vehicle,2020 Ford F-150,Under 20k
+96207,Property,Condominium,Under 200k
+51126,Property,Townhouse,Under 200k
+95411,Vehicle,2020 Ford F-150,Over 50k
+75472,Vehicle,2018 Toyota Camry,Under 20k
+99950,Property,Townhouse,Over 500k
+91415,Vehicle,2015 Honda Accord,Over 50k
+97982,Property,Townhouse,Under 200k
+38432,Property,Single Family Home,Under 200k
+82455,Vehicle,2020 Ford F-150,Over 50k
+21071,Vehicle,2018 Toyota Camry,Under 20k
+55861,Property,Single Family Home,Over 500k
+15124,Vehicle,2015 Honda Accord,Under 20k
+48267,Vehicle,2015 Honda Accord,Over 50k
+11805,Vehicle,2015 Honda Accord,Over 50k
+15903,Vehicle,2020 Ford F-150,20k-50k
+91764,Property,Condominium,200k-500k
+62880,Property,Single Family Home,200k-500k
+94256,Vehicle,2020 Ford F-150,20k-50k
+37750,Vehicle,2015 Honda Accord,Under 20k
+85412,Vehicle,2020 Ford F-150,Under 20k
+23454,Vehicle,2018 Toyota Camry,Under 20k
+60469,Vehicle,2018 Toyota Camry,Over 50k
+56485,Vehicle,2020 Ford F-150,Over 50k
+14826,Vehicle,2015 Honda Accord,20k-50k
+44240,Vehicle,2015 Honda Accord,Over 50k
+25008,Vehicle,2020 Ford F-150,20k-50k
+52632,Vehicle,2018 Toyota Camry,20k-50k
+67059,Property,Single Family Home,200k-500k
+43532,Property,Condominium,Over 500k
+62686,Vehicle,2015 Honda Accord,20k-50k
+14275,Vehicle,2015 Honda Accord,Under 20k
+66301,Property,Townhouse,Over 500k
+48564,Property,Townhouse,Under 200k
+89106,Vehicle,2015 Honda Accord,20k-50k
+88233,Property,Single Family Home,200k-500k
+62168,Vehicle,2018 Toyota Camry,Under 20k
+56348,Vehicle,2018 Toyota Camry,Over 50k
+40891,Vehicle,2018 Toyota Camry,20k-50k
+93666,Property,Single Family Home,200k-500k
+27818,Property,Condominium,Over 500k
+83027,Vehicle,2020 Ford F-150,Over 50k
+89006,Property,Townhouse,Under 200k
+95626,Vehicle,2020 Ford F-150,Under 20k
+32665,Property,Townhouse,200k-500k
+48225,Property,Condominium,200k-500k
+38401,Property,Townhouse,Over 500k
+74597,Vehicle,2020 Ford F-150,Over 50k
+39756,Vehicle,2018 Toyota Camry,Under 20k
+63176,Vehicle,2018 Toyota Camry,Under 20k
+37140,Vehicle,2020 Ford F-150,Over 50k
+18363,Property,Single Family Home,200k-500k
+88383,Property,Single Family Home,Under 200k
+33870,Vehicle,2020 Ford F-150,Under 20k
+75010,Property,Single Family Home,Over 500k
+42672,Property,Condominium,200k-500k
+38420,Vehicle,2018 Toyota Camry,Over 50k
+56122,Vehicle,2018 Toyota Camry,20k-50k
+69236,Property,Single Family Home,200k-500k
+56878,Property,Condominium,Over 500k
+65200,Vehicle,2015 Honda Accord,20k-50k
+28939,Property,Single Family Home,200k-500k
+77963,Vehicle,2020 Ford F-150,20k-50k
+52565,Property,Single Family Home,200k-500k
+72364,Property,Condominium,200k-500k
+93751,Vehicle,2015 Honda Accord,20k-50k
+93719,Property,Condominium,200k-500k
+75793,Property,Single Family Home,200k-500k
+25148,Property,Single Family Home,Over 500k
+73319,Vehicle,2020 Ford F-150,Over 50k
+93289,Vehicle,2020 Ford F-150,Under 20k
+75837,Vehicle,2018 Toyota Camry,20k-50k
+61140,Vehicle,2015 Honda Accord,Over 50k
+44236,Property,Townhouse,Under 200k
+98635,Property,Condominium,200k-500k
+84262,Property,Single Family Home,Under 200k
+74036,Property,Townhouse,Under 200k
+23588,Property,Condominium,200k-500k
+23577,Property,Condominium,Under 200k
+49899,Vehicle,2015 Honda Accord,Under 20k
+82599,Vehicle,2020 Ford F-150,Over 50k
+42289,Property,Townhouse,200k-500k
+85348,Property,Townhouse,Over 500k
+77998,Vehicle,2018 Toyota Camry,Under 20k
+27862,Vehicle,2018 Toyota Camry,Over 50k
+23148,Property,Condominium,200k-500k
+21876,Vehicle,2018 Toyota Camry,Over 50k
+40194,Property,Townhouse,200k-500k
+15909,Property,Single Family Home,Under 200k
+17945,Property,Condominium,Over 500k
+81923,Vehicle,2015 Honda Accord,Under 20k
+52813,Property,Condominium,Under 200k
+65027,Property,Single Family Home,200k-500k
+14360,Property,Townhouse,Under 200k
+64046,Vehicle,2020 Ford F-150,Over 50k
+28608,Vehicle,2018 Toyota Camry,Under 20k
+32365,Property,Condominium,Over 500k
+19258,Vehicle,2020 Ford F-150,Under 20k
+30487,Property,Condominium,Over 500k
+42937,Vehicle,2015 Honda Accord,Under 20k
+30593,Property,Condominium,Under 200k
+43432,Property,Single Family Home,Under 200k
+64796,Property,Townhouse,Over 500k
+26619,Vehicle,2018 Toyota Camry,Over 50k
+43176,Vehicle,2018 Toyota Camry,Under 20k
+51754,Vehicle,2015 Honda Accord,Under 20k
+46368,Vehicle,2018 Toyota Camry,Over 50k
+21213,Vehicle,2015 Honda Accord,Under 20k
+82033,Vehicle,2020 Ford F-150,20k-50k
+13458,Vehicle,2015 Honda Accord,20k-50k
+82916,Vehicle,2015 Honda Accord,Under 20k
+93390,Property,Single Family Home,Over 500k
+89057,Vehicle,2020 Ford F-150,Over 50k
+24640,Property,Condominium,200k-500k
+18123,Vehicle,2020 Ford F-150,20k-50k
+49275,Property,Single Family Home,Under 200k
+25464,Property,Single Family Home,200k-500k
+40210,Property,Condominium,Over 500k
+30842,Vehicle,2015 Honda Accord,Under 20k
+72245,Vehicle,2018 Toyota Camry,Over 50k
+42254,Vehicle,2020 Ford F-150,Under 20k
+79018,Vehicle,2015 Honda Accord,Over 50k
+91320,Property,Single Family Home,Under 200k
+70318,Property,Single Family Home,Over 500k
+48155,Property,Townhouse,Over 500k
+68054,Property,Townhouse,200k-500k
+34233,Vehicle,2020 Ford F-150,20k-50k
+32518,Property,Single Family Home,Under 200k
+59973,Vehicle,2015 Honda Accord,20k-50k
+16893,Vehicle,2018 Toyota Camry,Over 50k
+45917,Property,Single Family Home,200k-500k
+50581,Property,Single Family Home,200k-500k
+56415,Vehicle,2018 Toyota Camry,Over 50k
+91806,Property,Condominium,Under 200k
+90926,Property,Townhouse,200k-500k
+20301,Property,Condominium,Over 500k
+99544,Vehicle,2015 Honda Accord,Over 50k
+68822,Vehicle,2015 Honda Accord,20k-50k
+27200,Vehicle,2018 Toyota Camry,Over 50k
+33161,Vehicle,2020 Ford F-150,Over 50k
+55258,Property,Condominium,200k-500k
+38334,Vehicle,2015 Honda Accord,Over 50k
+39685,Property,Single Family Home,200k-500k
+55510,Property,Townhouse,200k-500k
+12571,Property,Single Family Home,200k-500k
+25369,Property,Condominium,Under 200k
+51049,Property,Townhouse,Over 500k
+47306,Property,Townhouse,Over 500k
+69696,Property,Townhouse,200k-500k
+74348,Property,Condominium,200k-500k
+51252,Vehicle,2015 Honda Accord,Over 50k
+22041,Property,Single Family Home,200k-500k
+21507,Property,Townhouse,200k-500k
+66075,Property,Townhouse,Over 500k
+36616,Property,Single Family Home,Under 200k
+26134,Property,Condominium,Over 500k
+34863,Property,Condominium,Over 500k
+25380,Property,Townhouse,Under 200k
+41438,Property,Single Family Home,Over 500k
+10533,Vehicle,2018 Toyota Camry,20k-50k
+77514,Vehicle,2018 Toyota Camry,Under 20k
+13793,Vehicle,2020 Ford F-150,20k-50k
+81042,Vehicle,2015 Honda Accord,Over 50k
+79127,Property,Single Family Home,200k-500k
+88221,Property,Townhouse,Under 200k
+10574,Vehicle,2015 Honda Accord,Over 50k
+51722,Property,Townhouse,Under 200k
+49012,Property,Townhouse,200k-500k
+41615,Vehicle,2020 Ford F-150,Over 50k
+92803,Vehicle,2020 Ford F-150,20k-50k
+75114,Vehicle,2015 Honda Accord,Under 20k
+43169,Property,Single Family Home,Under 200k
+51431,Property,Single Family Home,Over 500k
+71889,Vehicle,2020 Ford F-150,20k-50k
+78893,Property,Single Family Home,Over 500k
+64038,Property,Townhouse,Under 200k
+31093,Vehicle,2015 Honda Accord,Under 20k
+14752,Property,Townhouse,Over 500k
+54548,Property,Townhouse,Over 500k
+18614,Property,Condominium,Over 500k
+42138,Vehicle,2020 Ford F-150,20k-50k
+98068,Property,Condominium,200k-500k
+17777,Property,Condominium,200k-500k
+40276,Property,Condominium,Under 200k
+55226,Vehicle,2020 Ford F-150,20k-50k
+29705,Vehicle,2020 Ford F-150,Under 20k
+32772,Vehicle,2018 Toyota Camry,20k-50k
+47248,Property,Townhouse,Over 500k
+59663,Vehicle,2018 Toyota Camry,20k-50k
+87453,Property,Condominium,Over 500k
+30453,Property,Condominium,Over 500k
+93315,Vehicle,2018 Toyota Camry,20k-50k
+27039,Property,Townhouse,Over 500k
+75373,Vehicle,2020 Ford F-150,Over 50k
+45088,Property,Single Family Home,Under 200k
+64972,Property,Single Family Home,200k-500k
+39344,Vehicle,2020 Ford F-150,Under 20k
+22421,Property,Townhouse,Over 500k
+17392,Property,Single Family Home,Under 200k
+60210,Property,Condominium,200k-500k
+98647,Vehicle,2020 Ford F-150,Over 50k
+88982,Property,Condominium,Over 500k
+95413,Property,Townhouse,Over 500k
+97262,Property,Townhouse,Under 200k
+12482,Vehicle,2015 Honda Accord,Under 20k
+22090,Vehicle,2015 Honda Accord,Over 50k
+90210,Property,Townhouse,200k-500k
+52202,Vehicle,2020 Ford F-150,Under 20k
+72783,Vehicle,2018 Toyota Camry,Under 20k
+93857,Property,Condominium,Under 200k
+90725,Property,Townhouse,Under 200k
+76157,Property,Condominium,Under 200k
+18603,Property,Single Family Home,Under 200k
+93979,Vehicle,2020 Ford F-150,Under 20k
+25487,Property,Condominium,Over 500k
+46886,Vehicle,2015 Honda Accord,Over 50k
+88187,Vehicle,2015 Honda Accord,Under 20k
+66216,Vehicle,2015 Honda Accord,20k-50k
+14388,Property,Condominium,Over 500k
+90055,Property,Townhouse,Over 500k
+20846,Vehicle,2018 Toyota Camry,Over 50k
+65396,Property,Single Family Home,200k-500k
+25360,Property,Single Family Home,200k-500k
+30590,Vehicle,2020 Ford F-150,Over 50k
+42914,Vehicle,2020 Ford F-150,20k-50k
+65091,Vehicle,2018 Toyota Camry,20k-50k
+34534,Property,Single Family Home,200k-500k
+59876,Vehicle,2020 Ford F-150,20k-50k
+18325,Vehicle,2020 Ford F-150,Under 20k
+59771,Property,Condominium,200k-500k
+80729,Vehicle,2015 Honda Accord,20k-50k
+45367,Property,Townhouse,Under 200k
+98684,Vehicle,2018 Toyota Camry,Over 50k
+95484,Property,Condominium,Over 500k
+73536,Vehicle,2018 Toyota Camry,20k-50k
+99991,Property,Single Family Home,200k-500k
+60279,Vehicle,2018 Toyota Camry,Under 20k
+47513,Property,Townhouse,200k-500k
+19951,Property,Townhouse,Under 200k
+33144,Vehicle,2018 Toyota Camry,20k-50k
+56767,Property,Single Family Home,Over 500k
+28422,Vehicle,2015 Honda Accord,Over 50k
+27077,Property,Condominium,Under 200k
+52448,Vehicle,2015 Honda Accord,20k-50k
+21923,Property,Single Family Home,Under 200k
+30541,Property,Single Family Home,200k-500k
+13568,Property,Single Family Home,Under 200k
+97233,Property,Single Family Home,Over 500k
+50553,Property,Townhouse,200k-500k
+36294,Vehicle,2015 Honda Accord,20k-50k
+22127,Vehicle,2018 Toyota Camry,Under 20k
+60922,Vehicle,2020 Ford F-150,20k-50k
+81768,Vehicle,2018 Toyota Camry,Under 20k
+72018,Property,Condominium,Over 500k
+55321,Vehicle,2020 Ford F-150,Over 50k
+60260,Property,Single Family Home,Over 500k
+18444,Vehicle,2018 Toyota Camry,20k-50k
+51305,Vehicle,2018 Toyota Camry,20k-50k
+17430,Vehicle,2015 Honda Accord,20k-50k
+32735,Property,Condominium,200k-500k
+55407,Property,Single Family Home,Over 500k
+63228,Property,Condominium,Over 500k
+59286,Vehicle,2020 Ford F-150,20k-50k
+86067,Property,Condominium,Over 500k
+79299,Vehicle,2020 Ford F-150,Over 50k
+83767,Property,Townhouse,Under 200k
+39488,Property,Condominium,Under 200k
+74173,Property,Single Family Home,Over 500k
+42405,Vehicle,2018 Toyota Camry,Under 20k
+88572,Property,Single Family Home,Under 200k
+20334,Property,Single Family Home,Over 500k
+29701,Property,Townhouse,Over 500k
+66067,Vehicle,2015 Honda Accord,Over 50k
+25639,Property,Single Family Home,Under 200k
+55063,Vehicle,2020 Ford F-150,Under 20k
+63021,Vehicle,2018 Toyota Camry,Under 20k
+63031,Property,Condominium,Over 500k
+32344,Vehicle,2015 Honda Accord,Under 20k
+35578,Property,Townhouse,Under 200k
+94172,Property,Condominium,Over 500k
+95062,Vehicle,2018 Toyota Camry,Over 50k
+21583,Vehicle,2020 Ford F-150,Over 50k
+97713,Vehicle,2018 Toyota Camry,Under 20k
+94705,Vehicle,2020 Ford F-150,Under 20k
+92881,Property,Condominium,200k-500k
+82422,Property,Single Family Home,Over 500k
+14869,Property,Townhouse,Under 200k
+69257,Vehicle,2015 Honda Accord,20k-50k
+48243,Vehicle,2020 Ford F-150,20k-50k
+76479,Vehicle,2015 Honda Accord,Under 20k
+19661,Property,Townhouse,Under 200k
+10569,Property,Single Family Home,Over 500k
+10441,Property,Condominium,Under 200k
+91937,Property,Townhouse,Under 200k
+75855,Vehicle,2015 Honda Accord,Over 50k
+58952,Vehicle,2020 Ford F-150,Under 20k
+54221,Property,Townhouse,Over 500k
+63480,Vehicle,2015 Honda Accord,20k-50k
+37908,Vehicle,2015 Honda Accord,Over 50k
+35474,Property,Townhouse,Under 200k
+77833,Vehicle,2018 Toyota Camry,20k-50k
+69006,Property,Single Family Home,Under 200k
+35860,Property,Townhouse,200k-500k
+60015,Vehicle,2015 Honda Accord,Under 20k
+59760,Vehicle,2020 Ford F-150,Over 50k
+65269,Property,Townhouse,200k-500k
+46415,Vehicle,2015 Honda Accord,20k-50k
+81552,Vehicle,2015 Honda Accord,Under 20k
+52408,Vehicle,2015 Honda Accord,Over 50k
+72969,Property,Condominium,200k-500k
+26240,Property,Condominium,200k-500k
+95481,Property,Single Family Home,200k-500k
+62920,Property,Townhouse,Under 200k
+89959,Property,Townhouse,200k-500k
+47652,Vehicle,2020 Ford F-150,20k-50k
+79813,Property,Single Family Home,200k-500k
+38636,Vehicle,2015 Honda Accord,Over 50k
+72963,Property,Townhouse,Under 200k
+68687,Property,Townhouse,Over 500k
+38023,Property,Condominium,200k-500k
+58425,Vehicle,2018 Toyota Camry,Over 50k
+98456,Property,Condominium,Over 500k
+33614,Vehicle,2018 Toyota Camry,Over 50k
+53659,Vehicle,2018 Toyota Camry,Under 20k
+55320,Vehicle,2018 Toyota Camry,Over 50k
+93778,Property,Single Family Home,200k-500k
+81702,Property,Condominium,Under 200k
+41842,Property,Townhouse,200k-500k
+53361,Vehicle,2018 Toyota Camry,Over 50k
+40072,Vehicle,2018 Toyota Camry,Over 50k
+54578,Property,Condominium,Under 200k
+69098,Vehicle,2020 Ford F-150,Under 20k
+56750,Vehicle,2020 Ford F-150,20k-50k
+86732,Property,Townhouse,200k-500k
+45247,Vehicle,2018 Toyota Camry,Over 50k
+90009,Vehicle,2015 Honda Accord,20k-50k
+38819,Property,Townhouse,Under 200k
+19861,Vehicle,2015 Honda Accord,20k-50k
+37629,Property,Single Family Home,200k-500k
+14998,Vehicle,2018 Toyota Camry,20k-50k
+17859,Property,Condominium,Under 200k
+45576,Property,Condominium,200k-500k
+46635,Property,Townhouse,200k-500k
+51220,Property,Condominium,Under 200k
+14230,Property,Single Family Home,200k-500k
+28284,Property,Townhouse,200k-500k
+99804,Vehicle,2015 Honda Accord,20k-50k
+66261,Vehicle,2020 Ford F-150,Under 20k
+77702,Property,Townhouse,200k-500k
+29954,Property,Townhouse,Under 200k
+23218,Vehicle,2020 Ford F-150,20k-50k
+86407,Property,Condominium,Over 500k
+90613,Property,Condominium,Over 500k
+95262,Property,Townhouse,Under 200k
+48169,Vehicle,2015 Honda Accord,20k-50k
+62114,Property,Condominium,Under 200k
+75375,Vehicle,2020 Ford F-150,Under 20k
+74326,Property,Townhouse,200k-500k
+93675,Property,Condominium,Under 200k
+36965,Vehicle,2018 Toyota Camry,Under 20k
+91641,Vehicle,2015 Honda Accord,20k-50k
+18720,Property,Single Family Home,Over 500k
+56458,Property,Single Family Home,Over 500k
+33435,Property,Condominium,Over 500k
+80920,Vehicle,2015 Honda Accord,Over 50k
+22937,Property,Condominium,Over 500k
+78128,Vehicle,2015 Honda Accord,20k-50k
+54315,Property,Townhouse,Over 500k
+88001,Property,Townhouse,200k-500k
+70893,Property,Single Family Home,200k-500k
+82669,Property,Condominium,Under 200k
+80527,Property,Single Family Home,Under 200k
+18049,Vehicle,2015 Honda Accord,20k-50k
+55665,Vehicle,2018 Toyota Camry,20k-50k
+63595,Property,Single Family Home,200k-500k
+16948,Property,Townhouse,Under 200k
+22772,Vehicle,2018 Toyota Camry,Under 20k
+88833,Property,Townhouse,200k-500k
+46023,Vehicle,2015 Honda Accord,Under 20k
+15626,Vehicle,2020 Ford F-150,20k-50k
+83065,Vehicle,2018 Toyota Camry,20k-50k
+59830,Vehicle,2018 Toyota Camry,Under 20k
+61530,Property,Condominium,Over 500k
+47859,Vehicle,2020 Ford F-150,Under 20k
+38154,Vehicle,2015 Honda Accord,Over 50k
+60354,Vehicle,2018 Toyota Camry,Under 20k
+17045,Vehicle,2018 Toyota Camry,Over 50k
+47507,Vehicle,2020 Ford F-150,Over 50k
+78494,Vehicle,2020 Ford F-150,Over 50k
+23525,Property,Single Family Home,200k-500k
+70395,Vehicle,2015 Honda Accord,Under 20k
+71646,Property,Condominium,200k-500k
+79002,Property,Single Family Home,200k-500k
+93911,Property,Townhouse,200k-500k
+58149,Vehicle,2015 Honda Accord,Over 50k
+24312,Vehicle,2018 Toyota Camry,20k-50k
+77676,Property,Single Family Home,200k-500k
+88240,Vehicle,2015 Honda Accord,Under 20k
+10377,Property,Single Family Home,Under 200k
+62177,Property,Townhouse,Over 500k
+56006,Property,Condominium,Under 200k
+42219,Vehicle,2015 Honda Accord,20k-50k
+90321,Vehicle,2018 Toyota Camry,Over 50k
+64896,Property,Condominium,Under 200k
+86001,Vehicle,2015 Honda Accord,20k-50k
+10127,Vehicle,2020 Ford F-150,Under 20k
+77610,Vehicle,2018 Toyota Camry,Under 20k
+41487,Vehicle,2015 Honda Accord,Over 50k
+93363,Vehicle,2015 Honda Accord,Over 50k
+34992,Vehicle,2020 Ford F-150,Over 50k
+31207,Property,Condominium,200k-500k
+59377,Property,Single Family Home,Over 500k
+29081,Property,Townhouse,Under 200k
+46616,Vehicle,2020 Ford F-150,Over 50k
+38504,Property,Single Family Home,Over 500k
+32514,Property,Townhouse,Under 200k
+94425,Vehicle,2018 Toyota Camry,Over 50k
+37161,Property,Condominium,200k-500k
+54600,Property,Townhouse,Under 200k
+10587,Vehicle,2018 Toyota Camry,20k-50k
+22841,Vehicle,2018 Toyota Camry,Under 20k
+32637,Property,Townhouse,Under 200k
+33322,Property,Single Family Home,Under 200k
+49612,Property,Condominium,200k-500k
+39480,Vehicle,2020 Ford F-150,20k-50k
+15637,Vehicle,2015 Honda Accord,Under 20k
+31421,Vehicle,2015 Honda Accord,Over 50k
+14851,Property,Single Family Home,Over 500k
+73224,Property,Single Family Home,200k-500k
+14032,Vehicle,2015 Honda Accord,Over 50k
+13830,Vehicle,2018 Toyota Camry,Under 20k
+45032,Property,Townhouse,Over 500k
+23725,Vehicle,2015 Honda Accord,Under 20k
+81531,Property,Townhouse,200k-500k
+13373,Property,Townhouse,Under 200k
+50095,Vehicle,2020 Ford F-150,20k-50k
+41830,Vehicle,2020 Ford F-150,Under 20k
+71384,Property,Condominium,Under 200k
+27662,Vehicle,2020 Ford F-150,Under 20k
+17177,Vehicle,2020 Ford F-150,Over 50k
+59985,Vehicle,2020 Ford F-150,Over 50k
+91891,Property,Single Family Home,Over 500k
+88056,Property,Townhouse,Under 200k
+98968,Property,Single Family Home,Over 500k
+20201,Vehicle,2020 Ford F-150,20k-50k
+24360,Property,Townhouse,200k-500k
+67075,Property,Townhouse,Over 500k
+56453,Vehicle,2020 Ford F-150,20k-50k
+57194,Vehicle,2015 Honda Accord,Under 20k
+75073,Vehicle,2018 Toyota Camry,20k-50k
+10723,Vehicle,2020 Ford F-150,Over 50k
+21058,Vehicle,2015 Honda Accord,20k-50k
+26402,Property,Townhouse,Over 500k
+86641,Vehicle,2018 Toyota Camry,Under 20k
+89493,Vehicle,2015 Honda Accord,Under 20k
+40388,Property,Condominium,200k-500k
+95711,Property,Single Family Home,Under 200k
+51595,Vehicle,2015 Honda Accord,Under 20k
+76279,Property,Single Family Home,Under 200k
+92307,Property,Single Family Home,200k-500k
+78573,Property,Townhouse,Over 500k
+12904,Vehicle,2020 Ford F-150,Under 20k
+77582,Property,Townhouse,200k-500k
+83409,Property,Condominium,Over 500k
+87965,Vehicle,2018 Toyota Camry,Over 50k
+17818,Vehicle,2018 Toyota Camry,20k-50k
+29638,Vehicle,2018 Toyota Camry,20k-50k
+54829,Property,Condominium,Over 500k
+97778,Property,Condominium,Over 500k
+95822,Property,Townhouse,200k-500k
+47109,Property,Townhouse,200k-500k
+39196,Vehicle,2020 Ford F-150,Under 20k
+68843,Vehicle,2018 Toyota Camry,Under 20k
+74864,Property,Single Family Home,Over 500k
+31545,Property,Condominium,200k-500k
+39453,Vehicle,2018 Toyota Camry,Over 50k
+44017,Vehicle,2020 Ford F-150,Under 20k
+96136,Vehicle,2020 Ford F-150,Under 20k
+62908,Property,Townhouse,Over 500k
+62140,Property,Townhouse,Over 500k
+19961,Vehicle,2015 Honda Accord,Under 20k
+23434,Property,Condominium,Over 500k
+75897,Vehicle,2018 Toyota Camry,Under 20k
+77881,Vehicle,2020 Ford F-150,Over 50k
+97486,Property,Single Family Home,Over 500k
+39216,Property,Single Family Home,Over 500k
+19045,Vehicle,2018 Toyota Camry,Over 50k
+79842,Property,Townhouse,200k-500k
+67271,Property,Townhouse,200k-500k
+64068,Vehicle,2020 Ford F-150,Over 50k
+32927,Property,Townhouse,200k-500k
+91484,Vehicle,2020 Ford F-150,20k-50k
+99411,Property,Townhouse,200k-500k
+34348,Vehicle,2018 Toyota Camry,Over 50k
+96238,Property,Condominium,200k-500k
+13577,Vehicle,2015 Honda Accord,20k-50k
+74605,Vehicle,2020 Ford F-150,Under 20k
+50404,Vehicle,2015 Honda Accord,Over 50k
+84733,Vehicle,2020 Ford F-150,Over 50k
+58444,Property,Condominium,200k-500k
+30338,Property,Condominium,Over 500k
+77472,Property,Single Family Home,Over 500k
+13107,Vehicle,2020 Ford F-150,Under 20k
+69888,Property,Condominium,Under 200k
+82555,Vehicle,2015 Honda Accord,Under 20k
+23570,Property,Townhouse,Under 200k
+30364,Property,Condominium,200k-500k
+14952,Property,Townhouse,200k-500k
+31587,Vehicle,2018 Toyota Camry,Under 20k
+60886,Vehicle,2018 Toyota Camry,20k-50k
+98333,Property,Townhouse,Over 500k
+74465,Property,Townhouse,Under 200k
+76707,Property,Single Family Home,200k-500k
+73427,Property,Townhouse,Over 500k
+94351,Property,Single Family Home,Under 200k
+48143,Vehicle,2015 Honda Accord,Under 20k
+66023,Vehicle,2018 Toyota Camry,20k-50k
+84021,Property,Townhouse,Under 200k
+18657,Property,Condominium,200k-500k
+40447,Vehicle,2020 Ford F-150,Under 20k
+73928,Vehicle,2020 Ford F-150,Under 20k
+52200,Property,Townhouse,Over 500k
+37065,Property,Condominium,Over 500k
+79286,Vehicle,2020 Ford F-150,Under 20k
+63217,Vehicle,2018 Toyota Camry,20k-50k
+67741,Vehicle,2018 Toyota Camry,20k-50k
+93963,Vehicle,2018 Toyota Camry,Over 50k
+88272,Property,Townhouse,Over 500k
+23674,Property,Condominium,Under 200k
+94637,Vehicle,2015 Honda Accord,Under 20k
+30244,Property,Condominium,Under 200k
+64968,Property,Single Family Home,200k-500k
+10140,Property,Townhouse,Under 200k
+26594,Vehicle,2018 Toyota Camry,Over 50k
+22660,Property,Townhouse,200k-500k
+98964,Property,Condominium,Over 500k
+43265,Property,Condominium,Over 500k
+69010,Vehicle,2018 Toyota Camry,20k-50k
+14540,Vehicle,2020 Ford F-150,20k-50k
+49037,Property,Single Family Home,Over 500k
+62034,Property,Single Family Home,200k-500k
+33061,Property,Single Family Home,Over 500k
+20115,Property,Condominium,200k-500k
+74219,Vehicle,2015 Honda Accord,Under 20k
+75490,Property,Single Family Home,Under 200k
+60995,Property,Townhouse,Under 200k
+75381,Property,Condominium,Over 500k
+90051,Vehicle,2018 Toyota Camry,Under 20k
+55301,Vehicle,2018 Toyota Camry,20k-50k
+37244,Property,Townhouse,200k-500k
+73487,Property,Condominium,Under 200k
+43240,Vehicle,2015 Honda Accord,Under 20k
+23925,Vehicle,2015 Honda Accord,Over 50k
+72770,Property,Single Family Home,Over 500k
+53203,Vehicle,2018 Toyota Camry,Under 20k
+56556,Property,Condominium,Over 500k
+40735,Property,Condominium,Under 200k
+45836,Property,Townhouse,Over 500k
+13703,Property,Single Family Home,Under 200k
+40821,Property,Condominium,Over 500k
+20203,Property,Townhouse,Over 500k
+31807,Vehicle,2020 Ford F-150,Over 50k
+15446,Property,Townhouse,Over 500k
+88239,Vehicle,2020 Ford F-150,Under 20k
+20713,Vehicle,2020 Ford F-150,Under 20k
+26653,Property,Townhouse,Over 500k
+91499,Vehicle,2020 Ford F-150,Over 50k
+82345,Vehicle,2015 Honda Accord,20k-50k
+69382,Vehicle,2018 Toyota Camry,20k-50k
+26475,Vehicle,2018 Toyota Camry,Over 50k
+35771,Property,Townhouse,Under 200k
+50459,Property,Condominium,Over 500k
+96182,Vehicle,2020 Ford F-150,Over 50k
+67307,Vehicle,2020 Ford F-150,Over 50k
+96156,Vehicle,2020 Ford F-150,20k-50k
+36787,Property,Townhouse,Over 500k
+74831,Property,Single Family Home,Under 200k
+40338,Property,Townhouse,Under 200k
+13029,Property,Townhouse,Under 200k
+51642,Vehicle,2018 Toyota Camry,Under 20k
+17184,Property,Single Family Home,Over 500k
+47119,Vehicle,2015 Honda Accord,Under 20k
+86238,Property,Condominium,Over 500k
+92638,Property,Townhouse,Under 200k
+84576,Vehicle,2018 Toyota Camry,20k-50k
+80997,Vehicle,2015 Honda Accord,Over 50k
+19110,Vehicle,2015 Honda Accord,Over 50k
+75824,Vehicle,2015 Honda Accord,Over 50k
+98458,Vehicle,2018 Toyota Camry,Under 20k
+78306,Vehicle,2018 Toyota Camry,Under 20k
+50393,Vehicle,2018 Toyota Camry,20k-50k
+23458,Vehicle,2015 Honda Accord,20k-50k
+30415,Vehicle,2020 Ford F-150,20k-50k
+60741,Property,Single Family Home,200k-500k
+83625,Property,Townhouse,Under 200k
+75333,Vehicle,2018 Toyota Camry,Over 50k
+64747,Vehicle,2018 Toyota Camry,Over 50k
+59028,Property,Condominium,200k-500k
+16174,Vehicle,2018 Toyota Camry,Over 50k
+53285,Vehicle,2015 Honda Accord,Over 50k
+27618,Vehicle,2020 Ford F-150,20k-50k
+81589,Vehicle,2015 Honda Accord,Over 50k
+39208,Vehicle,2015 Honda Accord,20k-50k
+85388,Vehicle,2015 Honda Accord,Under 20k
+46940,Vehicle,2018 Toyota Camry,20k-50k
+56872,Vehicle,2020 Ford F-150,20k-50k
+14723,Property,Condominium,200k-500k
+59685,Vehicle,2018 Toyota Camry,Over 50k
+51047,Property,Townhouse,200k-500k
+98187,Property,Single Family Home,Over 500k
+57898,Property,Single Family Home,200k-500k
+56992,Property,Townhouse,Under 200k
+25726,Property,Single Family Home,Under 200k
+22882,Vehicle,2018 Toyota Camry,Over 50k
+32633,Vehicle,2020 Ford F-150,Under 20k
+22857,Property,Townhouse,Over 500k
+77005,Property,Townhouse,Under 200k
+98600,Property,Townhouse,200k-500k
+42234,Vehicle,2015 Honda Accord,Over 50k
+58236,Property,Single Family Home,Over 500k
+96038,Property,Townhouse,Under 200k
+23745,Vehicle,2020 Ford F-150,Under 20k
+86736,Property,Condominium,Under 200k
+26456,Vehicle,2020 Ford F-150,Over 50k
+73568,Vehicle,2018 Toyota Camry,20k-50k
+12251,Property,Condominium,Over 500k
+38677,Vehicle,2018 Toyota Camry,Under 20k
+10196,Property,Condominium,Over 500k
+16461,Property,Single Family Home,Under 200k
+10084,Property,Single Family Home,Under 200k
+89117,Property,Condominium,Over 500k
+88858,Property,Condominium,Over 500k
+35620,Property,Townhouse,Over 500k
+92135,Vehicle,2018 Toyota Camry,Under 20k
+95895,Property,Townhouse,Over 500k
+80738,Vehicle,2015 Honda Accord,Under 20k
+57179,Property,Single Family Home,Under 200k
+56771,Vehicle,2020 Ford F-150,Over 50k
+28037,Property,Single Family Home,200k-500k
+93740,Property,Condominium,Over 500k
+13228,Vehicle,2018 Toyota Camry,20k-50k
+54127,Property,Condominium,200k-500k
+46980,Vehicle,2015 Honda Accord,20k-50k
+49863,Vehicle,2015 Honda Accord,Under 20k
+89205,Property,Condominium,Over 500k
+19056,Vehicle,2015 Honda Accord,20k-50k
+41583,Vehicle,2018 Toyota Camry,20k-50k
+84075,Vehicle,2015 Honda Accord,20k-50k
+43530,Property,Single Family Home,Over 500k
+77054,Property,Single Family Home,Under 200k
+47146,Vehicle,2018 Toyota Camry,Under 20k
+58254,Vehicle,2020 Ford F-150,Under 20k
+18532,Property,Single Family Home,Under 200k
+53005,Property,Condominium,Over 500k
+14438,Vehicle,2018 Toyota Camry,Over 50k
+64545,Vehicle,2015 Honda Accord,20k-50k
+10212,Property,Townhouse,Under 200k
+54398,Property,Townhouse,200k-500k
+90484,Vehicle,2015 Honda Accord,Under 20k
+24667,Vehicle,2020 Ford F-150,Under 20k
+83222,Vehicle,2020 Ford F-150,Over 50k
+12590,Vehicle,2020 Ford F-150,Over 50k
+52676,Property,Single Family Home,Over 500k
+59125,Vehicle,2015 Honda Accord,20k-50k
+90689,Vehicle,2015 Honda Accord,Under 20k
+82697,Property,Townhouse,Over 500k
+67277,Vehicle,2020 Ford F-150,Under 20k
+26123,Property,Single Family Home,Over 500k
+42128,Vehicle,2015 Honda Accord,Over 50k
+71399,Vehicle,2020 Ford F-150,Under 20k
+92314,Vehicle,2018 Toyota Camry,Over 50k
+82500,Vehicle,2020 Ford F-150,Over 50k
+81934,Vehicle,2018 Toyota Camry,20k-50k
+89364,Vehicle,2015 Honda Accord,Over 50k
+70218,Property,Townhouse,200k-500k
+60154,Property,Single Family Home,Under 200k
+75921,Vehicle,2018 Toyota Camry,20k-50k
+59999,Vehicle,2015 Honda Accord,Over 50k
+51022,Vehicle,2020 Ford F-150,20k-50k
+95418,Vehicle,2020 Ford F-150,Under 20k
+29841,Vehicle,2018 Toyota Camry,Over 50k
+55402,Vehicle,2015 Honda Accord,Under 20k
+95767,Vehicle,2020 Ford F-150,Over 50k
+30724,Property,Single Family Home,200k-500k
+69979,Vehicle,2015 Honda Accord,20k-50k
+53358,Vehicle,2018 Toyota Camry,20k-50k
+96666,Property,Single Family Home,200k-500k
+59217,Vehicle,2015 Honda Accord,Over 50k
+60006,Vehicle,2018 Toyota Camry,Under 20k
+40263,Property,Condominium,Under 200k
+20293,Property,Single Family Home,200k-500k
+25873,Property,Condominium,Over 500k
+53583,Property,Townhouse,Over 500k
+15847,Property,Condominium,200k-500k
+51727,Property,Townhouse,Over 500k
+92759,Vehicle,2020 Ford F-150,Under 20k
+10357,Property,Townhouse,200k-500k
+27192,Vehicle,2015 Honda Accord,20k-50k
+20183,Vehicle,2018 Toyota Camry,Over 50k
+74468,Property,Townhouse,Under 200k
+43008,Vehicle,2015 Honda Accord,20k-50k
+50785,Property,Townhouse,Under 200k
+83102,Property,Single Family Home,Over 500k
+54622,Vehicle,2020 Ford F-150,20k-50k
+81501,Vehicle,2015 Honda Accord,Over 50k
+13343,Vehicle,2018 Toyota Camry,Under 20k
+92807,Vehicle,2015 Honda Accord,Over 50k
+25991,Property,Townhouse,200k-500k
+16944,Vehicle,2018 Toyota Camry,Under 20k
+75323,Property,Condominium,Under 200k
+88855,Vehicle,2015 Honda Accord,20k-50k
+95104,Vehicle,2020 Ford F-150,20k-50k
+60497,Property,Townhouse,Over 500k
+33302,Vehicle,2020 Ford F-150,Over 50k
+49455,Vehicle,2015 Honda Accord,Over 50k
+62956,Vehicle,2015 Honda Accord,Under 20k
+16622,Property,Single Family Home,200k-500k
+42538,Vehicle,2015 Honda Accord,20k-50k
+71479,Property,Condominium,Over 500k
+99634,Property,Condominium,Over 500k
+22067,Vehicle,2020 Ford F-150,Over 50k
+67894,Property,Townhouse,Over 500k
+10136,Property,Condominium,Under 200k
+38759,Property,Single Family Home,Over 500k
+64343,Vehicle,2020 Ford F-150,20k-50k
+75694,Property,Townhouse,Under 200k
+38097,Property,Single Family Home,200k-500k
+40463,Vehicle,2015 Honda Accord,Over 50k
+73083,Vehicle,2020 Ford F-150,Under 20k
+90295,Property,Single Family Home,Under 200k
+37558,Vehicle,2018 Toyota Camry,Over 50k
+28618,Vehicle,2018 Toyota Camry,Over 50k
+78520,Property,Townhouse,Over 500k
+70777,Property,Single Family Home,200k-500k
+88873,Property,Condominium,200k-500k
+38250,Vehicle,2020 Ford F-150,Under 20k
+55899,Property,Townhouse,Under 200k
+71938,Property,Single Family Home,Under 200k
+82450,Property,Single Family Home,200k-500k
+47630,Vehicle,2020 Ford F-150,Under 20k
+31063,Vehicle,2015 Honda Accord,Over 50k
+64981,Vehicle,2020 Ford F-150,Over 50k
+30308,Property,Townhouse,Over 500k
+28828,Property,Single Family Home,Over 500k
+85313,Property,Townhouse,200k-500k
+96415,Property,Single Family Home,Over 500k
+75862,Vehicle,2020 Ford F-150,20k-50k
+84068,Property,Single Family Home,Under 200k
+24003,Property,Single Family Home,Under 200k
+12025,Vehicle,2020 Ford F-150,Under 20k
+54073,Property,Condominium,Over 500k
+57279,Vehicle,2015 Honda Accord,20k-50k
+90946,Vehicle,2015 Honda Accord,Under 20k
+50420,Property,Townhouse,200k-500k
+13526,Vehicle,2015 Honda Accord,Over 50k
+92882,Vehicle,2015 Honda Accord,20k-50k
+41898,Vehicle,2018 Toyota Camry,Under 20k
+92978,Property,Condominium,Over 500k
+82897,Vehicle,2018 Toyota Camry,20k-50k
+69514,Property,Condominium,200k-500k
+55554,Property,Townhouse,Over 500k
+61844,Vehicle,2018 Toyota Camry,Over 50k
+89231,Vehicle,2015 Honda Accord,20k-50k
+66235,Vehicle,2015 Honda Accord,Over 50k
+37084,Vehicle,2018 Toyota Camry,Under 20k
+47949,Property,Townhouse,Over 500k
+19980,Vehicle,2015 Honda Accord,Over 50k
+60445,Property,Townhouse,200k-500k
+26955,Property,Single Family Home,Over 500k
+37832,Vehicle,2015 Honda Accord,Over 50k
+65765,Vehicle,2020 Ford F-150,Over 50k
+96112,Property,Condominium,Over 500k
+61648,Property,Single Family Home,200k-500k
+87924,Vehicle,2015 Honda Accord,Over 50k
+98352,Property,Condominium,200k-500k
+37096,Property,Townhouse,Under 200k
+44101,Vehicle,2018 Toyota Camry,Under 20k
+48794,Vehicle,2020 Ford F-150,Over 50k
+48136,Vehicle,2018 Toyota Camry,Under 20k
+32719,Property,Single Family Home,Under 200k
+80486,Property,Single Family Home,Under 200k
+58000,Property,Single Family Home,200k-500k
+17632,Vehicle,2020 Ford F-150,20k-50k
+47649,Vehicle,2020 Ford F-150,20k-50k
+26671,Property,Condominium,Over 500k
+66695,Vehicle,2020 Ford F-150,20k-50k
+15098,Property,Single Family Home,Over 500k
+56542,Property,Condominium,Under 200k
+23946,Property,Condominium,Over 500k
+37213,Property,Condominium,Under 200k
+83293,Vehicle,2018 Toyota Camry,20k-50k
+90731,Property,Single Family Home,Under 200k
+84644,Property,Condominium,Under 200k
+54151,Vehicle,2015 Honda Accord,Under 20k
+89237,Property,Condominium,Under 200k
+56469,Vehicle,2018 Toyota Camry,Under 20k
+36857,Property,Single Family Home,Over 500k
+82293,Property,Townhouse,Over 500k
+56959,Property,Condominium,Over 500k
+43378,Property,Condominium,Under 200k
+62145,Vehicle,2015 Honda Accord,Under 20k
+92017,Vehicle,2020 Ford F-150,Over 50k
+10209,Property,Townhouse,200k-500k
+40898,Property,Condominium,Over 500k
+55296,Property,Condominium,Over 500k
+64488,Property,Townhouse,Under 200k
+28483,Vehicle,2015 Honda Accord,20k-50k
+42343,Vehicle,2020 Ford F-150,Over 50k
+52574,Property,Townhouse,Under 200k
+43509,Property,Single Family Home,200k-500k
+47804,Property,Single Family Home,Over 500k
+53780,Vehicle,2015 Honda Accord,Under 20k
+92383,Vehicle,2015 Honda Accord,Under 20k
+76803,Property,Townhouse,200k-500k
+38914,Vehicle,2020 Ford F-150,20k-50k
+25810,Vehicle,2015 Honda Accord,20k-50k
+37375,Property,Townhouse,200k-500k
+19388,Vehicle,2020 Ford F-150,20k-50k
+76149,Property,Townhouse,Under 200k
+71440,Property,Condominium,200k-500k
+14612,Vehicle,2020 Ford F-150,Over 50k
+33900,Vehicle,2015 Honda Accord,Over 50k
+13043,Property,Condominium,Over 500k
+87354,Vehicle,2020 Ford F-150,Over 50k
+87448,Property,Condominium,Under 200k
+31769,Property,Townhouse,200k-500k
+45783,Property,Single Family Home,Under 200k
+73278,Property,Townhouse,Over 500k
+37569,Property,Single Family Home,Over 500k
+46005,Vehicle,2015 Honda Accord,20k-50k
+99803,Vehicle,2018 Toyota Camry,Over 50k
+62063,Vehicle,2018 Toyota Camry,Under 20k
+61801,Property,Single Family Home,Under 200k
+90699,Property,Condominium,Under 200k
+92193,Property,Condominium,Over 500k
+12740,Property,Townhouse,Under 200k
+69191,Vehicle,2018 Toyota Camry,Over 50k
+60978,Property,Single Family Home,Under 200k
+88553,Vehicle,2020 Ford F-150,Over 50k
+43346,Vehicle,2020 Ford F-150,Over 50k
+30016,Vehicle,2020 Ford F-150,Under 20k
+18196,Property,Single Family Home,200k-500k
+95880,Vehicle,2018 Toyota Camry,Over 50k
+23216,Vehicle,2020 Ford F-150,20k-50k
+84280,Vehicle,2018 Toyota Camry,Under 20k
+13706,Property,Townhouse,Under 200k
+43144,Vehicle,2018 Toyota Camry,Over 50k
+38704,Property,Single Family Home,200k-500k
+54452,Vehicle,2020 Ford F-150,20k-50k
+88887,Property,Condominium,Over 500k
+34600,Property,Townhouse,Under 200k
+51717,Vehicle,2018 Toyota Camry,20k-50k
+80761,Vehicle,2020 Ford F-150,Over 50k
+54282,Property,Condominium,Over 500k
+13274,Vehicle,2020 Ford F-150,Over 50k
+50587,Vehicle,2020 Ford F-150,Over 50k
+56886,Vehicle,2020 Ford F-150,Over 50k
+47134,Vehicle,2018 Toyota Camry,Over 50k
+17502,Property,Single Family Home,Over 500k
+55409,Property,Townhouse,Over 500k
+59069,Vehicle,2015 Honda Accord,20k-50k
+12868,Vehicle,2020 Ford F-150,Under 20k
+78080,Vehicle,2015 Honda Accord,Over 50k
+34410,Vehicle,2018 Toyota Camry,20k-50k
+67306,Vehicle,2015 Honda Accord,20k-50k
+44781,Vehicle,2015 Honda Accord,Under 20k
+82190,Property,Townhouse,Over 500k
+96368,Property,Condominium,200k-500k
+76259,Property,Single Family Home,200k-500k
+62879,Property,Condominium,200k-500k
+48413,Property,Condominium,200k-500k
+93755,Vehicle,2020 Ford F-150,Over 50k
+58443,Property,Single Family Home,Over 500k
+35645,Vehicle,2015 Honda Accord,20k-50k
+16749,Property,Townhouse,Over 500k
+34672,Vehicle,2015 Honda Accord,20k-50k
+45591,Vehicle,2015 Honda Accord,20k-50k
+71110,Vehicle,2018 Toyota Camry,20k-50k
+85191,Property,Condominium,Over 500k
+49391,Vehicle,2015 Honda Accord,Under 20k
+99841,Property,Single Family Home,Over 500k
+52559,Property,Condominium,Over 500k
+16060,Vehicle,2018 Toyota Camry,Over 50k
+65340,Vehicle,2020 Ford F-150,Under 20k
+73059,Vehicle,2018 Toyota Camry,20k-50k
+22212,Property,Single Family Home,200k-500k
+53233,Property,Condominium,200k-500k
+52713,Vehicle,2015 Honda Accord,Over 50k
+51588,Property,Townhouse,200k-500k
+27726,Property,Single Family Home,Under 200k
+32674,Vehicle,2015 Honda Accord,Over 50k
+59644,Vehicle,2015 Honda Accord,Under 20k
+34760,Vehicle,2018 Toyota Camry,Under 20k
+40905,Vehicle,2020 Ford F-150,Under 20k
+25274,Property,Condominium,Under 200k
+15764,Vehicle,2015 Honda Accord,Over 50k
+12607,Vehicle,2015 Honda Accord,Under 20k
+30248,Vehicle,2020 Ford F-150,Under 20k
+63966,Vehicle,2015 Honda Accord,Over 50k
+12259,Vehicle,2015 Honda Accord,20k-50k
+94174,Property,Single Family Home,200k-500k
+14684,Vehicle,2018 Toyota Camry,Under 20k
+76611,Property,Condominium,200k-500k
+75978,Vehicle,2018 Toyota Camry,20k-50k
+97201,Property,Single Family Home,200k-500k
+81979,Property,Single Family Home,200k-500k
+96652,Vehicle,2018 Toyota Camry,Under 20k
+79992,Vehicle,2018 Toyota Camry,Over 50k
+21397,Property,Single Family Home,Under 200k
+85792,Property,Condominium,Under 200k
+96452,Property,Townhouse,200k-500k
+17139,Vehicle,2018 Toyota Camry,Under 20k
+76447,Vehicle,2020 Ford F-150,20k-50k
+47821,Property,Condominium,Over 500k
+25624,Vehicle,2020 Ford F-150,Under 20k
+18696,Vehicle,2018 Toyota Camry,Over 50k
+87171,Property,Condominium,200k-500k
+74490,Vehicle,2020 Ford F-150,Over 50k
+22931,Property,Condominium,200k-500k
+89070,Vehicle,2015 Honda Accord,Over 50k
+59623,Vehicle,2018 Toyota Camry,Under 20k
+98482,Vehicle,2015 Honda Accord,20k-50k
+66843,Property,Townhouse,200k-500k
+84177,Property,Condominium,Under 200k
+10395,Vehicle,2018 Toyota Camry,Over 50k
+11973,Property,Single Family Home,200k-500k
+18969,Vehicle,2020 Ford F-150,Over 50k
+10400,Property,Condominium,200k-500k
+65377,Vehicle,2018 Toyota Camry,Under 20k
+17445,Property,Townhouse,200k-500k
+10951,Vehicle,2018 Toyota Camry,20k-50k
+41757,Vehicle,2020 Ford F-150,Under 20k
+43654,Vehicle,2015 Honda Accord,20k-50k
+64398,Property,Single Family Home,Under 200k
+17144,Vehicle,2020 Ford F-150,Over 50k
+61489,Property,Single Family Home,Under 200k
+46006,Property,Townhouse,Over 500k
+30108,Vehicle,2020 Ford F-150,20k-50k
+40870,Property,Condominium,Under 200k
+41343,Vehicle,2015 Honda Accord,Under 20k
+28349,Property,Condominium,Under 200k
+64321,Property,Townhouse,Under 200k
+41083,Property,Condominium,Over 500k
+56405,Property,Condominium,Under 200k
+95265,Vehicle,2020 Ford F-150,Over 50k
+40236,Vehicle,2015 Honda Accord,Over 50k
+42948,Vehicle,2020 Ford F-150,20k-50k
+38158,Vehicle,2018 Toyota Camry,Under 20k
+45138,Vehicle,2018 Toyota Camry,20k-50k
+74762,Property,Single Family Home,200k-500k
+49420,Vehicle,2018 Toyota Camry,20k-50k
+78006,Property,Single Family Home,Under 200k
+77425,Property,Single Family Home,200k-500k
+74371,Property,Townhouse,200k-500k
+72808,Vehicle,2018 Toyota Camry,Over 50k
+40412,Vehicle,2018 Toyota Camry,Over 50k
+16451,Property,Single Family Home,200k-500k
+28388,Vehicle,2020 Ford F-150,20k-50k
+18184,Vehicle,2018 Toyota Camry,Over 50k
+65846,Property,Townhouse,Under 200k
+96135,Vehicle,2020 Ford F-150,Over 50k
+21573,Vehicle,2020 Ford F-150,Over 50k
+92750,Vehicle,2020 Ford F-150,Over 50k
+71116,Property,Single Family Home,Over 500k
+25030,Vehicle,2020 Ford F-150,Under 20k
+44584,Vehicle,2018 Toyota Camry,20k-50k
+55525,Vehicle,2015 Honda Accord,Under 20k
+24783,Vehicle,2015 Honda Accord,20k-50k
+47175,Property,Townhouse,Under 200k
+87214,Vehicle,2018 Toyota Camry,Over 50k
+12697,Vehicle,2015 Honda Accord,20k-50k
+38198,Vehicle,2018 Toyota Camry,20k-50k
+43565,Property,Single Family Home,Under 200k
+33047,Vehicle,2018 Toyota Camry,Over 50k
+79610,Property,Townhouse,200k-500k
+75911,Property,Condominium,Over 500k
+51361,Vehicle,2015 Honda Accord,Under 20k
+90645,Property,Condominium,Over 500k
+28962,Property,Single Family Home,Over 500k
+62732,Vehicle,2015 Honda Accord,Under 20k
+83061,Property,Townhouse,Over 500k
+70230,Property,Condominium,Under 200k
+54998,Property,Condominium,200k-500k
+26778,Vehicle,2020 Ford F-150,Under 20k
+12237,Property,Single Family Home,Under 200k
+33292,Property,Single Family Home,Under 200k
+64389,Property,Condominium,Over 500k
+16074,Vehicle,2015 Honda Accord,Under 20k
+23163,Property,Condominium,Over 500k
+92509,Property,Townhouse,Over 500k
+15662,Property,Townhouse,Over 500k
+33365,Vehicle,2015 Honda Accord,20k-50k
+91601,Property,Townhouse,200k-500k
+66225,Vehicle,2018 Toyota Camry,Under 20k
+14047,Vehicle,2020 Ford F-150,Over 50k
+81867,Property,Single Family Home,200k-500k
+33774,Property,Townhouse,200k-500k
+56203,Vehicle,2015 Honda Accord,Under 20k
+19990,Property,Condominium,200k-500k
+47955,Property,Townhouse,200k-500k
+33215,Property,Condominium,Over 500k
+26993,Vehicle,2015 Honda Accord,Over 50k
+24652,Property,Condominium,Over 500k
+90155,Vehicle,2015 Honda Accord,Under 20k
+20991,Property,Single Family Home,Over 500k
+44750,Vehicle,2015 Honda Accord,Under 20k
+50601,Property,Single Family Home,200k-500k
+19134,Property,Condominium,200k-500k
+95684,Vehicle,2020 Ford F-150,20k-50k
+36387,Property,Single Family Home,Over 500k
+48487,Property,Townhouse,Over 500k
+66577,Property,Townhouse,Over 500k
+53316,Property,Townhouse,200k-500k
+30202,Property,Single Family Home,200k-500k
+85576,Vehicle,2018 Toyota Camry,Under 20k
+92893,Property,Townhouse,Over 500k
+95538,Vehicle,2020 Ford F-150,Under 20k
+48509,Property,Single Family Home,200k-500k
+13241,Property,Single Family Home,200k-500k
+70679,Vehicle,2020 Ford F-150,Over 50k
+14439,Property,Townhouse,200k-500k
+49946,Vehicle,2020 Ford F-150,Over 50k
+54056,Property,Townhouse,Over 500k
+95597,Property,Condominium,Over 500k
+31487,Vehicle,2020 Ford F-150,Over 50k
+45118,Vehicle,2020 Ford F-150,20k-50k
+84535,Property,Single Family Home,200k-500k
+11146,Vehicle,2020 Ford F-150,Under 20k
+98716,Property,Condominium,Under 200k
+84935,Property,Condominium,200k-500k
+46259,Property,Townhouse,Over 500k
+75747,Vehicle,2020 Ford F-150,20k-50k
+99738,Property,Townhouse,Under 200k
+26930,Property,Townhouse,Over 500k
+29325,Property,Single Family Home,Over 500k
+74865,Property,Single Family Home,Under 200k
+45523,Vehicle,2018 Toyota Camry,Under 20k
+68288,Vehicle,2018 Toyota Camry,20k-50k
+20575,Vehicle,2018 Toyota Camry,Over 50k
+31666,Property,Condominium,200k-500k
+39139,Vehicle,2015 Honda Accord,Under 20k
+76551,Vehicle,2020 Ford F-150,Under 20k
+14885,Property,Townhouse,Over 500k
+90205,Property,Townhouse,Over 500k
+96117,Property,Condominium,Under 200k
+52097,Property,Single Family Home,Under 200k
+76596,Vehicle,2020 Ford F-150,Over 50k
+38719,Vehicle,2018 Toyota Camry,Over 50k
+17179,Vehicle,2020 Ford F-150,Under 20k
+82198,Vehicle,2020 Ford F-150,Over 50k
+91518,Vehicle,2020 Ford F-150,Under 20k
+70290,Vehicle,2020 Ford F-150,Over 50k
+45725,Property,Condominium,200k-500k
+27769,Property,Townhouse,Over 500k
+32024,Vehicle,2018 Toyota Camry,Over 50k
+70964,Property,Townhouse,Under 200k
+17985,Property,Single Family Home,200k-500k
+84044,Vehicle,2020 Ford F-150,Under 20k
+13058,Property,Townhouse,200k-500k
+37233,Property,Single Family Home,Under 200k
+73204,Vehicle,2018 Toyota Camry,Over 50k
+63482,Vehicle,2018 Toyota Camry,Under 20k
+35044,Property,Condominium,200k-500k
+19173,Vehicle,2018 Toyota Camry,Under 20k
+19825,Vehicle,2018 Toyota Camry,Over 50k
+73868,Vehicle,2018 Toyota Camry,Over 50k
+30531,Vehicle,2020 Ford F-150,Under 20k
+44929,Property,Single Family Home,Over 500k
+95590,Vehicle,2018 Toyota Camry,Under 20k
+55911,Vehicle,2015 Honda Accord,Over 50k
+23006,Vehicle,2018 Toyota Camry,20k-50k
+16201,Vehicle,2018 Toyota Camry,Over 50k
+57936,Property,Single Family Home,Under 200k
+78178,Vehicle,2015 Honda Accord,Over 50k
+88000,Property,Condominium,200k-500k
+52993,Vehicle,2020 Ford F-150,20k-50k
+80821,Property,Condominium,Over 500k
+14373,Property,Single Family Home,Over 500k
+79149,Property,Single Family Home,Over 500k
+65817,Property,Condominium,Over 500k
+20944,Vehicle,2020 Ford F-150,Under 20k
+97797,Property,Condominium,200k-500k
+65808,Vehicle,2015 Honda Accord,Over 50k
+29591,Vehicle,2015 Honda Accord,20k-50k
+83941,Vehicle,2018 Toyota Camry,20k-50k
+95309,Vehicle,2015 Honda Accord,20k-50k
+37215,Vehicle,2020 Ford F-150,20k-50k
+21801,Property,Townhouse,Over 500k
+64262,Property,Townhouse,Under 200k
+36576,Property,Condominium,Under 200k
+34895,Property,Condominium,200k-500k
+52393,Property,Townhouse,Over 500k
+47580,Property,Townhouse,Under 200k
+98338,Vehicle,2020 Ford F-150,Under 20k
+18916,Vehicle,2018 Toyota Camry,20k-50k
+10989,Vehicle,2020 Ford F-150,Under 20k
+19216,Vehicle,2020 Ford F-150,Over 50k
+27225,Property,Townhouse,200k-500k
+77792,Vehicle,2020 Ford F-150,Under 20k
+88716,Vehicle,2015 Honda Accord,Over 50k
+53832,Vehicle,2020 Ford F-150,20k-50k
+35609,Vehicle,2015 Honda Accord,Over 50k
+61728,Property,Single Family Home,Under 200k
+63849,Vehicle,2020 Ford F-150,Under 20k
+37799,Vehicle,2015 Honda Accord,20k-50k
+63592,Property,Single Family Home,Over 500k
+70868,Property,Condominium,Under 200k
+21328,Property,Townhouse,Over 500k
+32896,Property,Single Family Home,Over 500k
+91634,Property,Single Family Home,Under 200k
+36749,Property,Townhouse,Under 200k
+28724,Property,Single Family Home,Over 500k
+93918,Property,Single Family Home,Under 200k
+63508,Vehicle,2020 Ford F-150,Over 50k
+15684,Vehicle,2018 Toyota Camry,Under 20k
+73962,Property,Single Family Home,200k-500k
+32109,Property,Single Family Home,200k-500k
+53738,Property,Single Family Home,Under 200k
+32690,Vehicle,2015 Honda Accord,Under 20k
+49230,Property,Townhouse,Under 200k
+19324,Vehicle,2020 Ford F-150,Under 20k
+22467,Property,Single Family Home,Over 500k
+68927,Vehicle,2020 Ford F-150,Under 20k
+53652,Vehicle,2020 Ford F-150,Over 50k
+53156,Vehicle,2020 Ford F-150,20k-50k
+33178,Property,Condominium,200k-500k
+18564,Vehicle,2018 Toyota Camry,Under 20k
+55332,Vehicle,2020 Ford F-150,Under 20k
+31740,Property,Single Family Home,200k-500k
+24507,Vehicle,2018 Toyota Camry,20k-50k
+17121,Vehicle,2015 Honda Accord,Over 50k
+49871,Vehicle,2018 Toyota Camry,20k-50k
+88180,Property,Townhouse,Over 500k
+62435,Property,Condominium,Over 500k
+69808,Vehicle,2020 Ford F-150,Under 20k
+33789,Vehicle,2020 Ford F-150,Under 20k
+38333,Property,Single Family Home,Over 500k
+73824,Property,Single Family Home,Over 500k
+49129,Property,Townhouse,200k-500k
+94228,Vehicle,2015 Honda Accord,Under 20k
+65287,Vehicle,2015 Honda Accord,Under 20k
+42901,Vehicle,2020 Ford F-150,20k-50k
+45144,Vehicle,2015 Honda Accord,Over 50k
+26011,Vehicle,2018 Toyota Camry,20k-50k
+94670,Vehicle,2015 Honda Accord,20k-50k
+23135,Property,Condominium,Under 200k
+52231,Property,Single Family Home,Under 200k
+96878,Property,Condominium,200k-500k
+79954,Vehicle,2020 Ford F-150,Over 50k
+84542,Vehicle,2015 Honda Accord,20k-50k
+19938,Property,Condominium,Under 200k
+25236,Property,Condominium,Under 200k
+97465,Property,Single Family Home,Over 500k
+87918,Vehicle,2018 Toyota Camry,20k-50k
+68635,Vehicle,2018 Toyota Camry,Under 20k
+37411,Vehicle,2018 Toyota Camry,Over 50k
+20594,Vehicle,2015 Honda Accord,Under 20k
+41271,Vehicle,2018 Toyota Camry,Under 20k
+49213,Vehicle,2015 Honda Accord,Under 20k
+62165,Property,Condominium,200k-500k
+15492,Vehicle,2020 Ford F-150,Under 20k
+78004,Vehicle,2015 Honda Accord,20k-50k
+22072,Vehicle,2020 Ford F-150,20k-50k
+67563,Vehicle,2020 Ford F-150,20k-50k
+49428,Property,Condominium,Under 200k
+66612,Property,Townhouse,Over 500k
+74541,Vehicle,2020 Ford F-150,Under 20k
+55157,Property,Townhouse,Over 500k
+64597,Vehicle,2015 Honda Accord,20k-50k
+43981,Property,Single Family Home,Under 200k
+40530,Vehicle,2018 Toyota Camry,Over 50k
+51636,Vehicle,2020 Ford F-150,Under 20k
+61531,Property,Single Family Home,200k-500k
+55346,Property,Condominium,Over 500k
+81765,Property,Condominium,200k-500k
+88247,Property,Townhouse,Under 200k
+56248,Vehicle,2020 Ford F-150,Over 50k
+18561,Property,Single Family Home,Over 500k
+87281,Vehicle,2020 Ford F-150,Over 50k
+24389,Vehicle,2015 Honda Accord,Over 50k
+74790,Vehicle,2015 Honda Accord,20k-50k
+80741,Vehicle,2015 Honda Accord,Over 50k
+40004,Vehicle,2020 Ford F-150,Over 50k
+74383,Property,Single Family Home,200k-500k
+58081,Property,Single Family Home,Under 200k
+77045,Property,Condominium,Under 200k
+81429,Vehicle,2018 Toyota Camry,20k-50k
+38175,Vehicle,2015 Honda Accord,Under 20k
+77473,Vehicle,2018 Toyota Camry,20k-50k
+13780,Property,Condominium,Over 500k
+68183,Vehicle,2020 Ford F-150,20k-50k
+13724,Property,Townhouse,Over 500k
+56434,Property,Condominium,Under 200k
+85786,Property,Townhouse,Over 500k
+63272,Vehicle,2020 Ford F-150,20k-50k
+35032,Property,Single Family Home,200k-500k
+28877,Property,Townhouse,Over 500k
+96204,Property,Townhouse,200k-500k
+64457,Property,Townhouse,200k-500k
+43727,Property,Townhouse,200k-500k
+23024,Vehicle,2020 Ford F-150,Under 20k
+69580,Property,Condominium,200k-500k
+25773,Vehicle,2020 Ford F-150,20k-50k
+88407,Property,Condominium,Under 200k
+79552,Vehicle,2020 Ford F-150,20k-50k
+34262,Vehicle,2018 Toyota Camry,Under 20k
+16274,Vehicle,2020 Ford F-150,Under 20k
+31455,Vehicle,2018 Toyota Camry,Over 50k
+60237,Property,Single Family Home,Under 200k
+43663,Property,Condominium,200k-500k
+10585,Vehicle,2020 Ford F-150,Under 20k
+64291,Property,Townhouse,200k-500k
+66770,Vehicle,2020 Ford F-150,Over 50k
+79458,Property,Townhouse,Over 500k
+63113,Vehicle,2015 Honda Accord,20k-50k
+13385,Property,Townhouse,Under 200k
+42926,Property,Single Family Home,200k-500k
+11799,Property,Condominium,200k-500k
+95802,Property,Condominium,Over 500k
+84604,Property,Condominium,200k-500k
+52411,Property,Townhouse,Over 500k
+11313,Property,Condominium,200k-500k
+81718,Property,Single Family Home,Under 200k
+54085,Vehicle,2015 Honda Accord,20k-50k
+84497,Vehicle,2018 Toyota Camry,20k-50k
+11043,Vehicle,2015 Honda Accord,Under 20k
+78665,Property,Single Family Home,Under 200k
+92322,Vehicle,2020 Ford F-150,20k-50k
+72089,Vehicle,2020 Ford F-150,Over 50k
+51933,Property,Single Family Home,Over 500k
+15442,Property,Townhouse,200k-500k
+25313,Property,Condominium,200k-500k
+35717,Property,Townhouse,200k-500k
+51673,Vehicle,2020 Ford F-150,Under 20k
+37649,Property,Single Family Home,Over 500k
+69108,Vehicle,2015 Honda Accord,20k-50k
+50098,Vehicle,2015 Honda Accord,20k-50k
+61852,Vehicle,2020 Ford F-150,Over 50k
+70941,Property,Condominium,Over 500k
+28492,Property,Condominium,Under 200k
+42582,Vehicle,2018 Toyota Camry,Under 20k
+22738,Property,Townhouse,200k-500k
+98957,Vehicle,2015 Honda Accord,Under 20k
+93137,Property,Townhouse,Over 500k
+68321,Property,Townhouse,Under 200k
+30901,Property,Townhouse,Under 200k
+29752,Property,Townhouse,200k-500k
+18813,Vehicle,2020 Ford F-150,Under 20k
+70497,Property,Single Family Home,Over 500k
+66604,Property,Single Family Home,200k-500k
+50078,Vehicle,2020 Ford F-150,20k-50k
+58025,Vehicle,2018 Toyota Camry,Over 50k
+30466,Vehicle,2020 Ford F-150,Over 50k
+24228,Vehicle,2015 Honda Accord,20k-50k
+70691,Property,Single Family Home,Under 200k
+89071,Property,Townhouse,200k-500k
+97439,Vehicle,2015 Honda Accord,20k-50k
+47561,Property,Single Family Home,Over 500k
+28769,Property,Townhouse,200k-500k
+64966,Vehicle,2015 Honda Accord,20k-50k
+65093,Property,Single Family Home,Under 200k
+80785,Vehicle,2020 Ford F-150,Over 50k
+38712,Vehicle,2020 Ford F-150,Over 50k
+63402,Property,Townhouse,200k-500k
+42265,Property,Condominium,Over 500k
+78768,Property,Condominium,Over 500k
+43837,Property,Townhouse,Over 500k
+71122,Property,Townhouse,Under 200k
+55891,Property,Single Family Home,Over 500k
+98612,Vehicle,2018 Toyota Camry,Over 50k
+24657,Property,Condominium,Over 500k
+80202,Property,Condominium,Over 500k
+85434,Property,Townhouse,200k-500k
+92197,Property,Condominium,200k-500k
+99101,Property,Townhouse,Under 200k
+66657,Property,Townhouse,Over 500k
+16535,Property,Townhouse,Under 200k
+76103,Property,Single Family Home,200k-500k
+66430,Vehicle,2020 Ford F-150,Under 20k
+81175,Vehicle,2020 Ford F-150,20k-50k
+53467,Vehicle,2018 Toyota Camry,Over 50k
+55411,Property,Townhouse,Over 500k
+82017,Property,Condominium,200k-500k
+28567,Vehicle,2015 Honda Accord,20k-50k
+10296,Vehicle,2018 Toyota Camry,Under 20k
+18252,Property,Single Family Home,200k-500k
+48621,Vehicle,2018 Toyota Camry,Under 20k
+47371,Property,Condominium,200k-500k
+58955,Property,Single Family Home,Over 500k
+29665,Vehicle,2018 Toyota Camry,Under 20k
+21470,Vehicle,2015 Honda Accord,Over 50k
+30981,Property,Single Family Home,Over 500k
+13101,Property,Condominium,200k-500k
+45566,Vehicle,2018 Toyota Camry,20k-50k
+74315,Property,Condominium,200k-500k
+73261,Vehicle,2020 Ford F-150,Over 50k
+74805,Property,Townhouse,Over 500k
+66466,Vehicle,2020 Ford F-150,20k-50k
+85509,Property,Townhouse,Over 500k
+33709,Property,Condominium,Under 200k
+93535,Property,Townhouse,Over 500k
+40117,Vehicle,2015 Honda Accord,Over 50k
+79451,Vehicle,2020 Ford F-150,Over 50k
+42802,Vehicle,2015 Honda Accord,Over 50k
+18331,Vehicle,2015 Honda Accord,20k-50k
+92706,Property,Condominium,Under 200k
+66999,Vehicle,2018 Toyota Camry,Over 50k
+89634,Vehicle,2015 Honda Accord,20k-50k
+60898,Vehicle,2015 Honda Accord,Over 50k
+59859,Property,Single Family Home,Under 200k
+18167,Vehicle,2018 Toyota Camry,Over 50k
+37326,Vehicle,2018 Toyota Camry,Over 50k
+42073,Vehicle,2018 Toyota Camry,Over 50k
+17017,Vehicle,2020 Ford F-150,Over 50k
+38568,Property,Single Family Home,200k-500k
+87543,Vehicle,2018 Toyota Camry,20k-50k
+95302,Property,Condominium,Over 500k
+63476,Vehicle,2020 Ford F-150,Under 20k
+14204,Vehicle,2015 Honda Accord,Under 20k
+48440,Property,Condominium,Over 500k
+29242,Vehicle,2018 Toyota Camry,20k-50k
+69424,Property,Condominium,Under 200k
+70122,Property,Townhouse,Under 200k
+72501,Property,Townhouse,Under 200k
+57968,Vehicle,2020 Ford F-150,20k-50k
+16758,Property,Townhouse,Over 500k
+40893,Vehicle,2018 Toyota Camry,Under 20k
+49390,Vehicle,2020 Ford F-150,Over 50k
+39679,Property,Condominium,Over 500k
+60676,Vehicle,2015 Honda Accord,Under 20k
+31029,Vehicle,2018 Toyota Camry,Over 50k
+32369,Vehicle,2015 Honda Accord,Over 50k
+98239,Property,Condominium,Under 200k
+23049,Property,Townhouse,200k-500k
+51783,Property,Single Family Home,Under 200k
+47605,Property,Townhouse,Under 200k
+84419,Vehicle,2020 Ford F-150,20k-50k
+36486,Vehicle,2015 Honda Accord,20k-50k
+18065,Vehicle,2020 Ford F-150,Over 50k
+12695,Property,Condominium,Over 500k
+60981,Vehicle,2015 Honda Accord,20k-50k
+58993,Property,Single Family Home,Under 200k
+99928,Property,Condominium,Under 200k
+75466,Vehicle,2015 Honda Accord,Under 20k
+21589,Property,Townhouse,200k-500k
+17138,Vehicle,2018 Toyota Camry,Over 50k
+38137,Vehicle,2020 Ford F-150,20k-50k
+14626,Vehicle,2015 Honda Accord,Over 50k
+57640,Property,Condominium,200k-500k
+63988,Vehicle,2015 Honda Accord,20k-50k
+36594,Vehicle,2018 Toyota Camry,Under 20k
+57545,Vehicle,2015 Honda Accord,20k-50k
+14060,Property,Condominium,200k-500k
+58556,Vehicle,2020 Ford F-150,20k-50k
+43581,Vehicle,2018 Toyota Camry,Under 20k
+97602,Property,Condominium,Over 500k
+94584,Vehicle,2020 Ford F-150,Over 50k
+32273,Vehicle,2020 Ford F-150,20k-50k
+44195,Property,Single Family Home,Over 500k
+56583,Vehicle,2018 Toyota Camry,Under 20k
+58685,Vehicle,2020 Ford F-150,Under 20k
+62707,Property,Single Family Home,200k-500k
+46136,Vehicle,2018 Toyota Camry,Over 50k
+58348,Property,Single Family Home,200k-500k
+60710,Property,Condominium,200k-500k
+83955,Property,Condominium,200k-500k
+77859,Property,Condominium,Over 500k
+87468,Property,Townhouse,200k-500k
+53711,Property,Townhouse,Over 500k
+81673,Property,Single Family Home,Over 500k
+47807,Vehicle,2015 Honda Accord,Over 50k
+45630,Vehicle,2015 Honda Accord,Over 50k
+13183,Vehicle,2020 Ford F-150,Under 20k
+93241,Vehicle,2015 Honda Accord,20k-50k
+68343,Vehicle,2020 Ford F-150,Under 20k
+26962,Vehicle,2015 Honda Accord,20k-50k
+97312,Property,Condominium,Over 500k
+26124,Vehicle,2018 Toyota Camry,Under 20k
+69242,Property,Single Family Home,Over 500k
+73990,Property,Townhouse,Over 500k
+41087,Vehicle,2015 Honda Accord,Under 20k
+27304,Vehicle,2015 Honda Accord,20k-50k
+43852,Vehicle,2018 Toyota Camry,Under 20k
+48365,Vehicle,2018 Toyota Camry,Over 50k
+23175,Vehicle,2020 Ford F-150,Under 20k
+63569,Property,Single Family Home,Over 500k
+43667,Property,Townhouse,Under 200k
+26175,Vehicle,2015 Honda Accord,20k-50k
+61026,Property,Townhouse,Under 200k
+92175,Property,Townhouse,Over 500k
+39056,Vehicle,2018 Toyota Camry,Under 20k
+66220,Vehicle,2020 Ford F-150,Under 20k
+71286,Property,Condominium,Over 500k
+93190,Vehicle,2018 Toyota Camry,Under 20k
+48381,Property,Townhouse,Over 500k
+21958,Property,Single Family Home,Under 200k
+14897,Property,Condominium,Under 200k
+57169,Vehicle,2020 Ford F-150,20k-50k
+38405,Vehicle,2020 Ford F-150,Under 20k
+62024,Vehicle,2018 Toyota Camry,20k-50k
+23042,Vehicle,2020 Ford F-150,Under 20k
+57516,Property,Single Family Home,Over 500k
+59751,Vehicle,2020 Ford F-150,20k-50k
+64931,Vehicle,2018 Toyota Camry,20k-50k
+77596,Vehicle,2020 Ford F-150,Over 50k
+68767,Vehicle,2018 Toyota Camry,Under 20k
+99102,Vehicle,2015 Honda Accord,Over 50k
+51125,Property,Condominium,200k-500k
+81410,Vehicle,2018 Toyota Camry,Under 20k
+68318,Vehicle,2018 Toyota Camry,Under 20k
+33023,Vehicle,2018 Toyota Camry,Over 50k
+27129,Property,Single Family Home,Over 500k
+65348,Vehicle,2020 Ford F-150,Under 20k
+35179,Property,Single Family Home,200k-500k
+93983,Vehicle,2020 Ford F-150,Over 50k
+86985,Vehicle,2015 Honda Accord,Under 20k
+43525,Vehicle,2020 Ford F-150,Under 20k
+13818,Vehicle,2018 Toyota Camry,Over 50k
+68139,Property,Condominium,200k-500k
+95971,Property,Condominium,Under 200k
+91152,Property,Single Family Home,Over 500k
+71066,Vehicle,2018 Toyota Camry,20k-50k
+67524,Property,Single Family Home,Under 200k
+75796,Vehicle,2015 Honda Accord,Over 50k
+38246,Vehicle,2018 Toyota Camry,Over 50k
+95082,Property,Single Family Home,Over 500k
+16672,Vehicle,2015 Honda Accord,Under 20k
+75882,Vehicle,2020 Ford F-150,Under 20k
+87104,Property,Single Family Home,200k-500k
+93903,Vehicle,2020 Ford F-150,Over 50k
+67575,Vehicle,2018 Toyota Camry,Under 20k
+93301,Property,Townhouse,200k-500k
+56504,Vehicle,2015 Honda Accord,Over 50k
+36495,Property,Condominium,200k-500k
+18745,Vehicle,2015 Honda Accord,Under 20k
+71829,Vehicle,2020 Ford F-150,20k-50k
+76942,Property,Single Family Home,Over 500k
+43655,Vehicle,2020 Ford F-150,Over 50k
+17648,Vehicle,2015 Honda Accord,Under 20k
+42758,Property,Single Family Home,Over 500k
+10428,Vehicle,2015 Honda Accord,Under 20k
+56753,Vehicle,2020 Ford F-150,Under 20k
+23999,Vehicle,2018 Toyota Camry,20k-50k
+47662,Vehicle,2018 Toyota Camry,Under 20k
+69153,Vehicle,2020 Ford F-150,Over 50k
+51115,Property,Townhouse,200k-500k
+57642,Vehicle,2020 Ford F-150,20k-50k
+72719,Property,Townhouse,Under 200k
+13729,Vehicle,2018 Toyota Camry,Over 50k
+72597,Property,Single Family Home,Over 500k
+53491,Property,Townhouse,200k-500k
+22445,Property,Townhouse,Over 500k
+99783,Property,Single Family Home,Over 500k
+38934,Property,Single Family Home,Over 500k
+13427,Vehicle,2020 Ford F-150,20k-50k
+18129,Property,Townhouse,200k-500k
+91170,Vehicle,2020 Ford F-150,Over 50k
+18850,Vehicle,2020 Ford F-150,Over 50k
+76209,Property,Single Family Home,Over 500k
+21804,Vehicle,2018 Toyota Camry,Under 20k
+98582,Property,Single Family Home,200k-500k
+85063,Property,Condominium,200k-500k
+33173,Property,Condominium,Under 200k
+18750,Property,Townhouse,Under 200k
+87251,Property,Single Family Home,Over 500k
+50373,Property,Single Family Home,Over 500k
+87754,Property,Townhouse,Over 500k
+23046,Vehicle,2018 Toyota Camry,Over 50k
+37695,Property,Condominium,Under 200k
+20807,Vehicle,2020 Ford F-150,Under 20k
+94449,Property,Condominium,Under 200k
+67099,Vehicle,2020 Ford F-150,20k-50k
+45624,Property,Condominium,200k-500k
+30047,Property,Single Family Home,200k-500k
+56803,Vehicle,2015 Honda Accord,Under 20k
+69595,Vehicle,2018 Toyota Camry,20k-50k
+48191,Vehicle,2015 Honda Accord,Over 50k
+60350,Property,Single Family Home,Under 200k
+53874,Vehicle,2018 Toyota Camry,Over 50k
+79968,Vehicle,2015 Honda Accord,Under 20k
+93273,Property,Condominium,Over 500k
+65545,Vehicle,2015 Honda Accord,Under 20k
+39798,Property,Single Family Home,Under 200k
+61278,Property,Single Family Home,Over 500k
+92176,Property,Townhouse,Under 200k
+76941,Vehicle,2015 Honda Accord,20k-50k
+19774,Vehicle,2015 Honda Accord,Over 50k
+71195,Property,Condominium,200k-500k
+51594,Vehicle,2018 Toyota Camry,20k-50k
+95267,Vehicle,2018 Toyota Camry,Under 20k
+87215,Property,Condominium,200k-500k
+58218,Property,Townhouse,Under 200k
+10494,Vehicle,2015 Honda Accord,Under 20k
+36821,Vehicle,2020 Ford F-150,Over 50k
+88539,Vehicle,2018 Toyota Camry,Under 20k
+35024,Property,Condominium,Over 500k
+33336,Property,Single Family Home,Over 500k
+44349,Vehicle,2018 Toyota Camry,Under 20k
+47260,Vehicle,2015 Honda Accord,Over 50k
+62826,Property,Townhouse,200k-500k
+84754,Vehicle,2015 Honda Accord,Under 20k
+70811,Vehicle,2015 Honda Accord,Under 20k
+14972,Property,Townhouse,200k-500k
+85643,Property,Single Family Home,Under 200k
+25778,Vehicle,2020 Ford F-150,20k-50k
+54493,Property,Townhouse,Under 200k
+95584,Vehicle,2015 Honda Accord,Under 20k
+12824,Property,Townhouse,200k-500k
+24376,Property,Condominium,Under 200k
+92821,Property,Condominium,Under 200k
+59641,Vehicle,2018 Toyota Camry,Over 50k
+22703,Property,Single Family Home,Over 500k
+12142,Vehicle,2018 Toyota Camry,20k-50k
+81187,Property,Condominium,Over 500k
+95521,Property,Townhouse,Over 500k
+81996,Property,Townhouse,Over 500k
+77269,Vehicle,2020 Ford F-150,20k-50k
+37441,Property,Condominium,200k-500k
+56944,Property,Single Family Home,200k-500k
+97619,Property,Townhouse,Over 500k
+84753,Vehicle,2015 Honda Accord,Under 20k
+88598,Vehicle,2020 Ford F-150,20k-50k
+47363,Property,Single Family Home,Under 200k
+25758,Vehicle,2015 Honda Accord,Over 50k
+39174,Property,Townhouse,Over 500k
+53190,Vehicle,2015 Honda Accord,Under 20k
+60213,Vehicle,2020 Ford F-150,Under 20k
+50624,Property,Condominium,Over 500k
+39553,Vehicle,2015 Honda Accord,Over 50k
+79050,Property,Single Family Home,Over 500k
+80487,Property,Townhouse,Under 200k
+50546,Vehicle,2018 Toyota Camry,Under 20k
+66242,Property,Townhouse,200k-500k
+21427,Property,Single Family Home,Over 500k
+99208,Property,Townhouse,Over 500k
+32845,Property,Condominium,Under 200k
+94581,Vehicle,2018 Toyota Camry,20k-50k
+21553,Property,Condominium,Over 500k
+43172,Property,Single Family Home,200k-500k
+44490,Vehicle,2015 Honda Accord,20k-50k
+52255,Property,Condominium,Under 200k
+38083,Property,Townhouse,Over 500k
+61903,Vehicle,2020 Ford F-150,Over 50k
+66152,Property,Townhouse,200k-500k
+50644,Property,Single Family Home,Under 200k
+52905,Property,Condominium,200k-500k
+67168,Vehicle,2015 Honda Accord,Over 50k
+57537,Vehicle,2015 Honda Accord,Under 20k
+12822,Vehicle,2018 Toyota Camry,20k-50k
+26768,Vehicle,2020 Ford F-150,Over 50k
+78865,Property,Condominium,Over 500k
+66162,Property,Single Family Home,Under 200k
+45226,Vehicle,2020 Ford F-150,Over 50k
+83138,Property,Single Family Home,Over 500k
+87392,Property,Condominium,Over 500k
+85168,Property,Condominium,Over 500k
+38455,Vehicle,2015 Honda Accord,Over 50k
+18103,Property,Condominium,200k-500k
+32662,Property,Single Family Home,Over 500k
+20848,Vehicle,2018 Toyota Camry,Over 50k
+27000,Property,Single Family Home,200k-500k
+53937,Vehicle,2015 Honda Accord,Under 20k
+66295,Property,Condominium,Under 200k
+63880,Vehicle,2020 Ford F-150,Under 20k
+58983,Vehicle,2020 Ford F-150,Over 50k
+74151,Vehicle,2018 Toyota Camry,Over 50k
+71041,Property,Townhouse,Over 500k
+22245,Property,Condominium,Over 500k
+53631,Property,Condominium,Under 200k
+49261,Property,Townhouse,Under 200k
+50878,Property,Single Family Home,200k-500k
+78216,Property,Single Family Home,200k-500k
+24306,Vehicle,2015 Honda Accord,20k-50k
+29424,Property,Condominium,Over 500k
+70438,Property,Townhouse,Over 500k
+67721,Vehicle,2018 Toyota Camry,Over 50k
+54914,Vehicle,2020 Ford F-150,20k-50k
+71922,Vehicle,2015 Honda Accord,20k-50k
+36920,Vehicle,2018 Toyota Camry,Under 20k
+12439,Property,Single Family Home,Under 200k
+81031,Vehicle,2015 Honda Accord,Over 50k
+28070,Vehicle,2018 Toyota Camry,Over 50k
+31282,Property,Townhouse,Under 200k
+24361,Property,Condominium,200k-500k
+42719,Property,Condominium,Over 500k
+25786,Vehicle,2015 Honda Accord,20k-50k
+79449,Vehicle,2018 Toyota Camry,20k-50k
+91209,Property,Condominium,Under 200k
+74977,Vehicle,2015 Honda Accord,20k-50k
+38129,Vehicle,2018 Toyota Camry,Over 50k
+59501,Property,Townhouse,200k-500k
+16698,Vehicle,2020 Ford F-150,Under 20k
+74759,Property,Single Family Home,200k-500k
+84903,Property,Townhouse,Over 500k
+45809,Property,Townhouse,Under 200k
+22983,Vehicle,2020 Ford F-150,20k-50k
+67857,Vehicle,2015 Honda Accord,Over 50k
+40788,Vehicle,2018 Toyota Camry,20k-50k
+59747,Property,Condominium,200k-500k
+12820,Vehicle,2020 Ford F-150,Over 50k
+97440,Vehicle,2018 Toyota Camry,20k-50k
+24064,Vehicle,2018 Toyota Camry,20k-50k
+65603,Property,Condominium,200k-500k
+37846,Vehicle,2018 Toyota Camry,Over 50k
+17888,Vehicle,2020 Ford F-150,20k-50k
+25302,Vehicle,2015 Honda Accord,20k-50k
+55033,Property,Single Family Home,200k-500k
+87204,Property,Single Family Home,Over 500k
+59995,Vehicle,2018 Toyota Camry,Under 20k
+30865,Vehicle,2018 Toyota Camry,Over 50k
+72452,Property,Single Family Home,200k-500k
+79134,Vehicle,2015 Honda Accord,20k-50k
+19347,Property,Single Family Home,Under 200k
+18584,Property,Single Family Home,200k-500k
+78251,Vehicle,2018 Toyota Camry,Under 20k
+32038,Property,Single Family Home,Over 500k
+94521,Property,Condominium,Over 500k
+79912,Vehicle,2020 Ford F-150,20k-50k
+70452,Property,Townhouse,200k-500k
+89443,Vehicle,2018 Toyota Camry,Under 20k
+13447,Property,Single Family Home,200k-500k
+25078,Property,Single Family Home,Under 200k
+11951,Property,Townhouse,Under 200k
+15998,Property,Condominium,Under 200k
+72052,Property,Condominium,Over 500k
+51773,Property,Townhouse,Under 200k
+66789,Property,Condominium,200k-500k
+96358,Vehicle,2015 Honda Accord,Under 20k
+63719,Vehicle,2020 Ford F-150,Over 50k
+20141,Vehicle,2018 Toyota Camry,Under 20k
+44870,Vehicle,2015 Honda Accord,20k-50k
+17401,Property,Condominium,Over 500k
+78132,Vehicle,2015 Honda Accord,Over 50k
+87978,Vehicle,2015 Honda Accord,Over 50k
+15718,Vehicle,2020 Ford F-150,Under 20k
+61186,Property,Single Family Home,Over 500k
+14260,Vehicle,2020 Ford F-150,Under 20k
+20315,Property,Single Family Home,Over 500k
+18566,Property,Single Family Home,Over 500k
+33423,Property,Single Family Home,Over 500k
+65887,Vehicle,2018 Toyota Camry,Under 20k
+80786,Property,Single Family Home,Over 500k
+94698,Property,Single Family Home,200k-500k
+16507,Vehicle,2018 Toyota Camry,20k-50k
+91791,Vehicle,2015 Honda Accord,20k-50k
+64714,Vehicle,2018 Toyota Camry,Over 50k
+19560,Property,Townhouse,Over 500k
+61084,Vehicle,2020 Ford F-150,Over 50k
+57470,Vehicle,2020 Ford F-150,Over 50k
+74866,Vehicle,2020 Ford F-150,20k-50k
+17255,Property,Single Family Home,Over 500k
+51872,Property,Condominium,Under 200k
+94105,Vehicle,2020 Ford F-150,Under 20k
+95253,Vehicle,2018 Toyota Camry,Over 50k
+85275,Property,Condominium,Under 200k
+39865,Property,Condominium,Under 200k
+79940,Vehicle,2020 Ford F-150,Over 50k
+66146,Property,Condominium,Under 200k
+22107,Property,Townhouse,Under 200k
+59569,Vehicle,2015 Honda Accord,20k-50k
+61834,Vehicle,2020 Ford F-150,Over 50k
+35239,Property,Single Family Home,200k-500k
+92505,Property,Condominium,Under 200k
+22925,Property,Townhouse,Over 500k
+51920,Property,Condominium,Over 500k
+41786,Vehicle,2015 Honda Accord,Over 50k
+19686,Vehicle,2015 Honda Accord,Under 20k
+86637,Property,Condominium,Under 200k
+83820,Property,Single Family Home,Over 500k
+91678,Property,Single Family Home,200k-500k
+91761,Vehicle,2018 Toyota Camry,Under 20k
+49646,Property,Single Family Home,Over 500k
+23442,Vehicle,2020 Ford F-150,20k-50k
+73123,Vehicle,2015 Honda Accord,Under 20k
+50454,Property,Condominium,Under 200k
+67181,Vehicle,2015 Honda Accord,Over 50k
+88606,Vehicle,2018 Toyota Camry,Over 50k
+98811,Property,Condominium,200k-500k
+43887,Property,Condominium,Under 200k
+56814,Vehicle,2015 Honda Accord,Over 50k
+42627,Vehicle,2020 Ford F-150,Over 50k
+92550,Property,Single Family Home,Over 500k
+66076,Property,Single Family Home,200k-500k
+81404,Vehicle,2015 Honda Accord,Under 20k
+77071,Vehicle,2020 Ford F-150,20k-50k
+39792,Vehicle,2020 Ford F-150,Over 50k
+35207,Property,Single Family Home,200k-500k
+75879,Property,Single Family Home,Under 200k
+80057,Property,Townhouse,Over 500k
+52280,Property,Single Family Home,Under 200k
+25637,Vehicle,2018 Toyota Camry,20k-50k
+63325,Property,Single Family Home,Over 500k
+16118,Property,Condominium,Over 500k
+15682,Property,Condominium,Over 500k
+87559,Property,Condominium,Under 200k
+83324,Vehicle,2015 Honda Accord,Over 50k
+93005,Vehicle,2018 Toyota Camry,Under 20k
+38603,Property,Townhouse,Over 500k
+59085,Property,Single Family Home,Under 200k
+64091,Vehicle,2018 Toyota Camry,Under 20k
+22997,Property,Condominium,Over 500k
+55794,Property,Townhouse,Over 500k
+10917,Vehicle,2015 Honda Accord,20k-50k
+18710,Vehicle,2020 Ford F-150,Over 50k
+86815,Property,Single Family Home,200k-500k
+15112,Property,Townhouse,Over 500k
+35688,Vehicle,2018 Toyota Camry,20k-50k
+26779,Property,Condominium,Over 500k
+32798,Vehicle,2015 Honda Accord,Under 20k
+27050,Vehicle,2020 Ford F-150,Under 20k
+33408,Property,Single Family Home,Over 500k
+92129,Vehicle,2015 Honda Accord,Over 50k
+70860,Property,Condominium,Under 200k
+66472,Property,Townhouse,Under 200k
+69585,Property,Condominium,200k-500k
+80762,Property,Single Family Home,Under 200k
+89463,Property,Townhouse,200k-500k
+14759,Property,Condominium,200k-500k
+73246,Vehicle,2020 Ford F-150,Under 20k
+73576,Vehicle,2015 Honda Accord,Under 20k
+13975,Property,Single Family Home,200k-500k
+13441,Property,Single Family Home,Under 200k
+89866,Vehicle,2018 Toyota Camry,Over 50k
+11186,Property,Condominium,Over 500k
+74883,Vehicle,2020 Ford F-150,Over 50k
+39118,Property,Single Family Home,Under 200k
+45837,Property,Single Family Home,Under 200k
+82262,Property,Condominium,200k-500k
+28123,Vehicle,2015 Honda Accord,Over 50k
+29469,Vehicle,2015 Honda Accord,Over 50k
+84356,Vehicle,2018 Toyota Camry,20k-50k
+48812,Vehicle,2015 Honda Accord,20k-50k
+37390,Property,Condominium,Under 200k
+95268,Vehicle,2015 Honda Accord,Over 50k
+21196,Vehicle,2015 Honda Accord,Over 50k
+80310,Property,Townhouse,200k-500k
+48389,Vehicle,2018 Toyota Camry,Under 20k
+89291,Property,Single Family Home,200k-500k
+71050,Vehicle,2018 Toyota Camry,20k-50k
+32531,Property,Condominium,Over 500k
+40016,Vehicle,2015 Honda Accord,Over 50k
+32697,Vehicle,2018 Toyota Camry,20k-50k
+97527,Vehicle,2015 Honda Accord,Under 20k
+84377,Vehicle,2018 Toyota Camry,Under 20k
+26783,Vehicle,2020 Ford F-150,Over 50k
+58104,Vehicle,2018 Toyota Camry,Under 20k
+99761,Property,Single Family Home,Under 200k
+87032,Vehicle,2015 Honda Accord,20k-50k
+39922,Property,Condominium,200k-500k
+98487,Vehicle,2015 Honda Accord,Over 50k
+93994,Property,Townhouse,Under 200k
+53718,Vehicle,2015 Honda Accord,Under 20k
+57770,Vehicle,2015 Honda Accord,Under 20k
+11319,Vehicle,2018 Toyota Camry,Over 50k
+17129,Vehicle,2018 Toyota Camry,Over 50k
+33942,Property,Townhouse,200k-500k
+20386,Vehicle,2018 Toyota Camry,20k-50k
+40062,Vehicle,2018 Toyota Camry,Over 50k
+23545,Vehicle,2018 Toyota Camry,20k-50k
+21822,Vehicle,2020 Ford F-150,20k-50k
+76519,Property,Single Family Home,200k-500k
+18370,Vehicle,2018 Toyota Camry,Over 50k
+96121,Vehicle,2020 Ford F-150,Over 50k
+20111,Property,Single Family Home,Over 500k
+97899,Vehicle,2020 Ford F-150,20k-50k
+13318,Property,Single Family Home,Under 200k
+73734,Vehicle,2020 Ford F-150,20k-50k
+45117,Vehicle,2020 Ford F-150,Under 20k
+55396,Vehicle,2018 Toyota Camry,Under 20k
+65848,Vehicle,2018 Toyota Camry,Over 50k
+36685,Property,Single Family Home,200k-500k
+68621,Vehicle,2015 Honda Accord,Under 20k
+69843,Vehicle,2015 Honda Accord,Over 50k
+91134,Vehicle,2020 Ford F-150,20k-50k
+13303,Vehicle,2018 Toyota Camry,Under 20k
+21766,Vehicle,2020 Ford F-150,Under 20k
+14704,Vehicle,2018 Toyota Camry,20k-50k
+95522,Property,Single Family Home,Over 500k
+76491,Vehicle,2015 Honda Accord,Under 20k
+95177,Property,Single Family Home,Under 200k
+60486,Vehicle,2018 Toyota Camry,Over 50k
+21974,Vehicle,2015 Honda Accord,20k-50k
+23395,Property,Single Family Home,Under 200k
+80588,Property,Townhouse,200k-500k
+42668,Vehicle,2018 Toyota Camry,Under 20k
+91151,Property,Townhouse,Under 200k
+66773,Vehicle,2015 Honda Accord,Over 50k
+48482,Vehicle,2018 Toyota Camry,20k-50k
+17498,Vehicle,2018 Toyota Camry,Under 20k
+31660,Property,Single Family Home,Over 500k
+34025,Property,Townhouse,Under 200k
+55087,Vehicle,2018 Toyota Camry,Over 50k
+54322,Vehicle,2020 Ford F-150,20k-50k
+89648,Vehicle,2020 Ford F-150,Under 20k
+38637,Vehicle,2020 Ford F-150,20k-50k
+72806,Vehicle,2018 Toyota Camry,20k-50k
+91544,Vehicle,2015 Honda Accord,Under 20k
+28815,Vehicle,2018 Toyota Camry,Over 50k
+64431,Property,Townhouse,200k-500k
+78011,Vehicle,2020 Ford F-150,Under 20k
+96708,Property,Single Family Home,Over 500k
+72329,Vehicle,2015 Honda Accord,Under 20k
+54110,Vehicle,2020 Ford F-150,Over 50k
+59289,Property,Single Family Home,Under 200k
+46122,Property,Single Family Home,Under 200k
+31783,Vehicle,2020 Ford F-150,20k-50k
+92105,Property,Condominium,200k-500k
+17353,Property,Condominium,Under 200k
+78782,Vehicle,2018 Toyota Camry,Under 20k
+21044,Property,Townhouse,200k-500k
+60964,Vehicle,2015 Honda Accord,20k-50k
+18530,Vehicle,2020 Ford F-150,Over 50k
+24401,Property,Condominium,200k-500k
+56893,Property,Townhouse,Under 200k
+82551,Property,Condominium,200k-500k
+94151,Property,Townhouse,Over 500k
+31747,Vehicle,2020 Ford F-150,Under 20k
+32292,Property,Condominium,Over 500k
+33290,Property,Condominium,Over 500k
+17211,Property,Townhouse,Over 500k
+13252,Property,Condominium,Over 500k
+58578,Property,Townhouse,Under 200k
+85526,Property,Condominium,Over 500k
+60464,Property,Single Family Home,200k-500k
+35396,Vehicle,2015 Honda Accord,Over 50k
+54777,Property,Townhouse,200k-500k
+86970,Property,Condominium,Under 200k
+90553,Property,Townhouse,Under 200k
+41693,Property,Single Family Home,Over 500k
+54526,Vehicle,2020 Ford F-150,Over 50k
+95398,Property,Single Family Home,Over 500k
+81403,Vehicle,2015 Honda Accord,Under 20k
+92792,Vehicle,2020 Ford F-150,Over 50k
+75099,Vehicle,2015 Honda Accord,20k-50k
+98619,Vehicle,2020 Ford F-150,20k-50k
+11264,Property,Townhouse,200k-500k
+99814,Vehicle,2015 Honda Accord,Under 20k
+58248,Vehicle,2018 Toyota Camry,Under 20k
+52816,Property,Townhouse,Over 500k
+81304,Vehicle,2015 Honda Accord,Under 20k
+79591,Property,Single Family Home,200k-500k
+70634,Property,Single Family Home,200k-500k
+89879,Vehicle,2020 Ford F-150,Over 50k
+68772,Property,Single Family Home,Over 500k
+12797,Property,Townhouse,200k-500k
+51627,Property,Single Family Home,200k-500k
+82729,Vehicle,2018 Toyota Camry,20k-50k
+54642,Vehicle,2020 Ford F-150,Under 20k
+39097,Property,Townhouse,Over 500k
+56879,Vehicle,2018 Toyota Camry,Under 20k
+27279,Vehicle,2015 Honda Accord,Under 20k
+31142,Vehicle,2015 Honda Accord,20k-50k
+23594,Vehicle,2018 Toyota Camry,Over 50k
+25266,Property,Townhouse,Under 200k
+91513,Vehicle,2015 Honda Accord,20k-50k
+63100,Vehicle,2015 Honda Accord,Over 50k
+48813,Vehicle,2020 Ford F-150,Under 20k
+99091,Vehicle,2015 Honda Accord,20k-50k
+67106,Vehicle,2020 Ford F-150,Under 20k
+74860,Property,Condominium,200k-500k
+72631,Vehicle,2020 Ford F-150,Under 20k
+50768,Vehicle,2020 Ford F-150,20k-50k
+68072,Vehicle,2015 Honda Accord,Over 50k
+36864,Vehicle,2020 Ford F-150,20k-50k
+75448,Vehicle,2020 Ford F-150,20k-50k
+41977,Vehicle,2015 Honda Accord,Under 20k
+79367,Property,Condominium,Under 200k
+73567,Vehicle,2018 Toyota Camry,20k-50k
+93186,Property,Townhouse,200k-500k
+13997,Property,Single Family Home,200k-500k
+61492,Property,Condominium,200k-500k
+61904,Vehicle,2015 Honda Accord,Under 20k
+80635,Property,Condominium,Under 200k
+36279,Vehicle,2020 Ford F-150,Under 20k
+97841,Vehicle,2018 Toyota Camry,20k-50k
+19446,Vehicle,2015 Honda Accord,20k-50k
+75147,Property,Townhouse,Over 500k
+42563,Property,Townhouse,Under 200k
+79878,Property,Condominium,Over 500k
+27533,Vehicle,2020 Ford F-150,Under 20k
+43380,Vehicle,2020 Ford F-150,Under 20k
+39550,Property,Condominium,200k-500k
+26301,Vehicle,2020 Ford F-150,Under 20k
+99245,Property,Townhouse,Over 500k
+45521,Vehicle,2015 Honda Accord,Over 50k
+44203,Vehicle,2020 Ford F-150,Under 20k
+31841,Vehicle,2020 Ford F-150,Under 20k
+26312,Property,Condominium,200k-500k
+83452,Property,Single Family Home,Over 500k
+69078,Property,Townhouse,Under 200k
+81370,Property,Townhouse,Under 200k
+35017,Vehicle,2015 Honda Accord,Over 50k
+90464,Vehicle,2020 Ford F-150,20k-50k
+35311,Property,Condominium,Over 500k
+72896,Vehicle,2015 Honda Accord,Under 20k
+69473,Property,Townhouse,Over 500k
+12532,Property,Condominium,Under 200k
+35416,Vehicle,2015 Honda Accord,20k-50k
+28387,Property,Condominium,Under 200k
+52279,Vehicle,2018 Toyota Camry,20k-50k
+95242,Property,Townhouse,200k-500k
+90350,Property,Condominium,Under 200k
+78905,Property,Single Family Home,Over 500k
+96696,Vehicle,2018 Toyota Camry,Under 20k
+79848,Vehicle,2020 Ford F-150,Over 50k
+57993,Property,Condominium,200k-500k
+67309,Vehicle,2015 Honda Accord,20k-50k
+20742,Vehicle,2018 Toyota Camry,Over 50k
+91050,Vehicle,2018 Toyota Camry,Over 50k
+34273,Vehicle,2020 Ford F-150,Over 50k
+68776,Vehicle,2018 Toyota Camry,Over 50k
+94210,Property,Single Family Home,200k-500k
+70065,Vehicle,2015 Honda Accord,20k-50k
+99339,Vehicle,2018 Toyota Camry,Under 20k
+99381,Property,Townhouse,Over 500k
+39040,Vehicle,2020 Ford F-150,Over 50k
+90286,Vehicle,2018 Toyota Camry,Over 50k
+47226,Vehicle,2020 Ford F-150,Under 20k
+66896,Property,Townhouse,Under 200k
+49263,Property,Single Family Home,Over 500k
+58721,Property,Townhouse,Under 200k
+10983,Property,Condominium,200k-500k
+13012,Vehicle,2018 Toyota Camry,Over 50k
+56007,Property,Townhouse,200k-500k
+44065,Vehicle,2020 Ford F-150,Under 20k
+21746,Property,Condominium,Over 500k
+73372,Property,Single Family Home,Under 200k
+22767,Vehicle,2015 Honda Accord,Over 50k
+31194,Vehicle,2015 Honda Accord,Over 50k
+95230,Property,Condominium,Over 500k
+62396,Vehicle,2018 Toyota Camry,Under 20k
+48607,Vehicle,2020 Ford F-150,Over 50k
+29808,Property,Single Family Home,Under 200k
+66602,Vehicle,2020 Ford F-150,Under 20k
+48579,Property,Single Family Home,Over 500k
+66691,Vehicle,2015 Honda Accord,20k-50k
+37016,Vehicle,2015 Honda Accord,20k-50k
+60231,Property,Condominium,200k-500k
+71449,Vehicle,2020 Ford F-150,Under 20k
+66795,Property,Condominium,Over 500k
+86579,Property,Single Family Home,Over 500k
+13951,Vehicle,2018 Toyota Camry,Under 20k
+91622,Vehicle,2018 Toyota Camry,Over 50k
+52677,Vehicle,2015 Honda Accord,Over 50k
+66461,Property,Single Family Home,Over 500k
+31772,Vehicle,2018 Toyota Camry,Over 50k
+91948,Property,Condominium,200k-500k
+31101,Vehicle,2015 Honda Accord,Over 50k
+59000,Property,Condominium,Over 500k
+38300,Property,Townhouse,200k-500k
+34814,Property,Townhouse,200k-500k
+84928,Property,Townhouse,Under 200k
+33599,Property,Townhouse,Over 500k
+81910,Vehicle,2020 Ford F-150,Over 50k
+40456,Property,Townhouse,Under 200k
+42273,Vehicle,2015 Honda Accord,Over 50k
+40956,Vehicle,2015 Honda Accord,Over 50k
+97050,Vehicle,2020 Ford F-150,Over 50k
+80328,Vehicle,2020 Ford F-150,Under 20k
+99029,Vehicle,2015 Honda Accord,Under 20k
+11714,Vehicle,2018 Toyota Camry,Under 20k
+78253,Vehicle,2020 Ford F-150,Under 20k
+55358,Vehicle,2018 Toyota Camry,20k-50k
+22642,Property,Single Family Home,Over 500k
+19731,Vehicle,2015 Honda Accord,Under 20k
+49310,Property,Single Family Home,Under 200k
+60150,Property,Single Family Home,Over 500k
+92423,Vehicle,2015 Honda Accord,20k-50k
+51338,Vehicle,2015 Honda Accord,Under 20k
+19208,Property,Single Family Home,Over 500k
+81711,Property,Townhouse,Under 200k
+49881,Property,Single Family Home,200k-500k
+70586,Vehicle,2020 Ford F-150,20k-50k
+29284,Vehicle,2015 Honda Accord,Over 50k
+42042,Property,Townhouse,Over 500k
+88049,Vehicle,2018 Toyota Camry,Over 50k
+14847,Vehicle,2018 Toyota Camry,20k-50k
+32246,Property,Single Family Home,200k-500k
+84847,Vehicle,2020 Ford F-150,Over 50k
+70854,Vehicle,2020 Ford F-150,Over 50k
+36325,Property,Single Family Home,200k-500k
+52880,Property,Single Family Home,Over 500k
+27501,Vehicle,2020 Ford F-150,Under 20k
+47008,Property,Condominium,Over 500k
+11090,Vehicle,2018 Toyota Camry,20k-50k
+64526,Vehicle,2020 Ford F-150,Under 20k
+13193,Vehicle,2020 Ford F-150,Under 20k
+32136,Property,Townhouse,200k-500k
+34128,Vehicle,2018 Toyota Camry,Under 20k
+96543,Vehicle,2015 Honda Accord,20k-50k
+32683,Vehicle,2015 Honda Accord,Under 20k
+85974,Vehicle,2020 Ford F-150,20k-50k
+68312,Property,Condominium,Over 500k
+69714,Vehicle,2020 Ford F-150,Over 50k
+12878,Property,Townhouse,Under 200k
+91943,Property,Townhouse,Over 500k
+90866,Property,Townhouse,Over 500k
+92625,Property,Townhouse,200k-500k
+96419,Property,Townhouse,Under 200k
+48324,Property,Condominium,200k-500k
+10191,Vehicle,2020 Ford F-150,Over 50k
+87856,Property,Townhouse,Over 500k
+10916,Property,Single Family Home,Over 500k
+96097,Vehicle,2018 Toyota Camry,20k-50k
+61507,Property,Condominium,Over 500k
+70549,Vehicle,2015 Honda Accord,Over 50k
+56131,Property,Townhouse,200k-500k
+40373,Vehicle,2020 Ford F-150,Under 20k
+99750,Vehicle,2018 Toyota Camry,20k-50k
+54303,Vehicle,2018 Toyota Camry,20k-50k
+68953,Property,Townhouse,Under 200k
+99602,Vehicle,2018 Toyota Camry,20k-50k
+35473,Vehicle,2020 Ford F-150,Over 50k
+80917,Property,Condominium,Over 500k
+72128,Vehicle,2015 Honda Accord,Under 20k
+62071,Vehicle,2020 Ford F-150,Over 50k
+77986,Property,Single Family Home,200k-500k
+78012,Property,Single Family Home,Over 500k
+13785,Vehicle,2015 Honda Accord,20k-50k
+24231,Vehicle,2018 Toyota Camry,20k-50k
+42903,Vehicle,2018 Toyota Camry,Over 50k
+17858,Vehicle,2020 Ford F-150,Over 50k
+56211,Vehicle,2018 Toyota Camry,20k-50k
+74577,Vehicle,2018 Toyota Camry,Under 20k
+17782,Property,Townhouse,200k-500k
+47800,Vehicle,2015 Honda Accord,Over 50k
+64593,Property,Townhouse,Under 200k
+60744,Vehicle,2018 Toyota Camry,20k-50k
+19659,Property,Townhouse,Under 200k
+51945,Property,Townhouse,200k-500k
+37488,Property,Townhouse,200k-500k
+51980,Vehicle,2018 Toyota Camry,Under 20k
+76005,Property,Condominium,Over 500k
+55000,Property,Townhouse,Over 500k
+80031,Property,Single Family Home,200k-500k
+96514,Property,Townhouse,Under 200k
+46548,Property,Single Family Home,Over 500k
+98041,Vehicle,2020 Ford F-150,Over 50k
+82440,Vehicle,2020 Ford F-150,Under 20k
+81252,Vehicle,2018 Toyota Camry,Over 50k
+71807,Property,Condominium,Over 500k
+84355,Vehicle,2020 Ford F-150,Over 50k
+57238,Property,Condominium,200k-500k
+38644,Property,Condominium,Over 500k
+94501,Vehicle,2018 Toyota Camry,20k-50k
+43834,Property,Single Family Home,Under 200k
+46625,Property,Condominium,Over 500k
+86581,Property,Townhouse,200k-500k
+36513,Vehicle,2018 Toyota Camry,Over 50k
+90539,Property,Townhouse,Under 200k
+81245,Property,Townhouse,Under 200k
+57282,Property,Condominium,200k-500k
+72156,Vehicle,2020 Ford F-150,Under 20k
+49431,Vehicle,2018 Toyota Camry,Over 50k
+29992,Vehicle,2018 Toyota Camry,Under 20k
+93900,Property,Condominium,Over 500k
+39988,Vehicle,2015 Honda Accord,20k-50k
+44100,Vehicle,2020 Ford F-150,Under 20k
+13897,Vehicle,2018 Toyota Camry,20k-50k
+34044,Property,Townhouse,200k-500k
+38973,Vehicle,2015 Honda Accord,Under 20k
+83064,Property,Single Family Home,Under 200k
+99582,Property,Townhouse,Under 200k
+52364,Vehicle,2018 Toyota Camry,Over 50k
+56189,Property,Condominium,200k-500k
+34906,Vehicle,2020 Ford F-150,Under 20k
+82835,Vehicle,2018 Toyota Camry,Under 20k
+37500,Property,Single Family Home,Over 500k
+33601,Vehicle,2020 Ford F-150,20k-50k
+30081,Vehicle,2018 Toyota Camry,Under 20k
+85294,Property,Condominium,Under 200k
+62845,Property,Single Family Home,Over 500k
+34854,Property,Townhouse,200k-500k
+49479,Property,Single Family Home,Under 200k
+50293,Vehicle,2020 Ford F-150,Over 50k
+49580,Property,Townhouse,Under 200k
+52995,Property,Single Family Home,200k-500k
+88297,Property,Condominium,Under 200k
+98124,Vehicle,2020 Ford F-150,20k-50k
+76043,Property,Condominium,Under 200k
+48647,Property,Condominium,200k-500k
+92353,Vehicle,2020 Ford F-150,20k-50k
+63002,Vehicle,2018 Toyota Camry,Over 50k
+59492,Property,Condominium,Over 500k
+22428,Property,Single Family Home,Over 500k
+92208,Vehicle,2018 Toyota Camry,20k-50k
+18809,Vehicle,2020 Ford F-150,20k-50k
+35569,Vehicle,2020 Ford F-150,20k-50k
+76489,Property,Single Family Home,Over 500k
+58424,Property,Townhouse,Under 200k
+66633,Property,Condominium,Under 200k
+88675,Vehicle,2015 Honda Accord,20k-50k
+12678,Property,Condominium,200k-500k
+75480,Property,Townhouse,Over 500k
+61848,Vehicle,2020 Ford F-150,Under 20k
+92780,Property,Townhouse,200k-500k
+64640,Vehicle,2015 Honda Accord,Over 50k
+37893,Property,Single Family Home,Over 500k
+64620,Property,Single Family Home,200k-500k
+33957,Vehicle,2020 Ford F-150,Over 50k
+52925,Vehicle,2018 Toyota Camry,Over 50k
+18989,Property,Townhouse,200k-500k
+55271,Vehicle,2018 Toyota Camry,Over 50k
+77710,Property,Condominium,Over 500k
+78448,Vehicle,2020 Ford F-150,Under 20k
+48049,Vehicle,2015 Honda Accord,Under 20k
+35199,Vehicle,2018 Toyota Camry,Under 20k
+48927,Property,Townhouse,200k-500k
+68985,Property,Condominium,Over 500k
+95809,Property,Townhouse,200k-500k
+24062,Vehicle,2015 Honda Accord,20k-50k
+53211,Vehicle,2020 Ford F-150,Over 50k
+63474,Property,Single Family Home,Under 200k
+34473,Property,Townhouse,Over 500k
+12016,Vehicle,2018 Toyota Camry,Under 20k
+51035,Property,Townhouse,Under 200k
+65302,Property,Townhouse,Under 200k
+40374,Vehicle,2018 Toyota Camry,Over 50k
+77195,Property,Townhouse,200k-500k
+75786,Property,Townhouse,Over 500k
+33539,Vehicle,2018 Toyota Camry,20k-50k
+10301,Vehicle,2018 Toyota Camry,20k-50k
+27541,Property,Townhouse,200k-500k
+28005,Property,Single Family Home,200k-500k
+71220,Property,Townhouse,200k-500k
+70665,Property,Condominium,Over 500k
+86015,Property,Townhouse,Under 200k
+63151,Property,Single Family Home,200k-500k
+74724,Vehicle,2018 Toyota Camry,Under 20k
+76350,Property,Townhouse,Over 500k
+27196,Property,Condominium,200k-500k
+39771,Property,Townhouse,Over 500k
+73917,Vehicle,2020 Ford F-150,Under 20k
+19262,Property,Townhouse,Over 500k
+46250,Property,Condominium,200k-500k
+79224,Vehicle,2015 Honda Accord,Under 20k
+19697,Vehicle,2018 Toyota Camry,Over 50k
+37240,Vehicle,2018 Toyota Camry,Over 50k
+84941,Vehicle,2020 Ford F-150,Under 20k
+40639,Vehicle,2018 Toyota Camry,Over 50k
+97723,Vehicle,2015 Honda Accord,20k-50k
+53523,Vehicle,2015 Honda Accord,Over 50k
+16185,Property,Townhouse,Over 500k
+51005,Vehicle,2018 Toyota Camry,Over 50k
+29949,Vehicle,2018 Toyota Camry,20k-50k
+72299,Vehicle,2015 Honda Accord,Under 20k
+53119,Vehicle,2018 Toyota Camry,Under 20k
+25073,Vehicle,2018 Toyota Camry,Over 50k
+91227,Vehicle,2020 Ford F-150,20k-50k
+87802,Property,Townhouse,Under 200k
+40812,Vehicle,2018 Toyota Camry,Over 50k
+60383,Vehicle,2015 Honda Accord,Over 50k
+33296,Property,Townhouse,Under 200k
+31900,Vehicle,2015 Honda Accord,Over 50k
+45480,Property,Single Family Home,200k-500k
+20420,Property,Condominium,Over 500k
+73676,Property,Condominium,Over 500k
+95415,Property,Condominium,200k-500k
+77061,Vehicle,2018 Toyota Camry,Over 50k
+53254,Vehicle,2015 Honda Accord,Over 50k
+32736,Vehicle,2020 Ford F-150,Under 20k
+92721,Property,Single Family Home,Over 500k
+53905,Vehicle,2015 Honda Accord,Over 50k
+31978,Vehicle,2020 Ford F-150,Under 20k
+17105,Property,Condominium,Under 200k
+85368,Property,Condominium,Over 500k
+95263,Property,Townhouse,Under 200k
+63609,Property,Townhouse,200k-500k
+32336,Property,Condominium,Over 500k
+50804,Property,Single Family Home,Under 200k
+57645,Vehicle,2018 Toyota Camry,Under 20k
+66852,Property,Townhouse,200k-500k
+48776,Property,Condominium,Under 200k
+59636,Property,Single Family Home,Over 500k
+11677,Property,Townhouse,Under 200k
+48624,Property,Townhouse,Under 200k
+50400,Property,Single Family Home,200k-500k
+75602,Property,Single Family Home,Under 200k
+52330,Vehicle,2018 Toyota Camry,20k-50k
+54284,Vehicle,2015 Honda Accord,Over 50k
+99046,Property,Townhouse,Under 200k
+75405,Vehicle,2015 Honda Accord,20k-50k
+77524,Vehicle,2015 Honda Accord,Over 50k
+11573,Vehicle,2020 Ford F-150,Under 20k
+51293,Property,Townhouse,Over 500k
+24288,Property,Townhouse,Under 200k
+30790,Vehicle,2015 Honda Accord,Over 50k
+21248,Vehicle,2018 Toyota Camry,Over 50k
+62660,Vehicle,2020 Ford F-150,Under 20k
+22079,Property,Single Family Home,Over 500k
+36336,Vehicle,2020 Ford F-150,20k-50k
+55302,Property,Townhouse,200k-500k
+62306,Property,Single Family Home,Over 500k
+43190,Property,Single Family Home,Over 500k
+22612,Property,Townhouse,200k-500k
+11541,Property,Single Family Home,Over 500k
+13209,Vehicle,2018 Toyota Camry,Under 20k
+25916,Property,Townhouse,200k-500k
+69498,Vehicle,2015 Honda Accord,Under 20k
+60207,Property,Condominium,Over 500k
+29569,Property,Single Family Home,200k-500k
+63754,Vehicle,2015 Honda Accord,20k-50k
+95692,Property,Townhouse,Over 500k
+63617,Property,Single Family Home,200k-500k
+88220,Property,Condominium,200k-500k
+48375,Property,Condominium,200k-500k
+99194,Vehicle,2015 Honda Accord,20k-50k
+98726,Property,Townhouse,Under 200k
+32207,Vehicle,2020 Ford F-150,Over 50k
+52516,Property,Single Family Home,200k-500k
+38626,Property,Condominium,Over 500k
+47070,Vehicle,2018 Toyota Camry,20k-50k
+61152,Property,Condominium,Under 200k
+81442,Vehicle,2020 Ford F-150,Over 50k
+71789,Property,Condominium,Under 200k
+21227,Vehicle,2018 Toyota Camry,Under 20k
+44293,Vehicle,2020 Ford F-150,20k-50k
+41079,Vehicle,2018 Toyota Camry,Under 20k
+12691,Vehicle,2018 Toyota Camry,Under 20k
+32000,Property,Townhouse,200k-500k
+84092,Vehicle,2020 Ford F-150,Under 20k
+80339,Vehicle,2020 Ford F-150,20k-50k
+99341,Property,Townhouse,200k-500k
+17578,Vehicle,2020 Ford F-150,20k-50k
+22661,Property,Townhouse,Under 200k
+38529,Vehicle,2020 Ford F-150,Over 50k
+33983,Property,Condominium,Over 500k
+30164,Property,Condominium,Under 200k
+13223,Vehicle,2015 Honda Accord,Under 20k
+41990,Property,Townhouse,200k-500k
+65604,Vehicle,2015 Honda Accord,Over 50k
+82825,Property,Condominium,Under 200k
+85143,Vehicle,2018 Toyota Camry,Under 20k
+36413,Vehicle,2020 Ford F-150,Under 20k
+51007,Vehicle,2020 Ford F-150,20k-50k
+28226,Property,Townhouse,Over 500k
+87682,Property,Townhouse,Over 500k
+96601,Vehicle,2015 Honda Accord,20k-50k
+55649,Vehicle,2018 Toyota Camry,Over 50k
+39171,Vehicle,2020 Ford F-150,20k-50k
+41953,Vehicle,2015 Honda Accord,Over 50k
+60264,Property,Condominium,200k-500k
+85533,Vehicle,2020 Ford F-150,20k-50k
+64146,Vehicle,2020 Ford F-150,20k-50k
+86292,Vehicle,2020 Ford F-150,Over 50k
+34148,Vehicle,2015 Honda Accord,Under 20k
+22160,Property,Townhouse,Under 200k
+44961,Vehicle,2015 Honda Accord,Over 50k
+66839,Property,Townhouse,Under 200k
+76387,Property,Single Family Home,Over 500k
+89391,Property,Single Family Home,Under 200k
+18656,Vehicle,2018 Toyota Camry,Over 50k
+99981,Property,Townhouse,Under 200k
+89159,Vehicle,2018 Toyota Camry,20k-50k
+49350,Vehicle,2020 Ford F-150,Over 50k
+50085,Vehicle,2018 Toyota Camry,20k-50k
+40487,Property,Condominium,Over 500k
+42515,Property,Townhouse,Under 200k
+29643,Vehicle,2015 Honda Accord,Under 20k
+12652,Vehicle,2015 Honda Accord,Over 50k
+34259,Vehicle,2018 Toyota Camry,20k-50k
+29617,Vehicle,2020 Ford F-150,Over 50k
+88358,Property,Single Family Home,200k-500k
+55042,Property,Townhouse,200k-500k
+93745,Property,Townhouse,Under 200k
+65881,Property,Condominium,200k-500k
+53044,Property,Single Family Home,Under 200k
+23527,Property,Condominium,Under 200k
+65986,Property,Single Family Home,Over 500k
+90366,Vehicle,2018 Toyota Camry,Over 50k
+86278,Property,Single Family Home,Under 200k
+40843,Property,Single Family Home,Over 500k
+39463,Property,Townhouse,200k-500k
+32323,Vehicle,2020 Ford F-150,20k-50k
+66102,Vehicle,2015 Honda Accord,Under 20k
+25979,Property,Single Family Home,Over 500k
+32252,Property,Condominium,Under 200k
+79219,Vehicle,2015 Honda Accord,Over 50k
+79097,Vehicle,2020 Ford F-150,Over 50k
+89650,Property,Townhouse,Under 200k
+14070,Vehicle,2018 Toyota Camry,Over 50k
+46535,Vehicle,2020 Ford F-150,Under 20k
+42208,Property,Condominium,Over 500k
+69220,Property,Single Family Home,Under 200k
+58694,Vehicle,2015 Honda Accord,Under 20k
+38320,Vehicle,2020 Ford F-150,20k-50k
+95340,Vehicle,2018 Toyota Camry,Over 50k
+23491,Property,Single Family Home,200k-500k
+98813,Vehicle,2015 Honda Accord,20k-50k
+50038,Property,Townhouse,Over 500k
+57771,Property,Townhouse,Over 500k
+83514,Property,Condominium,200k-500k
+89347,Property,Townhouse,Under 200k
+41945,Vehicle,2018 Toyota Camry,20k-50k
+78221,Vehicle,2018 Toyota Camry,Under 20k
+67436,Property,Condominium,Over 500k
+21677,Vehicle,2018 Toyota Camry,Under 20k
+94772,Vehicle,2015 Honda Accord,Under 20k
+66522,Property,Townhouse,Over 500k
+19149,Property,Townhouse,Under 200k
+97115,Vehicle,2018 Toyota Camry,Over 50k
+45314,Vehicle,2015 Honda Accord,20k-50k
+88431,Property,Condominium,200k-500k
+63126,Property,Single Family Home,Under 200k
+50092,Property,Single Family Home,Under 200k
+34613,Vehicle,2020 Ford F-150,Over 50k
+39678,Vehicle,2015 Honda Accord,Under 20k
+76242,Vehicle,2015 Honda Accord,Over 50k
+86907,Vehicle,2020 Ford F-150,Under 20k
+78867,Property,Single Family Home,Over 500k
+78224,Property,Single Family Home,Under 200k
+56208,Property,Single Family Home,Over 500k
+38915,Vehicle,2020 Ford F-150,Over 50k
+54034,Vehicle,2015 Honda Accord,20k-50k
+50140,Property,Condominium,Over 500k
+12380,Vehicle,2015 Honda Accord,Under 20k
+32619,Property,Single Family Home,200k-500k
+85456,Property,Townhouse,200k-500k
+73642,Property,Single Family Home,Under 200k
+27119,Property,Townhouse,Under 200k
+72116,Property,Townhouse,Under 200k
+80475,Vehicle,2018 Toyota Camry,Over 50k
+63378,Property,Single Family Home,Under 200k
+27710,Property,Townhouse,200k-500k
+37413,Property,Townhouse,Under 200k
+12506,Property,Condominium,Under 200k
+14402,Vehicle,2018 Toyota Camry,20k-50k
+87088,Vehicle,2018 Toyota Camry,20k-50k
+64255,Property,Townhouse,200k-500k
+16235,Vehicle,2018 Toyota Camry,Under 20k
+44597,Vehicle,2018 Toyota Camry,Under 20k
+35183,Property,Townhouse,200k-500k
+20934,Property,Single Family Home,Over 500k
+15934,Vehicle,2020 Ford F-150,20k-50k
+34768,Property,Single Family Home,Under 200k
+30038,Property,Condominium,Over 500k
+12839,Vehicle,2018 Toyota Camry,20k-50k
+86791,Property,Townhouse,Over 500k
+90353,Property,Condominium,Under 200k
+27783,Vehicle,2018 Toyota Camry,Under 20k
+93372,Property,Single Family Home,Under 200k
+59630,Property,Townhouse,Over 500k
+28029,Property,Single Family Home,200k-500k
+30945,Property,Single Family Home,Over 500k
+83286,Vehicle,2018 Toyota Camry,20k-50k
+25013,Vehicle,2015 Honda Accord,20k-50k
+98591,Vehicle,2015 Honda Accord,Under 20k
+28118,Property,Condominium,200k-500k
+63080,Vehicle,2020 Ford F-150,20k-50k
+66870,Vehicle,2020 Ford F-150,20k-50k
+11747,Property,Condominium,Under 200k
+93746,Property,Townhouse,Under 200k
+74812,Property,Townhouse,200k-500k
+28686,Property,Condominium,200k-500k
+44910,Property,Condominium,Under 200k
+65261,Vehicle,2020 Ford F-150,Under 20k
+78238,Vehicle,2015 Honda Accord,Under 20k
+77078,Vehicle,2015 Honda Accord,Over 50k
+38219,Property,Single Family Home,Under 200k
+89488,Property,Townhouse,Over 500k
+61477,Property,Townhouse,Over 500k
+93798,Vehicle,2015 Honda Accord,Over 50k
