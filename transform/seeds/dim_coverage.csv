@@ -1,0 +1,21 @@
+coverage_id,coverage_code,line_of_business,coverage_type,deductible_amount,coverage_limit
+18,CVG-ASZ5,Auto,Comprehensive,500,50000
+13,CVG-G46T,Auto,Collision,5000,50000
+8,CVG-ZMV6,Home,Water Damage,1000,100000
+6,CVG-RL7G,Renters,Fire,5000,500000
+9,CVG-JCML,Home,Fire,1000,300000
+19,CVG-8804,Auto,Liability,500,100000
+15,CVG-FI3D,Auto,Liability,1000,50000
+11,CVG-7JI6,Auto,Comprehensive,2000,1000000
+16,CVG-I8E8,Renters,Liability,5000,50000
+14,CVG-QKXK,Auto,Comprehensive,1000,300000
+3,CVG-IZFZ,Home,Water Damage,1000,300000
+2,CVG-MQP7,Home,Liability,5000,300000
+10,CVG-RXKZ,Renters,Water Damage,250,500000
+7,CVG-K4RQ,Home,Fire,2000,1000000
+1,CVG-JWOJ,Renters,Water Damage,500,1000000
+4,CVG-WF50,Home,Fire,250,1000000
+12,CVG-SXKU,Auto,Liability,500,100000
+20,CVG-AQ6X,Auto,Comprehensive,5000,500000
+5,CVG-CBUU,Home,Fire,500,500000
+17,CVG-KGSU,Renters,Fire,250,50000
