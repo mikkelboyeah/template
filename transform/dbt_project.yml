@@ -17,5 +17,5 @@ models:
 seeds:
   market_insight:
     +delimiter: ","
-    +quote_columns: false
+    +quote_columns: true
 
