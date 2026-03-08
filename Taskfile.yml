@@ -18,10 +18,11 @@ tasks:
       - uv run db-ui
 
   bootstrap:
-    desc: Install Python deps and ensure the Task CLI is available.
+    desc: Install Python deps
     cmds:
       - uv sync
-      - uv tool install --force go-task-bin
+      - mkdir -p data
+      - uv run duckdb data/db.duckdb "SELECT 1;"
 
   ingest:
     desc: Load data via dlt
@@ -29,7 +30,19 @@ tasks:
       - uv run ingest
 
   transform:
-    desc: Build dbt models. Use '-- -s model_name' to pass arguments.
+    desc: Build dbt models in dev, deferring to prod state if it exists. Use '-- -s model_name' to pass arguments.
+    env:
+      DB_PATH: "{{.USER_WORKING_DIR}}/data/db.duckdb"
     cmds:
       - uv run dbt deps --project-dir transform --profiles-dir profiles
-      - uv run dbt build --project-dir transform --profiles-dir profiles {{.CLI_ARGS}}
+      - uv run dbt build --project-dir transform --profiles-dir profiles {{if test -f "transform/target_prod/manifest.json"}}--defer --state transform/target_prod{{end}} {{.CLI_ARGS}}
+
+  transform-prod:
+    desc: Build dbt models using the prod profile for production ready schemas.
+    env:
+      DB_PATH: "{{.USER_WORKING_DIR}}/data/db.duckdb"
+    cmds:
+      - uv run dbt deps --project-dir transform --profiles-dir profiles
+      - uv run dbt build --project-dir transform --profiles-dir profiles --target prod {{.CLI_ARGS}}
+      - mkdir -p transform/target_prod
+      - cp transform/target/manifest.json transform/target_prod/manifest.json
