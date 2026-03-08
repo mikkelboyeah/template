@@ -1,4 +1,0 @@
-name: market_data
-type: duckdb
-options:
-  filename: ../../../data/market_insight.duckdb

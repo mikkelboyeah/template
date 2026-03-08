@@ -1,4 +1,4 @@
-"""Allow `python -m market_insight` to execute the CLI."""
+"""Allow `python -m pipeline` to execute the CLI."""
 
 from . import main
 

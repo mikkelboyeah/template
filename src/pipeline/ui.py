@@ -1,4 +1,4 @@
-"""Convenient launcher for the DuckDB UI to visualize and explore market insight data."""
+"""Convenient launcher for the DuckDB UI to visualize and explore analytics data."""
 
 import duckdb
 import os
@@ -6,14 +6,14 @@ import time
 
 def main():
     """
-    Launch the DuckDB UI server for the market insight database.
+    Launch the DuckDB UI server for the analytics database.
 
-    Connects to the ``market_insight.duckdb`` database in the ``data`` directory,
+    Connects to the ``db.duckdb`` database in the ``data`` directory,
     installs and loads the DuckDB UI extension, starts the embedded UI server
     (opening it in a web browser), and keeps the process alive until interrupted.
     On Ctrl+C, the UI server is stopped and the process exits cleanly.
     """
-    db_path = os.path.join("data", "market_insight.duckdb")
+    db_path = os.path.join("data", "db.duckdb")
     
     # Ensure data directory exists
     os.makedirs("data", exist_ok=True)

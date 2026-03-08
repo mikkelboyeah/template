@@ -1,6 +1,6 @@
-name: "market_insight"
+name: "generic_project"
 version: "1.0.0"
-profile: "market_insight"
+profile: "default"
 config-version: 2
 
 model-paths: ["models"]
@@ -11,11 +11,20 @@ target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
 models:
-  market_insight:
-    +materialized: table
+  generic_project:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: ephemeral
+    mart:
+      +schema: mart
+      +materialized: table
 
 seeds:
-  market_insight:
+  generic_project:
+    +schema: seeds
     +delimiter: ","
     +quote_columns: true
 
