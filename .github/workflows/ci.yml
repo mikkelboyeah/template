@@ -27,6 +27,9 @@ jobs:
       - name: Install Python deps
         run: uv sync
 
+      - name: Bootstrap
+        run: task bootstrap
+
       - name: Ingest Data
         run: task ingest
 

@@ -26,8 +26,15 @@ tasks:
 
   ingest:
     desc: Load data via dlt
+    env:
+      DB_PATH: "{{.TASKFILE_DIR}}/data/db.duckdb"
     cmds:
       - uv run ingest
+
+  ingest:ui:
+    desc: Launch the dlt UI to inspect the ingestion state
+    cmds:
+      - uv run dlt pipeline template_pipeline show
 
   transform:
     desc: Build dbt models in dev, deferring to prod state if it exists. Use '-- -s model_name' to pass arguments.
