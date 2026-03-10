@@ -1,0 +1,60 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.11, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\mikke\code\sandbox\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\mikke\code\sandbox
+configfile: pyproject.toml
+plugins: anyio-4.11.0
+collecting ... collected 3 items
+
+tests/test_architecture.py::test_raw_schema_exists PASSED                [ 33%]
+tests/test_architecture.py::test_dbt_dev_schemas_exist FAILED            [ 66%]
+tests/test_architecture.py::test_dbt_prod_schemas_exist FAILED           [100%]
+
+================================== FAILURES ===================================
+_________________________ test_dbt_dev_schemas_exist __________________________
+
+con = <_duckdb.DuckDBPyConnection object at 0x00000215A95A14B0>
+
+    def test_dbt_dev_schemas_exist(con):
+        """Verifies that the dbt development schemas (prefixed with z_USER_) exist."""
+        schemas = get_schemas(con)
+    
+        # In dev, schemas are prefixed with z_<username>_
+        # We just want to check if any schemas follow this pattern and contain 'staging', 'mart', 'seeds'
+        dev_schemas = [s for s in schemas if s.startswith('z_')]
+    
+        # If the user hasn't run 'task transform' yet, this might be empty, but we expect it to run
+        if not dev_schemas:
+            pytest.skip("No dev schemas found. Run 'task transform' first.")
+    
+        # Check if the expected suffixes exist among the dev schemas
+        suffixes = [s.split('_', 2)[-1] for s in dev_schemas] # Extracts the part after z_<username>_
+    
+        assert 'staging' in suffixes, "Dev staging schema is missing."
+>       assert 'mart' in suffixes, "Dev mart schema is missing."
+E       AssertionError: Dev mart schema is missing.
+E       assert 'mart' in ['seeds', 'staging']
+
+tests\test_architecture.py:50: AssertionError
+_________________________ test_dbt_prod_schemas_exist _________________________
+
+con = <_duckdb.DuckDBPyConnection object at 0x00000215A95A14B0>
+
+    def test_dbt_prod_schemas_exist(con):
+        """Verifies that the dbt production schemas (unprefixed) exist."""
+        schemas = get_schemas(con)
+    
+        # In prod, we expect exact schema names
+        if 'staging' not in schemas and 'mart' not in schemas:
+            pytest.skip("No prod schemas found. Run 'task transform-prod' first.")
+    
+        assert 'staging' in schemas, "Prod staging schema is missing."
+>       assert 'mart' in schemas, "Prod mart schema is missing."
+E       AssertionError: Prod mart schema is missing.
+E       assert 'mart' in {'main_mart', 'main_seeds', 'main_staging', 'raw', 'seeds', 'staging', ...}
+
+tests\test_architecture.py:65: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_architecture.py::test_dbt_dev_schemas_exist - AssertionErro...
+FAILED tests/test_architecture.py::test_dbt_prod_schemas_exist - AssertionErr...
+========================= 2 failed, 1 passed in 0.21s =========================
