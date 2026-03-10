@@ -10,50 +10,46 @@ This repository is designed to be cloned and used as a starting point for any ne
 
 ## Quickstart
 
-### 1. Bootstrap the project
+### 1. Prerequisites
+Ensure you have `uv` installed ([astral.sh/uv](https://astral.sh/uv)). This project uses `uv` for lightning-fast python dependency management.
 
-This project uses `uv` for lightning-fast python dependency management. Ensure you have `uv` installed on your machine (`pip install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`).
-
-Run the bootstrap command to install dependencies and the `task` CLI runner:
+### 2. Bootstrap the project
+Run the bootstrap command to install dependencies and create an initial empty database:
 ```bash
 task bootstrap
 ```
+*Note: If you don't have `task` installed globally, you can run `uv tool install go-task-bin`.*
 
-*(Note: If you don't have task installed globally, you can run `uv tool install go-task-bin` and `uv sync` directly).*
-
-### 2. Ingest Data
-
-We use `dlt` (Data Load Tool) to easily extract data from APIs and load it into DuckDB. A dummy example pulling from JSONPlaceholder is provided in `src/pipeline`.
-
-```bash
-task ingest
-```
-This will create a DuckDB database at `data/db.duckdb` and load a table `raw_data.users`.
-
-### 3. Transform Data
-
-We use `dbt` to transform the structured raw data into analytical models.
-
-```bash
-task transform
-```
-This runs the dbt models inside the `transform/` folder, creating tables and views across `staging`, `intermediate`, and `mart` schemas inside `data/db.duckdb`.
-
-### 4. Full Load
-
-To run both ingestion and transformation sequentially:
+### 3. Full Load
+To run the entire pipeline (ingestion via `dlt` + transformation via `dbt`) in one command:
 ```bash
 task full-load
 ```
 
-### 5. Explore the Data
-
-Launch the built-in DuckDB UI in your browser to inspect the loaded and transformed data:
+### 4. Verify & Explore
+Run the architecture tests to ensure everything is set up correctly, then explore the data:
 ```bash
+task test
 task duckdb-ui
 ```
 
+## Task Reference
+
+The project uses `go-task` to manage workflows. Below is a description of the available tasks in `Taskfile.yml`:
+
+| Task | Description |
+| :--- | :--- |
+| `task bootstrap` | Installs Python dependencies using `uv sync` and initializes an empty DuckDB database at `data/db.duckdb`. |
+| `task ingest` | Runs the `dlt` pipeline to extract data from sources and load it into the `raw` schema. |
+| `task transform` | (Dev) Runs `dbt build`. Uses the `z_<user>_` schema prefix. Defer to prod state if a manifest exists. |
+| `task transform-prod` | (Prod) Runs `dbt build` with the `prod` target. Generates a manifest for dev deferral. |
+| `task full-load` | Sequences `ingest` followed by `transform` (dev). |
+| `task test` | Runs `pytest` to validate database architecture, naming conventions, and data integrity. |
+| `task duckdb-ui` | Launches a web-based UI (via `db-ui`) to interactively query the DuckDB database. |
+| `task drop-db` | Deletes the local `data/db.duckdb` file. |
+
 ## Making it your own
-1. Modify `src/pipeline/pipeline.py` to point to the actual REST APIs or database sources you need.
-2. Edit `pyproject.toml` to change the project name from `template-analytics` to your target project name.
-3. Replace the generic dummy models in `transform/models/` and `transform/seeds/` with your own dbt logic.
+1. **Pipelines**: Modify `src/pipeline/pipeline.py` to point to your actual data sources.
+2. **Models**: Replace models in `transform/models/` and seeds in `transform/seeds/`.
+3. **Naming**: Update `pyproject.toml` with your project name.
+4. **CI/CD**: The `.github/workflows` are pre-configured to run these tasks on every push.
