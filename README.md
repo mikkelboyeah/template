@@ -47,8 +47,28 @@ The project uses `go-task` to manage workflows. Below is a description of the av
 | `task test` | Runs `pytest` to validate database architecture, naming conventions, and data integrity. |
 | `task duckdb-ui` | Launches a web-based UI (via `db-ui`) to interactively query the DuckDB database. |
 | `task drop-db` | Deletes the local `data/db.duckdb` file. |
+| `task ingest:ui` | (Preview) Launches the dlt progressive web app to explore your loaded data. |
 
-## Making it your own
+## Configuration (dlt)
+
+The ingestion pipeline uses **dlt** (data load tool). By default, it is configured to be "zero-config" for local development, but it can be customized easily:
+
+### 1. Database Path
+The pipeline respects the `DB_PATH` environment variable. In `Taskfile.yml`, this is pre-configured to `data/db.duckdb`. If you need to point to a different file, you can override it:
+```bash
+DB_PATH=/path/to/my/db.duckdb task ingest
+```
+
+### 2. Pipeline State
+State is stored locally in `.dlt/pipelines` within the project root. This ensures your project remains isolated from other `dlt` pipelines on your system.
+
+### 3. Credentials & Settings
+If you add more complex sources (e.g., API keys, database passwords), `dlt` looks for them in:
+- **Environment Variables**: e.g., `SOURCES__REST_API__API_KEY`
+- **Local Files**: `.dlt/secrets.toml` (for sensitive data) and `.dlt/config.toml` (for non-sensitive settings).
+- **Global Files**: `~/.dlt/secrets.toml` (not recommended for this template to maintain isolation).
+
+Refer to the [dlt docs](https://dlthub.com/docs/general-usage/credentials) for a full guide on configuration.
 1. **Pipelines**: Modify `src/pipeline/pipeline.py` to point to your actual data sources.
 2. **Models**: Replace models in `transform/models/` and seeds in `transform/seeds/`.
 3. **Naming**: Update `pyproject.toml` with your project name.
